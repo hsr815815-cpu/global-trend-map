@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-04T05:00:08.556563+00:00",
+  "lastUpdated": "2026-12-04T05:03:11.488955+00:00",
   "sources": {
     "googleTrends": true,
     "youtube": true,
-    "gdelt": true,
+    "gdelt": false,
     "apple": true
   },
   "countries": {
@@ -16,7 +16,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -32,7 +32,7 @@
           "keyword": "Suzy Says",
           "keywordEn": "Suzy Says",
           "volume": "4M+",
-          "volumeRaw": 4665143,
+          "volumeRaw": 4671474,
           "category": "news",
           "temperature": 64,
           "velocity": "rising",
@@ -48,7 +48,7 @@
           "keyword": "Love is Blind (Feat. Jung Kook of BTS)",
           "keywordEn": "Love is Blind (Feat. Jung Kook of BTS)",
           "volume": "2M+",
-          "volumeRaw": 2567882,
+          "volumeRaw": 2575172,
           "category": "news",
           "temperature": 56,
           "velocity": "new",
@@ -80,7 +80,7 @@
           "keyword": "LNMLDM - Hades66 (Official Video)",
           "keywordEn": "LNMLDM - Hades66 (Official Video)",
           "volume": "443K+",
-          "volumeRaw": 443697,
+          "volumeRaw": 443717,
           "category": "news",
           "temperature": 42,
           "velocity": "steady",
@@ -95,17 +95,15 @@
           "rank": 6,
           "keyword": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 ✨ Best Holiday Songs",
           "keywordEn": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 ✨ Best Holiday Songs",
-          "volume": "393K+",
-          "volumeRaw": 393975,
+          "volume": "395K+",
+          "volumeRaw": 395263,
           "category": "music",
           "temperature": 34,
           "velocity": "rising",
           "isGlobal": true,
           "source": "youtube",
           "description": "🎄🎅 Enjoy the magic of the holiday season with Top 50 Christmas Songs of All Time! Discover the best Christmas music playlist featuring timeless holiday classics, unforgettable Christmas hits, and beau",
-          "relatedNews": [
-            "Ballmer Peak - Wikipedia"
-          ],
+          "relatedNews": [],
           "youtubeId": "3Q5yJAaqvUQ",
           "channelTitle": "Snowlume Christmas Music"
         },
@@ -113,8 +111,8 @@
           "rank": 7,
           "keyword": "'Spectre 35' Update Trailer / War Thunder",
           "keywordEn": "'Spectre 35' Update Trailer / War Thunder",
-          "volume": "280K+",
-          "volumeRaw": 280843,
+          "volume": "283K+",
+          "volumeRaw": 283019,
           "category": "movies",
           "temperature": 37,
           "velocity": "new",
@@ -129,8 +127,8 @@
           "rank": 8,
           "keyword": "I Got A Nightshift Job At A Garage…",
           "keywordEn": "I Got A Nightshift Job At A Garage…",
-          "volume": "135K+",
-          "volumeRaw": 135936,
+          "volume": "140K+",
+          "volumeRaw": 140299,
           "category": "news",
           "temperature": 19,
           "velocity": "new",
@@ -162,7 +160,7 @@
           "keyword": "Meet the Smoothest Criminal in GTA 6!",
           "keywordEn": "Meet the Smoothest Criminal in GTA 6!",
           "volume": "12K+",
-          "volumeRaw": 12399,
+          "volumeRaw": 12731,
           "category": "news",
           "temperature": 15,
           "velocity": "steady",
@@ -344,7 +342,7 @@
           "keyword": "Love is Blind (Feat. Jung Kook of BTS)",
           "keywordEn": "Love is Blind (Feat. Jung Kook of BTS)",
           "volume": "2M+",
-          "volumeRaw": 2567882,
+          "volumeRaw": 2575172,
           "category": "news",
           "temperature": 60,
           "velocity": "rising",
@@ -360,7 +358,7 @@
           "keyword": "토르가 진짜 미쳤습니다.. ≪어벤져스: 둠스데이≫ 메인 예고편 나노 분석 4탄 & 댓글 떡밥 총정리",
           "keywordEn": "Thor is really crazy... ≪Avengers: Doomsday≫ Main Trailer Nano Analysis Part 4 & Comments Summary",
           "volume": "1M+",
-          "volumeRaw": 1019388,
+          "volumeRaw": 1019418,
           "category": "movies",
           "temperature": 36,
           "velocity": "new",
@@ -391,8 +389,8 @@
           "rank": 4,
           "keyword": "My Wish",
           "keywordEn": "My Wish",
-          "volume": "497K+",
-          "volumeRaw": 497289,
+          "volume": "498K+",
+          "volumeRaw": 498024,
           "category": "news",
           "temperature": 29,
           "velocity": "new",
@@ -422,7 +420,7 @@
         {
           "rank": 6,
           "keyword": "[어벤져스: 둠스데이] 마침내 시작된 예매 전쟁",
-          "keywordEn": "[Avengers: Doomsday] The ticket war has finally begun",
+          "keywordEn": "[Avengers: Doomsday] The ticket war finally begins",
           "volume": "420K+",
           "volumeRaw": 420116,
           "category": "news",
@@ -438,9 +436,9 @@
         {
           "rank": 7,
           "keyword": "우리가 바라던 포켓몬 실시간 배틀 팬게임 【포켓몬 레조넌스】",
-          "keywordEn": "The Pokemon real-time battle fan game we were hoping for [Pokemon Resonance]",
-          "volume": "403K+",
-          "volumeRaw": 403441,
+          "keywordEn": "The Pokemon real-time battle fan game we've been waiting for [Pokemon Resonance]",
+          "volume": "404K+",
+          "volumeRaw": 404468,
           "category": "news",
           "temperature": 23,
           "velocity": "new",
@@ -455,8 +453,8 @@
           "rank": 8,
           "keyword": "마블 아이언맨 | 공식 공개 트레일러",
           "keywordEn": "Marvel Iron Man | OFFICIAL RELEASE TRAILER",
-          "volume": "392K+",
-          "volumeRaw": 392075,
+          "volume": "395K+",
+          "volumeRaw": 395624,
           "category": "music",
           "temperature": 20,
           "velocity": "rising",
@@ -502,7 +500,7 @@
         {
           "rank": 11,
           "keyword": "장윤정",
-          "keywordEn": "Jang Yoon-jeong",
+          "keywordEn": "Jang Yun-jeong",
           "volume": "5K+",
           "volumeRaw": 5000,
           "category": "news",
@@ -560,7 +558,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "양자컴·보안주, AI발 보안 위협 우려에 라닉스 상한가·엑스게이트 24% 급등"
+            "AI發 암호체계 위협에 보안·양자주 급등…가상화폐주 급락(종합)"
           ]
         },
         {
@@ -670,7 +668,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 98,
           "velocity": "new",
@@ -686,7 +684,7 @@
           "keyword": "SON TUNG M-TP | SUPERCAR | OFFICIAL MUSIC VIDEO",
           "keywordEn": "SON TUNG M-TP | SUPERCAR | OFFICIAL MUSIC VIDEO",
           "volume": "2M+",
-          "volumeRaw": 2925489,
+          "volumeRaw": 2932027,
           "category": "music",
           "temperature": 60,
           "velocity": "new",
@@ -702,7 +700,7 @@
           "keyword": "Love is Blind (Feat. Jung Kook of BTS)",
           "keywordEn": "Love is Blind (Feat. Jung Kook of BTS)",
           "volume": "2M+",
-          "volumeRaw": 2567882,
+          "volumeRaw": 2575172,
           "category": "news",
           "temperature": 56,
           "velocity": "steady",
@@ -766,7 +764,7 @@
           "keyword": "映画『リバイアサン』予告映像｜主題歌：King Gnu「人間未遂」｜2/11(木・祝)公開",
           "keywordEn": "Movie “Leviathan” trailer video | Theme song: King Gnu “Human Attempt” | Released on 2/11 (Thursday/Holiday)",
           "volume": "346K+",
-          "volumeRaw": 346121,
+          "volumeRaw": 346302,
           "category": "music",
           "temperature": 22,
           "velocity": "rising",
@@ -781,8 +779,8 @@
           "rank": 8,
           "keyword": "'Spectre 35' Update Trailer / War Thunder",
           "keywordEn": "'Spectre 35' Update Trailer / War Thunder",
-          "volume": "280K+",
-          "volumeRaw": 280843,
+          "volume": "283K+",
+          "volumeRaw": 283019,
           "category": "movies",
           "temperature": 35,
           "velocity": "new",
@@ -833,7 +831,7 @@
           "volumeRaw": 1000,
           "category": "news",
           "temperature": 13,
-          "velocity": "rising",
+          "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
@@ -843,19 +841,17 @@
         },
         {
           "rank": 12,
-          "keyword": "forbes japan",
-          "keywordEn": "forbes japan",
-          "volume": "1K+",
-          "volumeRaw": 1000,
+          "keyword": "松原快",
+          "keywordEn": "Songyuan Express",
+          "volume": "200",
+          "volumeRaw": 200,
           "category": "news",
           "temperature": 11,
-          "velocity": "steady",
+          "velocity": "rising",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
-          "relatedNews": [
-            "米上院でのフアン氏追及、6つのポイント"
-          ]
+          "relatedNews": []
         },
         {
           "rank": 13,
@@ -927,7 +923,7 @@
           "volumeRaw": 200,
           "category": "news",
           "temperature": 5,
-          "velocity": "new",
+          "velocity": "steady",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
@@ -980,7 +976,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "iiONDOがICEx＆Lienelと激突！「ダンエビ祭」2月に開催、近藤駿太「創世と八神の大暴れをぜひ期待して」（コメントあり）"
+            "【公開収録】EBiDANと一緒に2027年を盛り上げる「ダンエビ祭」チケット最速先行スタート"
           ]
         }
       ]
@@ -994,7 +990,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -1010,7 +1006,7 @@
           "keyword": "Love is Blind (Feat. Jung Kook of BTS)",
           "keywordEn": "Love is Blind (Feat. Jung Kook of BTS)",
           "volume": "2M+",
-          "volumeRaw": 2567882,
+          "volumeRaw": 2575172,
           "category": "news",
           "temperature": 58,
           "velocity": "new",
@@ -1057,8 +1053,8 @@
           "rank": 5,
           "keyword": "ZOMBIE APOCALYPSE vs. Doomsday BUS (Minecraft)",
           "keywordEn": "ZOMBIE APOCALYPSE vs. Doomsday BUS (Minecraft)",
-          "volume": "517K+",
-          "volumeRaw": 517260,
+          "volume": "519K+",
+          "volumeRaw": 519269,
           "category": "news",
           "temperature": 32,
           "velocity": "steady",
@@ -1073,17 +1069,15 @@
           "rank": 6,
           "keyword": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 ✨ Best Holiday Songs",
           "keywordEn": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 ✨ Best Holiday Songs",
-          "volume": "393K+",
-          "volumeRaw": 393975,
+          "volume": "395K+",
+          "volumeRaw": 395263,
           "category": "music",
           "temperature": 34,
           "velocity": "rising",
           "isGlobal": true,
           "source": "youtube",
           "description": "🎄🎅 Enjoy the magic of the holiday season with Top 50 Christmas Songs of All Time! Discover the best Christmas music playlist featuring timeless holiday classics, unforgettable Christmas hits, and beau",
-          "relatedNews": [
-            "Ballmer Peak - Wikipedia"
-          ],
+          "relatedNews": [],
           "youtubeId": "3Q5yJAaqvUQ",
           "channelTitle": "Snowlume Christmas Music"
         },
@@ -1091,8 +1085,8 @@
           "rank": 7,
           "keyword": "'Spectre 35' Update Trailer / War Thunder",
           "keywordEn": "'Spectre 35' Update Trailer / War Thunder",
-          "volume": "280K+",
-          "volumeRaw": 280843,
+          "volume": "283K+",
+          "volumeRaw": 283019,
           "category": "movies",
           "temperature": 37,
           "velocity": "new",
@@ -1124,7 +1118,7 @@
           "keyword": "Ren - State Of The Arts",
           "keywordEn": "Ren - State Of The Arts",
           "volume": "175K+",
-          "volumeRaw": 175012,
+          "volumeRaw": 175933,
           "category": "news",
           "temperature": 17,
           "velocity": "new",
@@ -1228,7 +1222,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Dribbles: Cavs finally give everyone something else to talk about"
+            "Miami, Cavs too hot on milestone night in NBA"
           ]
         },
         {
@@ -1292,7 +1286,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "David Beckham told Man United takeover would be 'statement' as he sends message to club"
+            "Poch & Becks"
           ]
         },
         {
@@ -1322,7 +1316,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -1338,7 +1332,7 @@
           "keyword": "SON TUNG M-TP | SUPERCAR | OFFICIAL MUSIC VIDEO",
           "keywordEn": "SON TUNG M-TP | SUPERCAR | OFFICIAL MUSIC VIDEO",
           "volume": "2M+",
-          "volumeRaw": 2925489,
+          "volumeRaw": 2932027,
           "category": "music",
           "temperature": 60,
           "velocity": "new",
@@ -1354,7 +1348,7 @@
           "keyword": "Love is Blind (Feat. Jung Kook of BTS)",
           "keywordEn": "Love is Blind (Feat. Jung Kook of BTS)",
           "volume": "2M+",
-          "volumeRaw": 2567882,
+          "volumeRaw": 2575172,
           "category": "news",
           "temperature": 56,
           "velocity": "new",
@@ -1369,8 +1363,8 @@
           "rank": 4,
           "keyword": "'Spectre 35' Update Trailer / War Thunder",
           "keywordEn": "'Spectre 35' Update Trailer / War Thunder",
-          "volume": "280K+",
-          "volumeRaw": 280843,
+          "volume": "283K+",
+          "volumeRaw": 283019,
           "category": "movies",
           "temperature": 43,
           "velocity": "new",
@@ -1418,7 +1412,7 @@
           "keyword": "Wer TRAUT sich MEHR!? 🫪 mit Tim Vollert, Wichtiger, Hamed, Rohat, Nici & Huy (s/o PietSmiet)",
           "keywordEn": "Who DARES MORE!? 🫪 with Tim Vollert, Importanter, Hamed, Rohat, Nici & Huy (s/o PietSmiet)",
           "volume": "95K+",
-          "volumeRaw": 95163,
+          "volumeRaw": 95508,
           "category": "news",
           "temperature": 21,
           "velocity": "steady",
@@ -1434,16 +1428,14 @@
           "keyword": "Das Iron Man Gameplay sieht FANTASTISCH aus! Trailer-Analyse | Gaming News",
           "keywordEn": "Das Iron Man Gameplay sieht FANTASTISCH aus! Trailer-Analyse | Gaming News",
           "volume": "75K+",
-          "volumeRaw": 75271,
+          "volumeRaw": 75316,
           "category": "movies",
           "temperature": 19,
           "velocity": "new",
           "isGlobal": false,
           "source": "youtube",
           "description": "Jeden Tag präsentieren wir euch die spannendsten Themen der Gaming-Welt. Das sind unsere Themen am Donnerstag, den 03.12.2026:\n\n00:00 Intro\n00:22 Iron Man: Reveal Trailer zeigt Gameplay!\n02:21 GTA 6: ",
-          "relatedNews": [
-            "「 SIPA 」 Heavy rain causes a city - wide flood disaster in Bangkok , Thailand"
-          ],
+          "relatedNews": [],
           "youtubeId": "8WI8rEJfvdo",
           "channelTitle": "GameStar"
         },
@@ -1484,7 +1476,7 @@
           "keyword": "BANTU NATION X GZUZ X MUCCO - International (Official Video)",
           "keywordEn": "BANTU NATION X GZUZ X MUCCO - International (Official Video)",
           "volume": "9K+",
-          "volumeRaw": 9733,
+          "volumeRaw": 9741,
           "category": "news",
           "temperature": 13,
           "velocity": "steady",
@@ -1646,9 +1638,9 @@
         {
           "rank": 1,
           "keyword": "मोर करेजा हो | Power Star #Pawan Singh  | Mor Kareja Ho | Ft. Priya Raghuwanshi | New Bhojpuri Song",
-          "keywordEn": "Peacock Kareja Ho Power Star #Pawan Singh | More Kareja Ho | Ft. Priya Raghuwanshi New Bhojpuri Song",
+          "keywordEn": "Peacock Kareja Ho Power Star #Pawan Singh | More Kareja Ho | Ft. Priya Raghuvanshi New Bhojpuri Song",
           "volume": "14M+",
-          "volumeRaw": 14483658,
+          "volumeRaw": 14495565,
           "category": "music",
           "temperature": 83,
           "velocity": "new",
@@ -1664,7 +1656,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 96,
           "velocity": "new",
@@ -1696,7 +1688,7 @@
           "keyword": "Athimanoharam - Official Teaser | Mohanlal | Tharun Moorthy | Ashiq Usman | Jakes Bejoy",
           "keywordEn": "Athimanoharam - Official Teaser | Mohanlal | Tharun Moorthy | Ashiq Usman | Jakes Bejoy",
           "volume": "3M+",
-          "volumeRaw": 3644227,
+          "volumeRaw": 3645968,
           "category": "movies",
           "temperature": 45,
           "velocity": "rising",
@@ -1712,7 +1704,7 @@
           "keyword": "Rajan Vagaiyaraa Title Announcement | Vetri Maaran | Ken | Sai Abhyankkar | Kalaippuli S Thanu",
           "keywordEn": "Rajan Vagaiyaraa Title Announcement | Vetri Maaran | Ken | Sai Abhyankkar | Kalaippuli S Thanu",
           "volume": "2M+",
-          "volumeRaw": 2308129,
+          "volumeRaw": 2310276,
           "category": "news",
           "temperature": 36,
           "velocity": "rising",
@@ -1735,9 +1727,7 @@
           "isGlobal": false,
           "source": "youtube",
           "description": "History is being made in Geneva! ♟️🏆 Follow all the action from the Salesforce FIDE World Championship 2026, where reigning World Champion Gukesh D (India) defends his crown against challenger Javokhi",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "k4rLPdO4u6o",
           "channelTitle": "ChessBase India"
         },
@@ -1753,9 +1743,7 @@
           "isGlobal": false,
           "source": "youtube",
           "description": "As you guys know the drill like, comment and subscribe.\n\nInstagram - https://www.instagram.com/snaxgaming/\n\nDiscord - https://discord.gg/RXQEmY2UdB\n\nFb - https://www.facebook.com/SnaxGamingBGMI/\n\nTwit",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "__YEiOByJvM",
           "channelTitle": "Snax Gaming"
         },
@@ -1764,7 +1752,7 @@
           "keyword": "#Video | गवानावा ना जाईब रे | #Shilpi Raj का आ गया लगन का सबसे ब्लास्ट | Gawanawa Na Jaib Re | #Song",
           "keywordEn": "#Video | Gwanawa Na Jaib Re | #Shilpi Raj's biggest blast of dedication has arrived. We don't want to say anything. #Song",
           "volume": "1M+",
-          "volumeRaw": 1890887,
+          "volumeRaw": 1892352,
           "category": "music",
           "temperature": 28,
           "velocity": "new",
@@ -1787,9 +1775,7 @@
           "isGlobal": false,
           "source": "youtube",
           "description": "#Video राजा हो #Akshara Singh & Chandra Shekhar Ojha | New Bhojpuri Song 2026 | Raja Ho\n\n► Subscribe Now :- https://bit.ly/2w5dtNp\n► Album :-  राजा हो\n► Song :- Raja Ho\n► Singer :- Akshara Singh & Cha",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "T54QTnVzPX4",
           "channelTitle": "Akshara Singh"
         },
@@ -1798,7 +1784,7 @@
           "keyword": "Eetha | Official Trailer | Shraddha Kapoor | Randeep H | Dinesh V | Laxman U | In Cinemas 4th Dec",
           "keywordEn": "Eetha | Official Trailer | Shraddha Kapoor | Randeep H | Dinesh V | Laxman U | In Cinemas 4th Dec",
           "volume": "642K+",
-          "volumeRaw": 642088,
+          "volumeRaw": 642186,
           "category": "movies",
           "temperature": 18,
           "velocity": "new",
@@ -1838,7 +1824,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Stocks to Watch Today: KSH International, Paras Defence, Azad Engineering, Sky Gold, Signature Global,..."
+            "Stocks in news: Tata Steel, TVS Motor, IEX, Sky Gold, Paras Defence and Dr Reddy’s Labs"
           ]
         },
         {
@@ -1978,7 +1964,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -1994,7 +1980,7 @@
           "keyword": "Love is Blind (Feat. Jung Kook of BTS)",
           "keywordEn": "Love is Blind (Feat. Jung Kook of BTS)",
           "volume": "2M+",
-          "volumeRaw": 2567882,
+          "volumeRaw": 2575172,
           "category": "news",
           "temperature": 58,
           "velocity": "steady",
@@ -2010,7 +1996,7 @@
           "keyword": "EU FUI UM PÉSSIMO SALVA-VIDAS PORQUE EU TAVA JOGANDO GTA VI!",
           "keywordEn": "I WAS A TERRIBLE LIFESAVER BECAUSE I WAS PLAYING GTA VI!",
           "volume": "1M+",
-          "volumeRaw": 1666414,
+          "volumeRaw": 1673464,
           "category": "news",
           "temperature": 37,
           "velocity": "rising",
@@ -2024,9 +2010,9 @@
         {
           "rank": 4,
           "keyword": "GÊNIO QUIZ FELIPE NETO - JOGUEI DE NOVO APÓS 1 DÉCADA!",
-          "keywordEn": "GENIUS QUIZ FELIPE NETO - I PLAYED IT AGAIN AFTER 1 DECADE!",
+          "keywordEn": "GÊNIO QUIZ FELIPE NETO - I PLAYED IT AGAIN AFTER 1 DECADE!",
           "volume": "506K+",
-          "volumeRaw": 506402,
+          "volumeRaw": 506465,
           "category": "news",
           "temperature": 29,
           "velocity": "steady",
@@ -2041,8 +2027,8 @@
           "rank": 5,
           "keyword": "Jogo do Homem de Ferro PRIMEIRO TRAILER está SURPREENDENTE",
           "keywordEn": "Iron Man Game FIRST TRAILER is AMAZING",
-          "volume": "258K+",
-          "volumeRaw": 258628,
+          "volume": "260K+",
+          "volumeRaw": 260650,
           "category": "movies",
           "temperature": 26,
           "velocity": "new",
@@ -2073,8 +2059,8 @@
           "rank": 7,
           "keyword": "Vingadores: Doomsday Trailer Final (Marvel Day) - A MIM, MEUS NERDS!",
           "keywordEn": "Vingadores: Doomsday Trailer Final (Marvel Day) - A MIM, MEUS NERDS!",
-          "volume": "121K+",
-          "volumeRaw": 121405,
+          "volume": "123K+",
+          "volumeRaw": 123194,
           "category": "movies",
           "temperature": 21,
           "velocity": "new",
@@ -2089,8 +2075,8 @@
           "rank": 8,
           "keyword": "Wesley Safadão - Boy do Carrão - Viva WS no Modo Prime",
           "keywordEn": "Wesley Safadão - Boy do Carrão - Viva WS no Modo Prime",
-          "volume": "67K+",
-          "volumeRaw": 67932,
+          "volume": "69K+",
+          "volumeRaw": 69043,
           "category": "news",
           "temperature": 19,
           "velocity": "rising",
@@ -2121,8 +2107,8 @@
           "rank": 10,
           "keyword": "2.⁠ ⁠OK, TABOM! (Niink, NandaTsunami, Veigh, G.A, Ghard) [Mixtape Supernova Vol.2]",
           "keywordEn": "2. ⁠OK, TABOM! (Niink, NandaTsunami, Veigh, G.A, Ghard) [Mixtape Supernova Vol.2]",
-          "volume": "12K+",
-          "volumeRaw": 12588,
+          "volume": "14K+",
+          "volumeRaw": 14538,
           "category": "news",
           "temperature": 15,
           "velocity": "new",
@@ -2178,7 +2164,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Va Almeyda con Garza y De la Rosa ante Chivas"
+            "¡Tala Rangel evita el primero de Rayados! De la Rosa saca bombazo pero hay portero"
           ]
         },
         {
@@ -2304,7 +2290,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -2335,8 +2321,8 @@
           "rank": 3,
           "keyword": "j'arrête les vidéos Minecraft.",
           "keywordEn": "I'm stopping Minecraft videos.",
-          "volume": "336K+",
-          "volumeRaw": 336967,
+          "volume": "337K+",
+          "volumeRaw": 337598,
           "category": "news",
           "temperature": 30,
           "velocity": "rising",
@@ -2400,7 +2386,7 @@
           "keyword": "Marvel's IRON MAN : Le TRAILER EST SORTI et je suis... un peu partagé ! 💥Réactions et Analyse",
           "keywordEn": "Marvel's IRON MAN: THE TRAILER IS RELEASED and I'm... a little torn! 💥Reactions and Analysis",
           "volume": "44K+",
-          "volumeRaw": 44524,
+          "volumeRaw": 44563,
           "category": "movies",
           "temperature": 21,
           "velocity": "new",
@@ -2416,7 +2402,7 @@
           "keyword": "Il n’y a rien à voir | Bande-annonce de Hudson | Overwatch",
           "keywordEn": "There is nothing to see | Hudson Trailer | Overwatch",
           "volume": "40K+",
-          "volumeRaw": 40047,
+          "volumeRaw": 40124,
           "category": "movies",
           "temperature": 19,
           "velocity": "new",
@@ -2448,7 +2434,7 @@
           "keyword": "EGLISE & GRILLZ",
           "keywordEn": "EGLISE & GRILLZ",
           "volume": "9K+",
-          "volumeRaw": 9619,
+          "volumeRaw": 9792,
           "category": "news",
           "temperature": 15,
           "velocity": "steady",
@@ -2511,8 +2497,8 @@
           "rank": 14,
           "keyword": "vague de froid",
           "keywordEn": "vague de froid",
-          "volume": "500",
-          "volumeRaw": 500,
+          "volume": "1K+",
+          "volumeRaw": 1000,
           "category": "news",
           "temperature": 7,
           "velocity": "new",
@@ -2547,7 +2533,7 @@
           "volumeRaw": 200,
           "category": "news",
           "temperature": 5,
-          "velocity": "rising",
+          "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
@@ -2568,11 +2554,27 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on Utah Jazz at Portland Trail Blazers"
+            "Jazz vs. Trail Blazers Prediction, Odds and Best NBA Prop Bets for Thursday, Dec. 3"
           ]
         },
         {
           "rank": 18,
+          "keyword": "spurs de san antonio",
+          "keywordEn": "spurs de san antonio",
+          "volume": "100",
+          "volumeRaw": 100,
+          "category": "news",
+          "temperature": 5,
+          "velocity": "rising",
+          "isGlobal": false,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "Mavericks vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 4"
+          ]
+        },
+        {
+          "rank": 19,
           "keyword": "paulo fonseca",
           "keywordEn": "paulo fonseca",
           "volume": "100",
@@ -2588,25 +2590,9 @@
           ]
         },
         {
-          "rank": 19,
+          "rank": 20,
           "keyword": "rams – chiefs",
           "keywordEn": "rams – chiefs",
-          "volume": "100",
-          "volumeRaw": 100,
-          "category": "news",
-          "temperature": 5,
-          "velocity": "new",
-          "isGlobal": false,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "Use FanDuel promo code to get $200 bonus bets by targeting Chiefs-Rams picks, NFL Thursday Night Football"
-          ]
-        },
-        {
-          "rank": 20,
-          "keyword": "pmu",
-          "keywordEn": "pmu",
           "volume": "100",
           "volumeRaw": 100,
           "category": "news",
@@ -2616,7 +2602,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Une année qui termine bien pour un joueur à Faulquemont"
+            "Use FanDuel promo code to get $200 bonus bets by targeting Chiefs-Rams picks, NFL Thursday Night Football"
           ]
         }
       ]
@@ -2630,7 +2616,7 @@
           "keyword": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "keywordEn": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "volume": "20M+",
-          "volumeRaw": 20550289,
+          "volumeRaw": 20552712,
           "category": "movies",
           "temperature": 98,
           "velocity": "new",
@@ -2646,7 +2632,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 96,
           "velocity": "rising",
@@ -2662,7 +2648,7 @@
           "keyword": "SON TUNG M-TP | SUPERCAR | OFFICIAL MUSIC VIDEO",
           "keywordEn": "SON TUNG M-TP | SUPERCAR | OFFICIAL MUSIC VIDEO",
           "volume": "2M+",
-          "volumeRaw": 2925489,
+          "volumeRaw": 2932027,
           "category": "music",
           "temperature": 58,
           "velocity": "rising",
@@ -2685,9 +2671,7 @@
           "isGlobal": false,
           "source": "youtube",
           "description": "PGL Major Singapore 2026 - Counter-Strike 2\n\nTickets: https://ticketmaster.sg/activity/detail/26sg_pglcs2major\n\n📅 November 24 - December 13, 2026 | 📍 Singapore (Playoffs: Singapore Indoor Stadium)\n💰 $",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "xYCEktyTuPo",
           "channelTitle": "PGL"
         },
@@ -2696,7 +2680,7 @@
           "keyword": "Love is Blind (Feat. Jung Kook of BTS)",
           "keywordEn": "Love is Blind (Feat. Jung Kook of BTS)",
           "volume": "2M+",
-          "volumeRaw": 2567882,
+          "volumeRaw": 2575172,
           "category": "news",
           "temperature": 52,
           "velocity": "new",
@@ -2712,7 +2696,7 @@
           "keyword": "Marvel's Iron Man - Official Reveal Teaser Trailer",
           "keywordEn": "Marvel's Iron Man - Official Reveal Teaser Trailer",
           "volume": "2M+",
-          "volumeRaw": 2285812,
+          "volumeRaw": 2286203,
           "category": "movies",
           "temperature": 49,
           "velocity": "new",
@@ -2735,9 +2719,7 @@
           "isGlobal": false,
           "source": "youtube",
           "description": "Track Credits\nAlbum: Area 51\nSong: Pull Up\nSinger: Cheema Y\nLyrics: Cheema Y\nMusic: Gur Sidhu\nMix Master: B Sanjh\nVisual - ayechirag\nExecutive Producer: Nav Sandhu\nLabel: Brown Town Music",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "fggf2ZZOTlA",
           "channelTitle": "Brown Town Music"
         },
@@ -2761,8 +2743,8 @@
           "rank": 9,
           "keyword": "Meme Tonight",
           "keywordEn": "Meme Tonight",
-          "volume": "38K+",
-          "volumeRaw": 38972,
+          "volume": "39K+",
+          "volumeRaw": 39392,
           "category": "news",
           "temperature": 22,
           "velocity": "steady",
@@ -2944,7 +2926,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -2960,7 +2942,7 @@
           "keyword": "Love is Blind (Feat. Jung Kook of BTS)",
           "keywordEn": "Love is Blind (Feat. Jung Kook of BTS)",
           "volume": "2M+",
-          "volumeRaw": 2567882,
+          "volumeRaw": 2575172,
           "category": "news",
           "temperature": 58,
           "velocity": "new",
@@ -2975,8 +2957,8 @@
           "rank": 3,
           "keyword": "BUNKER SECRETO vs DINOSAURIOS GIGANTES en Minecraft!",
           "keywordEn": "BUNKER SECRETO vs DINOSAURIOS GIGANTES en Minecraft!",
-          "volume": "718K+",
-          "volumeRaw": 718384,
+          "volume": "726K+",
+          "volumeRaw": 726383,
           "category": "news",
           "temperature": 42,
           "velocity": "new",
@@ -2991,8 +2973,8 @@
           "rank": 4,
           "keyword": "Reencarné como el hijo MÁS DÉBIL del REY, pero lo RETÉ por su CORONA 👑💪 | Animación de Roblox",
           "keywordEn": "I was reincarnated as the WEAKEST son of the KING, but I CHALLENGED him for his CROWN 👑💪 | Roblox animation",
-          "volume": "541K+",
-          "volumeRaw": 541256,
+          "volume": "544K+",
+          "volumeRaw": 544137,
           "category": "news",
           "temperature": 44,
           "velocity": "rising",
@@ -3008,7 +2990,7 @@
           "keyword": "LNMLDM - Hades66 (Official Video)",
           "keywordEn": "LNMLDM - Hades66 (Official Video)",
           "volume": "443K+",
-          "volumeRaw": 443697,
+          "volumeRaw": 443717,
           "category": "news",
           "temperature": 42,
           "velocity": "new",
@@ -3039,8 +3021,8 @@
           "rank": 7,
           "keyword": "Luis Miguel - Mi Gran Amor",
           "keywordEn": "Luis Miguel - Mi Gran Amor",
-          "volume": "95K+",
-          "volumeRaw": 95476,
+          "volume": "105K+",
+          "volumeRaw": 105728,
           "category": "news",
           "temperature": 31,
           "velocity": "rising",
@@ -3270,7 +3252,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -3286,7 +3268,7 @@
           "keyword": "Suzy Says",
           "keywordEn": "Suzy Says",
           "volume": "4M+",
-          "volumeRaw": 4665143,
+          "volumeRaw": 4671474,
           "category": "news",
           "temperature": 64,
           "velocity": "new",
@@ -3302,7 +3284,7 @@
           "keyword": "SON TUNG M-TP | SUPERCAR | OFFICIAL MUSIC VIDEO",
           "keywordEn": "SON TUNG M-TP | SUPERCAR | OFFICIAL MUSIC VIDEO",
           "volume": "2M+",
-          "volumeRaw": 2925489,
+          "volumeRaw": 2932027,
           "category": "music",
           "temperature": 58,
           "velocity": "new",
@@ -3318,7 +3300,7 @@
           "keyword": "Love is Blind (Feat. Jung Kook of BTS)",
           "keywordEn": "Love is Blind (Feat. Jung Kook of BTS)",
           "volume": "2M+",
-          "volumeRaw": 2567882,
+          "volumeRaw": 2575172,
           "category": "news",
           "temperature": 54,
           "velocity": "new",
@@ -3365,8 +3347,8 @@
           "rank": 7,
           "keyword": "ZOMBIE APOCALYPSE vs. Doomsday BUS (Minecraft)",
           "keywordEn": "ZOMBIE APOCALYPSE vs. Doomsday BUS (Minecraft)",
-          "volume": "517K+",
-          "volumeRaw": 517260,
+          "volume": "519K+",
+          "volumeRaw": 519269,
           "category": "news",
           "temperature": 28,
           "velocity": "steady",
@@ -3381,17 +3363,15 @@
           "rank": 8,
           "keyword": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 ✨ Best Holiday Songs",
           "keywordEn": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 ✨ Best Holiday Songs",
-          "volume": "393K+",
-          "volumeRaw": 393975,
+          "volume": "395K+",
+          "volumeRaw": 395263,
           "category": "music",
           "temperature": 30,
           "velocity": "rising",
           "isGlobal": true,
           "source": "youtube",
           "description": "🎄🎅 Enjoy the magic of the holiday season with Top 50 Christmas Songs of All Time! Discover the best Christmas music playlist featuring timeless holiday classics, unforgettable Christmas hits, and beau",
-          "relatedNews": [
-            "Ballmer Peak - Wikipedia"
-          ],
+          "relatedNews": [],
           "youtubeId": "3Q5yJAaqvUQ",
           "channelTitle": "Snowlume Christmas Music"
         },
@@ -3415,8 +3395,8 @@
           "rank": 10,
           "keyword": "'Spectre 35' Update Trailer / War Thunder",
           "keywordEn": "'Spectre 35' Update Trailer / War Thunder",
-          "volume": "280K+",
-          "volumeRaw": 280843,
+          "volume": "283K+",
+          "volumeRaw": 283019,
           "category": "movies",
           "temperature": 31,
           "velocity": "new",
@@ -3488,7 +3468,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Why Detective Bobby Reyes Made a Cameo on SVU Season 28"
+            "Who plays Khan on Law and Order Special Victims Unit"
           ]
         },
         {
@@ -3598,7 +3578,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 98,
           "velocity": "new",
@@ -3614,7 +3594,7 @@
           "keyword": "Love is Blind (Feat. Jung Kook of BTS)",
           "keywordEn": "Love is Blind (Feat. Jung Kook of BTS)",
           "volume": "2M+",
-          "volumeRaw": 2567882,
+          "volumeRaw": 2575172,
           "category": "news",
           "temperature": 58,
           "velocity": "rising",
@@ -3629,8 +3609,8 @@
           "rank": 3,
           "keyword": "ОНИ УБИЛИ XBOX",
           "keywordEn": "THEY KILLED THE XBOX",
-          "volume": "569K+",
-          "volumeRaw": 569719,
+          "volume": "570K+",
+          "volumeRaw": 570290,
           "category": "news",
           "temperature": 31,
           "velocity": "new",
@@ -3646,7 +3626,7 @@
           "keyword": "КАТАКОМБЫ! Месть \"КЛАНУ ДРЕВНИХ\" в RUST",
           "keywordEn": "CATACOMBS! Revenge on the \"CLAN OF THE ANCIENTS\" in RUST",
           "volume": "446K+",
-          "volumeRaw": 446511,
+          "volumeRaw": 446995,
           "category": "news",
           "temperature": 29,
           "velocity": "rising",
@@ -3661,17 +3641,15 @@
           "rank": 5,
           "keyword": "TEAM SPIRIT: PGL SINGAPORE MAJOR 2026. VLOG 1",
           "keywordEn": "TEAM SPIRIT: PGL SINGAPORE MAJOR 2026. VLOG 1",
-          "volume": "171K+",
-          "volumeRaw": 171646,
+          "volume": "172K+",
+          "volumeRaw": 172044,
           "category": "news",
           "temperature": 25,
           "velocity": "steady",
           "isGlobal": false,
           "source": "youtube",
           "description": "Первый влог с заключительного турнира года в Сингапуре! Сегодня мы отправимся к парнями чтобы посмотреть на их подготовку, обсудим буткемп, сходим на медиадень и сыграем наш первый матч против команды",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "dkr7N3uLRho",
           "channelTitle": "Team Spirit CS"
         },
@@ -3680,16 +3658,14 @@
           "keyword": "Новый хит 2026! Амишка - Вот такой",
           "keywordEn": "New hit 2026! Amishka - Like this",
           "volume": "115K+",
-          "volumeRaw": 115342,
+          "volumeRaw": 115370,
           "category": "news",
           "temperature": 23,
           "velocity": "new",
           "isGlobal": false,
           "source": "youtube",
           "description": "Слушайте песню на площадках: https://zvonko.link/2AF5B2A\n\nОфициальный паблик ВК: https://vk.ru/amishkasinger\n\n♥ **Добро пожаловать на официальный YouTube-канал певицы Амишки!** ♥ \n\n🎶 Здесь живёт музык",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "RwWH416xPhc",
           "channelTitle": "Амишка"
         },
@@ -3698,7 +3674,7 @@
           "keyword": "AIMOROZ X — ТЫ МАЛЫШКА ПРИХОДИ | Official Visualizer",
           "keywordEn": "AIMOROZ X - YOU COME BABY | Official Visualizer",
           "volume": "72K+",
-          "volumeRaw": 72065,
+          "volumeRaw": 72118,
           "category": "news",
           "temperature": 21,
           "velocity": "steady",
@@ -3730,7 +3706,7 @@
           "keyword": "Не случайно",
           "keywordEn": "Not by chance",
           "volume": "26K+",
-          "volumeRaw": 26908,
+          "volumeRaw": 26909,
           "category": "news",
           "temperature": 17,
           "velocity": "new",
@@ -3928,7 +3904,7 @@
           "keyword": "Love is Blind (Feat. Jung Kook of BTS)",
           "keywordEn": "Love is Blind (Feat. Jung Kook of BTS)",
           "volume": "2M+",
-          "volumeRaw": 2567882,
+          "volumeRaw": 2575172,
           "category": "news",
           "temperature": 60,
           "velocity": "new",
@@ -3991,17 +3967,15 @@
           "rank": 5,
           "keyword": "Ho unito TUTTI gli INDIZI: ecco come andrà DAVVERO AVENGERS DOOMSDAY (e SECRET WARS)",
           "keywordEn": "I've put together ALL the clues: here's how AVENGERS DOOMSDAY (and SECRET WARS) REALLY will go",
-          "volume": "158K+",
-          "volumeRaw": 158963,
+          "volume": "159K+",
+          "volumeRaw": 159315,
           "category": "news",
           "temperature": 25,
           "velocity": "rising",
           "isGlobal": false,
           "source": "youtube",
           "description": "Ho analizzato attentamente ogni singolo trailer e unito gli indizi: ecco la mia teoria su come andrà davvero AVENGERS DOOMSDAY!\n\nSegui il podcast \"Caleel si lamenta\" su Spotify: https://open.spotify.c",
-          "relatedNews": [
-            "Ballmer Peak - Wikipedia"
-          ],
+          "relatedNews": [],
           "youtubeId": "DHu8RdmsK7Q",
           "channelTitle": "Caleel"
         },
@@ -4010,7 +3984,7 @@
           "keyword": "(non ci credo!!) FOLLIA TOTALE... - GTA VI [Walkthrough Gameplay ITA - PARTE 25]",
           "keywordEn": "(non ci credo!!) FOLLIA TOTALE... - GTA VI [Walkthrough Gameplay ITA - PARTE 25]",
           "volume": "132K+",
-          "volumeRaw": 132897,
+          "volumeRaw": 132967,
           "category": "news",
           "temperature": 23,
           "velocity": "rising",
@@ -4041,8 +4015,8 @@
           "rank": 8,
           "keyword": "Marvel's Iron Man | Reveal Trailer Ufficiale | In arrivo nel 2027",
           "keywordEn": "Marvel's Iron Man | Reveal Trailer Ufficiale | In arrivo nel 2027",
-          "volume": "83K+",
-          "volumeRaw": 83931,
+          "volume": "84K+",
+          "volumeRaw": 84148,
           "category": "movies",
           "temperature": 19,
           "velocity": "new",
@@ -4256,7 +4230,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -4272,7 +4246,7 @@
           "keyword": "Marvel's Iron Man - Official Reveal Teaser Trailer",
           "keywordEn": "Marvel's Iron Man - Official Reveal Teaser Trailer",
           "volume": "2M+",
-          "volumeRaw": 2285812,
+          "volumeRaw": 2286203,
           "category": "movies",
           "temperature": 57,
           "velocity": "new",
@@ -4327,10 +4301,7 @@
           "isGlobal": true,
           "source": "youtube",
           "description": "Like para saber en que se va a gastar mi hijo 2 millones de $\n\nStreams: https://www.twitch.tv/Rubius\nMi Tienda: https://madkat.net\nDiscord: https://discord.gg/rubius",
-          "relatedNews": [
-            "今年汽车出口有望突破1000万辆 _ 百度搜索",
-            "国考排名第一的岗位竞争超6000 : 1 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "t6qnNMOWM4w",
           "channelTitle": "Rubius Z"
         },
@@ -4339,16 +4310,14 @@
           "keyword": "La Carrera Mas Extrema de Todo GTA VI…",
           "keywordEn": "The Most Extreme Race in All of GTA VI…",
           "volume": "485K+",
-          "volumeRaw": 485168,
+          "volumeRaw": 485392,
           "category": "news",
           "temperature": 25,
           "velocity": "new",
           "isGlobal": false,
           "source": "youtube",
           "description": "El que gane la carrera más extrema en GTA VI se lleva premio!\n\nBAGBOYZ\nPlex: https://www.instagram.com/plex/\nKrufy: https://www.instagram.com/krufyyy/?hl=es\nAdrian: https://www.instagram.com/adribylus",
-          "relatedNews": [
-            "Ballmer Peak - Wikipedia"
-          ],
+          "relatedNews": [],
           "youtubeId": "yzWsJe241TA",
           "channelTitle": "BagBoyz Two"
         },
@@ -4357,7 +4326,7 @@
           "keyword": "LNMLDM - Hades66 (Official Video)",
           "keywordEn": "LNMLDM - Hades66 (Official Video)",
           "volume": "443K+",
-          "volumeRaw": 443697,
+          "volumeRaw": 443717,
           "category": "news",
           "temperature": 38,
           "velocity": "rising",
@@ -4404,8 +4373,8 @@
           "rank": 10,
           "keyword": "MORAD - PA MI [VIDEO OFICIAL]",
           "keywordEn": "MORAD - PA MI [VIDEO OFICIAL]",
-          "volume": "50K+",
-          "volumeRaw": 50187,
+          "volume": "51K+",
+          "volumeRaw": 51008,
           "category": "news",
           "temperature": 15,
           "velocity": "new",
@@ -4509,7 +4478,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Jarrett Allen News: Double-doubles in win"
+            "Miami, Cavs too hot on milestone night in NBA"
           ]
         },
         {
@@ -4525,7 +4494,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Klay Thompson Passes Ray Allen for 3rd All-Time in Heat Win"
+            "GAMETHREAD: Miami Heat (13-7) hope to extend win streak against Washington Wizards (7-14)"
           ]
         },
         {
@@ -4587,7 +4556,7 @@
           "keyword": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "keywordEn": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "volume": "20M+",
-          "volumeRaw": 20550289,
+          "volumeRaw": 20552712,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -4603,17 +4572,14 @@
           "keyword": "50,000 Player Minecraft War: Nether VS Overworld",
           "keywordEn": "50,000 Player Minecraft War: Nether VS Overworld",
           "volume": "12M+",
-          "volumeRaw": 12670491,
+          "volumeRaw": 12670568,
           "category": "sports",
           "temperature": 96,
           "velocity": "rising",
           "isGlobal": true,
           "source": "youtube",
           "description": "On the Unstable SMP, the world is split into three different dimensions: the Overworld, the Nether, and the End. For years, all three of the these dimensions lived in peace... but that all changed whe",
-          "relatedNews": [
-            "今年汽车出口有望突破1000万辆 _ 百度搜索",
-            "国考排名第一的岗位竞争超6000 : 1 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "-YEo4K3UcRk",
           "channelTitle": "Parrot"
         },
@@ -4622,7 +4588,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 94,
           "velocity": "new",
@@ -4670,7 +4636,7 @@
           "keyword": "Marvel's Iron Man - Official Reveal Teaser Trailer",
           "keywordEn": "Marvel's Iron Man - Official Reveal Teaser Trailer",
           "volume": "2M+",
-          "volumeRaw": 2285812,
+          "volumeRaw": 2286203,
           "category": "movies",
           "temperature": 49,
           "velocity": "new",
@@ -4702,7 +4668,7 @@
           "keyword": "my mom passed away",
           "keywordEn": "my mom passed away",
           "volume": "1M+",
-          "volumeRaw": 1150958,
+          "volumeRaw": 1151005,
           "category": "news",
           "temperature": 24,
           "velocity": "new",
@@ -4718,7 +4684,7 @@
           "keyword": "De Tuinslang (VVD) | Even Tot Hier | Seizoen 15",
           "keywordEn": "De Tuinslang (VVD) | Even Tot Hier | Seizoen 15",
           "volume": "85K+",
-          "volumeRaw": 85615,
+          "volumeRaw": 85618,
           "category": "news",
           "temperature": 17,
           "velocity": "steady",
@@ -4916,7 +4882,7 @@
           "keyword": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "keywordEn": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "volume": "85M+",
-          "volumeRaw": 85467576,
+          "volumeRaw": 85469539,
           "category": "movies",
           "temperature": 98,
           "velocity": "new",
@@ -4932,7 +4898,7 @@
           "keyword": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "keywordEn": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "volume": "20M+",
-          "volumeRaw": 20550289,
+          "volumeRaw": 20552712,
           "category": "movies",
           "temperature": 96,
           "velocity": "rising",
@@ -4948,17 +4914,14 @@
           "keyword": "50,000 Player Minecraft War: Nether VS Overworld",
           "keywordEn": "50,000 Player Minecraft War: Nether VS Overworld",
           "volume": "12M+",
-          "volumeRaw": 12670491,
+          "volumeRaw": 12670568,
           "category": "sports",
           "temperature": 94,
           "velocity": "rising",
           "isGlobal": true,
           "source": "youtube",
           "description": "On the Unstable SMP, the world is split into three different dimensions: the Overworld, the Nether, and the End. For years, all three of the these dimensions lived in peace... but that all changed whe",
-          "relatedNews": [
-            "今年汽车出口有望突破1000万辆 _ 百度搜索",
-            "国考排名第一的岗位竞争超6000 : 1 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "-YEo4K3UcRk",
           "channelTitle": "Parrot"
         },
@@ -4990,9 +4953,7 @@
           "isGlobal": false,
           "source": "youtube",
           "description": "Written by: Ali Al Mawla \nMusic Production by: Salah El Kurdi \nArrangement, Mix & Mastering: Mark AbdelNour\nVocal Recording: Elie Barbar studio Hadi Charara\nDirected by: Rahaf Sarkis\nDigital Distribut",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "pfa2qHKNr08",
           "channelTitle": "Georges Wassouf"
         },
@@ -5008,9 +4969,7 @@
           "isGlobal": true,
           "source": "youtube",
           "description": "PGL Major Singapore 2026 - Counter-Strike 2\n\nTickets: https://ticketmaster.sg/activity/detail/26sg_pglcs2major\n\n📅 November 24 - December 13, 2026 | 📍 Singapore (Playoffs: Singapore Indoor Stadium)\n💰 $",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "iuay8vVYwzg",
           "channelTitle": "PGL"
         },
@@ -5019,7 +4978,7 @@
           "keyword": "Adam - Yemken (Official Music Video) | آدم - يمكن",
           "keywordEn": "Adam - Yemken (Official Music Video) | Adam - Maybe",
           "volume": "1M+",
-          "volumeRaw": 1525940,
+          "volumeRaw": 1526626,
           "category": "music",
           "temperature": 28,
           "velocity": "rising",
@@ -5035,16 +4994,14 @@
           "keyword": "Nassif Zeytoun - Hawdi Ouyoun [Official Music Video] (2026) / ناصيف زيتون - هودي عيون",
           "keywordEn": "Nassif Zeytoun - Hawdi Ouyoun [Official Music Video] (2026) / Nassif Zeytoun - Hoodie Ouyoun",
           "volume": "897K+",
-          "volumeRaw": 897779,
+          "volumeRaw": 897917,
           "category": "music",
           "temperature": 23,
           "velocity": "new",
           "isGlobal": false,
           "source": "youtube",
           "description": "Directed By: Richa Sarkis \nWritten & Composed By: Nabil Khoury\nArranged By: Omar Sabbagh\nProduced By: @Tstartproduction \nArtist Managament: Music is My Life\nDigital Distribution @WataryProduction \n\nLi",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "8N-ggF6RVLs",
           "channelTitle": "Nassif Zeytoun"
         },
@@ -5093,7 +5050,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Remembering the ‘Cheers’ Cast Members Who Have Died"
+            "Tim Cunningham, longtime bar patron on 'Cheers' and Little League baseball coach, dies at 80"
           ]
         },
         {
@@ -5157,7 +5114,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Russell Brand lodges appeal after rape and sexual assault convictions"
+            "Russell Brand to appeal against conviction for rape and sexual assault"
           ]
         },
         {
@@ -5237,7 +5194,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Efter 21 år fick dubbelmordet en lösning – sedan dök ny bevisning upp"
+            "Brattåsfallet: Nytt bevis bör fria dömde 45-åringen"
           ]
         }
       ]
@@ -5251,7 +5208,7 @@
           "keyword": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "keywordEn": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "volume": "85M+",
-          "volumeRaw": 85467576,
+          "volumeRaw": 85469539,
           "category": "movies",
           "temperature": 98,
           "velocity": "new",
@@ -5283,7 +5240,7 @@
           "keyword": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "keywordEn": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "volume": "20M+",
-          "volumeRaw": 20550289,
+          "volumeRaw": 20552712,
           "category": "movies",
           "temperature": 94,
           "velocity": "rising",
@@ -5299,17 +5256,14 @@
           "keyword": "50,000 Player Minecraft War: Nether VS Overworld",
           "keywordEn": "50,000 Player Minecraft War: Nether VS Overworld",
           "volume": "12M+",
-          "volumeRaw": 12670491,
+          "volumeRaw": 12670568,
           "category": "sports",
           "temperature": 92,
           "velocity": "rising",
           "isGlobal": true,
           "source": "youtube",
           "description": "On the Unstable SMP, the world is split into three different dimensions: the Overworld, the Nether, and the End. For years, all three of the these dimensions lived in peace... but that all changed whe",
-          "relatedNews": [
-            "今年汽车出口有望突破1000万辆 _ 百度搜索",
-            "国考排名第一的岗位竞争超6000 : 1 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "-YEo4K3UcRk",
           "channelTitle": "Parrot"
         },
@@ -5318,16 +5272,14 @@
           "keyword": "Rammstein - Live in Mexico City - Du Hast (Official Video)",
           "keywordEn": "Rammstein - Live in Mexico City - Du Hast (Official Video)",
           "volume": "6M+",
-          "volumeRaw": 6599662,
+          "volumeRaw": 6601042,
           "category": "news",
-          "temperature": 57,
+          "temperature": 58,
           "velocity": "steady",
           "isGlobal": false,
           "source": "youtube",
           "description": "\"Rammstein - Live in Mexico City\" – filmed over three sold-out nights at Mexico City’s Foro Sol in front of nearly 200,000 fans!\n\nOrder now: www.rammstein.com\n\n✚ Website: http://www.rammstein.com\n✚ Ra",
-          "relatedNews": [
-            "「 SIPA 」 Heavy rain causes a city - wide flood disaster in Bangkok , Thailand"
-          ],
+          "relatedNews": [],
           "youtubeId": "9OHE71sGjiU",
           "channelTitle": "Rammstein Official"
         },
@@ -5336,7 +5288,7 @@
           "keyword": "Don Toliver - Party With The Boys [Official Video]",
           "keywordEn": "Don Toliver - Party With The Boys [Official Video]",
           "volume": "5M+",
-          "volumeRaw": 5931673,
+          "volumeRaw": 5931914,
           "category": "news",
           "temperature": 52,
           "velocity": "new",
@@ -5359,9 +5311,7 @@
           "isGlobal": true,
           "source": "youtube",
           "description": "PGL Major Singapore 2026 - Counter-Strike 2\n\nTickets: https://ticketmaster.sg/activity/detail/26sg_pglcs2major\n\n📅 November 24 - December 13, 2026 | 📍 Singapore (Playoffs: Singapore Indoor Stadium)\n💰 $",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "iuay8vVYwzg",
           "channelTitle": "PGL"
         },
@@ -5385,8 +5335,8 @@
           "rank": 9,
           "keyword": "Hermitcraft 11: Episode 33 - Friends?",
           "keywordEn": "Hermitcraft 11: Episode 33 - Friends?",
-          "volume": "844K+",
-          "volumeRaw": 844413,
+          "volume": "845K+",
+          "volumeRaw": 845278,
           "category": "news",
           "temperature": 21,
           "velocity": "steady",
@@ -5401,17 +5351,15 @@
           "rank": 10,
           "keyword": "Freya Skye - crushed (one-take video)",
           "keywordEn": "Freya Skye - crushed (one-take video)",
-          "volume": "530K+",
-          "volumeRaw": 530713,
+          "volume": "531K+",
+          "volumeRaw": 531328,
           "category": "news",
           "temperature": 22,
           "velocity": "rising",
           "isGlobal": false,
           "source": "youtube",
           "description": "Freya Skye “crushed” OUT NOW\n\nListen on:\nSpotify:  https://open.spotify.com/album/0hJrkqOZw2ZizA28KGKYkN\nApple Music: https://apple.co/4zYmar6\nAmazon Music: http://music.amazon.com/albums/B0HRNHZFR8?t",
-          "relatedNews": [
-            "One - electron universe - Wikipedia"
-          ],
+          "relatedNews": [],
           "youtubeId": "9YqBc0zc-LU",
           "channelTitle": "FreyaSkyeVEVO"
         },
@@ -5444,7 +5392,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Berge fortvilte etter bom og annullering – Fulham-seieren glapp i London-oppgjør"
+            "Svensk lykketreff reddet Tottenham-poeng"
           ]
         },
         {
@@ -5586,7 +5534,7 @@
           "keyword": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "keywordEn": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "volume": "85M+",
-          "volumeRaw": 85467576,
+          "volumeRaw": 85469539,
           "category": "movies",
           "temperature": 98,
           "velocity": "new",
@@ -5602,7 +5550,7 @@
           "keyword": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "keywordEn": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "volume": "20M+",
-          "volumeRaw": 20550289,
+          "volumeRaw": 20552712,
           "category": "movies",
           "temperature": 96,
           "velocity": "rising",
@@ -5618,17 +5566,14 @@
           "keyword": "50,000 Player Minecraft War: Nether VS Overworld",
           "keywordEn": "50,000 Player Minecraft War: Nether VS Overworld",
           "volume": "12M+",
-          "volumeRaw": 12670491,
+          "volumeRaw": 12670568,
           "category": "sports",
           "temperature": 94,
           "velocity": "new",
           "isGlobal": true,
           "source": "youtube",
           "description": "On the Unstable SMP, the world is split into three different dimensions: the Overworld, the Nether, and the End. For years, all three of the these dimensions lived in peace... but that all changed whe",
-          "relatedNews": [
-            "今年汽车出口有望突破1000万辆 _ 百度搜索",
-            "国考排名第一的岗位竞争超6000 : 1 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "-YEo4K3UcRk",
           "channelTitle": "Parrot"
         },
@@ -5676,11 +5621,7 @@
           "isGlobal": false,
           "source": "youtube",
           "description": "🎄 Enjoy the Top 100 Christmas Songs of All Time 2027, featuring the best Pop Christmas hits, timeless holiday classics, and festive Christmas favorites. 🎅✨\n\nPerfect for decorating the Christmas tree, ",
-          "relatedNews": [
-            "亚运男子4×100混接中国四连冠 _ 百度搜索",
-            "今年汽车出口有望突破1000万辆 _ 百度搜索",
-            "Ballmer Peak - Wikipedia"
-          ],
+          "relatedNews": [],
           "youtubeId": "UMd7fcJd7Dc",
           "channelTitle": "Christmas Cozy Haven"
         },
@@ -5696,9 +5637,7 @@
           "isGlobal": true,
           "source": "youtube",
           "description": "PGL Major Singapore 2026 - Counter-Strike 2\n\nTickets: https://ticketmaster.sg/activity/detail/26sg_pglcs2major\n\n📅 November 24 - December 13, 2026 | 📍 Singapore (Playoffs: Singapore Indoor Stadium)\n💰 $",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "iuay8vVYwzg",
           "channelTitle": "PGL"
         },
@@ -5706,17 +5645,15 @@
           "rank": 8,
           "keyword": "Freya Skye - crushed (one-take video)",
           "keywordEn": "Freya Skye - crushed (one-take video)",
-          "volume": "530K+",
-          "volumeRaw": 530713,
+          "volume": "531K+",
+          "volumeRaw": 531328,
           "category": "news",
           "temperature": 26,
           "velocity": "new",
           "isGlobal": false,
           "source": "youtube",
           "description": "Freya Skye “crushed” OUT NOW\n\nListen on:\nSpotify:  https://open.spotify.com/album/0hJrkqOZw2ZizA28KGKYkN\nApple Music: https://apple.co/4zYmar6\nAmazon Music: http://music.amazon.com/albums/B0HRNHZFR8?t",
-          "relatedNews": [
-            "One - electron universe - Wikipedia"
-          ],
+          "relatedNews": [],
           "youtubeId": "9YqBc0zc-LU",
           "channelTitle": "FreyaSkyeVEVO"
         },
@@ -5921,7 +5858,7 @@
           "keyword": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "keywordEn": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "volume": "85M+",
-          "volumeRaw": 85467576,
+          "volumeRaw": 85469539,
           "category": "movies",
           "temperature": 98,
           "velocity": "new",
@@ -5937,7 +5874,7 @@
           "keyword": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "keywordEn": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "volume": "20M+",
-          "volumeRaw": 20550289,
+          "volumeRaw": 20552712,
           "category": "movies",
           "temperature": 96,
           "velocity": "rising",
@@ -5953,17 +5890,14 @@
           "keyword": "50,000 Player Minecraft War: Nether VS Overworld",
           "keywordEn": "50,000 Player Minecraft War: Nether VS Overworld",
           "volume": "12M+",
-          "volumeRaw": 12670491,
+          "volumeRaw": 12670568,
           "category": "sports",
           "temperature": 94,
           "velocity": "new",
           "isGlobal": true,
           "source": "youtube",
           "description": "On the Unstable SMP, the world is split into three different dimensions: the Overworld, the Nether, and the End. For years, all three of the these dimensions lived in peace... but that all changed whe",
-          "relatedNews": [
-            "今年汽车出口有望突破1000万辆 _ 百度搜索",
-            "国考排名第一的岗位竞争超6000 : 1 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "-YEo4K3UcRk",
           "channelTitle": "Parrot"
         },
@@ -5979,9 +5913,7 @@
           "isGlobal": false,
           "source": "youtube",
           "description": "PGL Major Singapore 2026 - Counter-Strike 2\n\nTickets: https://ticketmaster.sg/activity/detail/26sg_pglcs2major\n\n📅 November 24 - December 13, 2026 | 📍 Singapore (Playoffs: Singapore Indoor Stadium)\n💰 $",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "xYCEktyTuPo",
           "channelTitle": "PGL"
         },
@@ -6022,7 +5954,7 @@
           "keyword": "Linnut muuttaa pois",
           "keywordEn": "Linnut muuttaa pois",
           "volume": "83K+",
-          "volumeRaw": 83060,
+          "volumeRaw": 83073,
           "category": "news",
           "temperature": 21,
           "velocity": "rising",
@@ -6070,7 +6002,7 @@
           "keyword": "Lauri Haav - 911 ft. Paperi T (Nokia Arena)",
           "keywordEn": "Lauri Haav - 911 ft. Paperi T (Nokia Arena)",
           "volume": "32K+",
-          "volumeRaw": 32676,
+          "volumeRaw": 32677,
           "category": "news",
           "temperature": 15,
           "velocity": "new",
@@ -6252,7 +6184,7 @@
           "keyword": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "keywordEn": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "volume": "20M+",
-          "volumeRaw": 20550289,
+          "volumeRaw": 20552712,
           "category": "movies",
           "temperature": 98,
           "velocity": "new",
@@ -6268,7 +6200,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 96,
           "velocity": "rising",
@@ -6284,7 +6216,7 @@
           "keyword": "Marvel's Iron Man - Official Reveal Teaser Trailer",
           "keywordEn": "Marvel's Iron Man - Official Reveal Teaser Trailer",
           "volume": "2M+",
-          "volumeRaw": 2285812,
+          "volumeRaw": 2286203,
           "category": "movies",
           "temperature": 55,
           "velocity": "new",
@@ -6300,7 +6232,7 @@
           "keyword": "Pawbeats ft. Justyna Steczkowska x Kizo - POLSKA GUROM",
           "keywordEn": "Pawbeats ft. Justyna Steczkowska x Kizo - POLSKA GUROM",
           "volume": "965K+",
-          "volumeRaw": 965054,
+          "volumeRaw": 965069,
           "category": "news",
           "temperature": 31,
           "velocity": "new",
@@ -6355,9 +6287,7 @@
           "isGlobal": false,
           "source": "youtube",
           "description": "🌴KUP ZAPAS FLORIDE by Kaluch - https://floride.pl\n⭐️⭐️SUBSKRYBUJ bo LECIMY po 3 MLN! \n🪙Zarejestruj się w XTB z kodem KALUCH i zadbaj o swoje finanse - https://link-pso.xtb.com/pso/IYmbQ\n👀 INSTAGRAM - ",
-          "relatedNews": [
-            "Ballmer Peak - Wikipedia"
-          ],
+          "relatedNews": [],
           "youtubeId": "jmVdeLeqLw4",
           "channelTitle": "Kaluch"
         },
@@ -6398,7 +6328,7 @@
           "keyword": "Bajorson, Denis, Matt Palmer, Szmyd (prod. DJ Skiba) - Lot",
           "keywordEn": "Bajorson, Denis, Matt Palmer, Szmyd (prod. DJ Skiba) - Lot",
           "volume": "96K+",
-          "volumeRaw": 96203,
+          "volumeRaw": 96236,
           "category": "news",
           "temperature": 15,
           "velocity": "steady",
@@ -6578,7 +6508,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 98,
           "velocity": "new",
@@ -6610,7 +6540,7 @@
           "keyword": "Sonra Gözler Görür | Resmi Fragman | Netflix",
           "keywordEn": "Then the Eyes See | Official Trailer | Netflix",
           "volume": "1M+",
-          "volumeRaw": 1146776,
+          "volumeRaw": 1147011,
           "category": "movies",
           "temperature": 34,
           "velocity": "new",
@@ -6674,7 +6604,7 @@
           "keyword": "Resmi Fragman | Eşref Tek | Prime Video Türkiye",
           "keywordEn": "Official Trailer | Eşref Tek | Prime Video Türkiye",
           "volume": "544K+",
-          "volumeRaw": 544183,
+          "volumeRaw": 544212,
           "category": "movies",
           "temperature": 23,
           "velocity": "rising",
@@ -6688,9 +6618,9 @@
         {
           "rank": 8,
           "keyword": "Korkarım Allahtan Korkamam Ölümden",
-          "keywordEn": "I am afraid of God, I am not afraid of death",
+          "keywordEn": "I'm afraid of God, I'm not afraid of death",
           "volume": "329K+",
-          "volumeRaw": 329088,
+          "volumeRaw": 329144,
           "category": "news",
           "temperature": 20,
           "velocity": "new",
@@ -6722,7 +6652,7 @@
           "keyword": "Bundan Böyle Yolu Yok",
           "keywordEn": "There Is No Way From Now On",
           "volume": "79K+",
-          "volumeRaw": 79474,
+          "volumeRaw": 79513,
           "category": "news",
           "temperature": 15,
           "velocity": "steady",
@@ -6810,7 +6740,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "AB Dönem Başkanı İrlanda'dan, Sanayi Hızlandırma Yasası teklifinin Türkiye boyutuna ilişkin açıklama"
+            "Renault'dan \"Made in Europe\" şartlarında esneklik talebi"
           ]
         },
         {
@@ -6900,7 +6830,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 98,
           "velocity": "new",
@@ -6923,9 +6853,7 @@
           "isGlobal": false,
           "source": "youtube",
           "description": "🔴𝐋𝐈𝐕𝐄 การแข่งขัน RoV นานาชาติ AIC 2026🏆\nรอบ Swiss Stage คัด 16 ทีมเหลือ 8 ทีมสุดท้าย\nมาร่วมเชียร์ 6 ทีมไทยคว้าแชมป์ RoV นานาชาติครั้งนี้ไปด้วยกัน! 🇹🇭\n\n00:00 START\nตารางแข่ง 3 ธันวาคม (Bo5)\n🔸BME 🆚 BMG\n",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "pBNAbOZ5-o4",
           "channelTitle": "Garena RoV Thailand"
         },
@@ -6949,8 +6877,8 @@
           "rank": 4,
           "keyword": "LISA - Christmas Came Early (Visualizer)",
           "keywordEn": "LISA - Christmas Came Early (Visualizer)",
-          "volume": "242K+",
-          "volumeRaw": 242952,
+          "volume": "243K+",
+          "volumeRaw": 243304,
           "category": "news",
           "temperature": 28,
           "velocity": "rising",
@@ -7224,7 +7152,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 98,
           "velocity": "new",
@@ -7240,7 +7168,7 @@
           "keyword": "Love is Blind (Feat. Jung Kook of BTS)",
           "keywordEn": "Love is Blind (Feat. Jung Kook of BTS)",
           "volume": "2M+",
-          "volumeRaw": 2567882,
+          "volumeRaw": 2575172,
           "category": "news",
           "temperature": 58,
           "velocity": "steady",
@@ -7279,9 +7207,7 @@
           "isGlobal": false,
           "source": "youtube",
           "description": "Selamat datang di Hari ke-1 Map Feed Grup Merah 2026 PUBG MOBILE GLOBAL CHAMPIONSHIP!\n\nSiaran ini menyajikan tampilan peta secara langsung saat 16 tim bertarung di Hari ke-1 Grup Merah.\nPerburuan tike",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "j8vwyHOJ1fs",
           "channelTitle": "PUBG MOBILE Indonesia"
         },
@@ -7338,16 +7264,14 @@
           "keyword": "It Will Rain - Bruno Mars (Lyrics)",
           "keywordEn": "It Will Rain - Bruno Mars (Lyrics)",
           "volume": "331K+",
-          "volumeRaw": 331275,
+          "volumeRaw": 331753,
           "category": "news",
           "temperature": 20,
           "velocity": "new",
           "isGlobal": false,
           "source": "youtube",
           "description": "It Will Rain - Bruno Mars (Lyrics)\n'Cause there'll be no sunlight, if I lose you, baby\n\nLyrics: It Will Rain - Bruno Mars\n\n[Verse 1]\nIf you ever leave me, baby\nLeave some morphine at my door\n'Cause it",
-          "relatedNews": [
-            "「 SIPA 」 Heavy rain causes a city - wide flood disaster in Bangkok , Thailand"
-          ],
+          "relatedNews": [],
           "youtubeId": "zHRpFJUuiwo",
           "channelTitle": "LatinNow"
         },
@@ -7356,7 +7280,7 @@
           "keyword": "Latinos react to Indonesian COMEDY Movie Trailers for the first time",
           "keywordEn": "Latinos react to Indonesian COMEDY Movie Trailers for the first time",
           "volume": "115K+",
-          "volumeRaw": 115829,
+          "volumeRaw": 115875,
           "category": "movies",
           "temperature": 17,
           "velocity": "new",
@@ -7372,7 +7296,7 @@
           "keyword": "TERIKAT JANJI TRAILER: SENA BERHASIL MERINGKUS DAUS DAN MENGETAHUI KEBERADAAN ARMAN⁉️ - Arya Saloka",
           "keywordEn": "BOUND BY TRAILER PROMISE: SENA SUCCESSFULLY CAPTURES DAUS AND KNOWS ARMAN'S EXISTENCE⁉️ - Arya Saloka",
           "volume": "9K+",
-          "volumeRaw": 9769,
+          "volumeRaw": 9789,
           "category": "movies",
           "temperature": 15,
           "velocity": "rising",
@@ -7385,34 +7309,34 @@
         },
         {
           "rank": 11,
-          "keyword": "monterrey vs guadalajara",
-          "keywordEn": "monterrey vs guadalajara",
+          "keyword": "blazers vs jazz",
+          "keywordEn": "blazers vs jazz",
           "volume": "1K+",
           "volumeRaw": 1000,
           "category": "news",
-          "temperature": 18,
-          "velocity": "steady",
-          "isGlobal": false,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "Monterrey vs Chivas en vivo: ¡Brian Gutiérrez intenta una genialidad al contragolpe!"
-          ]
-        },
-        {
-          "rank": 12,
-          "keyword": "blazers vs jazz",
-          "keywordEn": "blazers vs jazz",
-          "volume": "500",
-          "volumeRaw": 500,
-          "category": "news",
-          "temperature": 11,
+          "temperature": 13,
           "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Jazz vs. Trail Blazers Injury Report: 9 Players Ruled Out"
+            "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on Utah Jazz at Portland Trail Blazers"
+          ]
+        },
+        {
+          "rank": 12,
+          "keyword": "monterrey vs guadalajara",
+          "keywordEn": "monterrey vs guadalajara",
+          "volume": "1K+",
+          "volumeRaw": 1000,
+          "category": "news",
+          "temperature": 16,
+          "velocity": "new",
+          "isGlobal": false,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "Va Almeyda con Garza y De la Rosa ante Chivas"
           ]
         },
         {
@@ -7465,22 +7389,6 @@
         },
         {
           "rank": 16,
-          "keyword": "trail blazers vs jazz",
-          "keywordEn": "trail blazers vs jazz",
-          "volume": "200",
-          "volumeRaw": 200,
-          "category": "news",
-          "temperature": 15,
-          "velocity": "new",
-          "isGlobal": true,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "Jazz vs. Trail Blazers Prediction, Odds and Best NBA Prop Bets for Thursday, Dec. 3"
-          ]
-        },
-        {
-          "rank": 17,
           "keyword": "seskab",
           "keywordEn": "seskab",
           "volume": "200",
@@ -7493,6 +7401,22 @@
           "description": "",
           "relatedNews": [
             "Sinergi Mengurai Masalah Sampah"
+          ]
+        },
+        {
+          "rank": 17,
+          "keyword": "indonesia rare earth",
+          "keywordEn": "indonesia rare earth",
+          "volume": "200",
+          "volumeRaw": 200,
+          "category": "news",
+          "temperature": 5,
+          "velocity": "steady",
+          "isGlobal": false,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "Prabowo Claims New Rare Earth Discoveries Worth $200 Billion"
           ]
         },
         {
@@ -7524,7 +7448,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Kyshawn George scores 24 points in Tuesday's loss"
+            "Highlights From Kyshawn George 28-Point Game"
           ]
         },
         {
@@ -7554,7 +7478,7 @@
           "keyword": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "keywordEn": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "volume": "85M+",
-          "volumeRaw": 85467576,
+          "volumeRaw": 85469539,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -7570,7 +7494,7 @@
           "keyword": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "keywordEn": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "volume": "20M+",
-          "volumeRaw": 20550289,
+          "volumeRaw": 20552712,
           "category": "movies",
           "temperature": 96,
           "velocity": "new",
@@ -7586,17 +7510,14 @@
           "keyword": "50,000 Player Minecraft War: Nether VS Overworld",
           "keywordEn": "50,000 Player Minecraft War: Nether VS Overworld",
           "volume": "12M+",
-          "volumeRaw": 12670491,
+          "volumeRaw": 12670568,
           "category": "sports",
           "temperature": 94,
           "velocity": "new",
           "isGlobal": true,
           "source": "youtube",
           "description": "On the Unstable SMP, the world is split into three different dimensions: the Overworld, the Nether, and the End. For years, all three of the these dimensions lived in peace... but that all changed whe",
-          "relatedNews": [
-            "今年汽车出口有望突破1000万辆 _ 百度搜索",
-            "国考排名第一的岗位竞争超6000 : 1 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "-YEo4K3UcRk",
           "channelTitle": "Parrot"
         },
@@ -7637,7 +7558,7 @@
           "keyword": "Marvel's Iron Man - Official Reveal Teaser Trailer",
           "keywordEn": "Marvel's Iron Man - Official Reveal Teaser Trailer",
           "volume": "2M+",
-          "volumeRaw": 2285812,
+          "volumeRaw": 2286203,
           "category": "movies",
           "temperature": 49,
           "velocity": "new",
@@ -7653,7 +7574,7 @@
           "keyword": "DIOR大穎 & 郭家瑋TREVOR - 我以為我們會結婚 - （Official MV）",
           "keywordEn": "DIOR Daying & Guo Jiawei TREVOR - I thought we would get married - (Official MV)",
           "volume": "2M+",
-          "volumeRaw": 2133969,
+          "volumeRaw": 2134191,
           "category": "music",
           "temperature": 36,
           "velocity": "steady",
@@ -7669,7 +7590,7 @@
           "keyword": "SteadyGang【木制沙发 ShafaShafa】ft. 徐玉萍 Official MV - 2027贺岁新年歌",
           "keywordEn": "SteadyGang【Wooden Sofa ShafaShafa】ft. Xu Yuping Official MV - 2027 New Year Song",
           "volume": "574K+",
-          "volumeRaw": 574250,
+          "volumeRaw": 574427,
           "category": "music",
           "temperature": 26,
           "velocity": "rising",
@@ -7685,18 +7606,14 @@
           "keyword": "AKU KENA DENGAR SEMUA CAKAP DIA, KALAU TAK...- (Suzy Says)",
           "keywordEn": "AKU KENA DENGAR SEMUA CAKAP DIA, KALAU TAK...- (Suzy Says)",
           "volume": "218K+",
-          "volumeRaw": 218534,
+          "volumeRaw": 218582,
           "category": "news",
           "temperature": 18,
           "velocity": "steady",
           "isGlobal": false,
           "source": "youtube",
           "description": "HANYALAH HIBURAN SEMATA-MATA , TIDAK BERNIAT MENYAKITI HATI SESIAPA \n\nENJOY (:\n\n#shorts #gamingmalaysia #gamingindonesia #gameplay #games #funnygamingmoments #funny  #maingame #funnygamingmoments #fun",
-          "relatedNews": [
-            "Room 641A - Wikipedia",
-            "One - electron universe - Wikipedia",
-            "Ballmer Peak - Wikipedia"
-          ],
+          "relatedNews": [],
           "youtubeId": "nlJtoNsQDgk",
           "channelTitle": "AlimSangat"
         },
@@ -7705,7 +7622,7 @@
           "keyword": "AKU AKAN MENCARI SEMUA KERETA2 YG RARE DN MAHAL DI GTA 6 !! GAMEPLAY #8",
           "keywordEn": "AKU AKAN MENCARI SEMUA KERETA2 YG RARE DN MAHAL DI GTA 6 !! GAMEPLAY #8",
           "volume": "130K+",
-          "volumeRaw": 130571,
+          "volumeRaw": 130629,
           "category": "news",
           "temperature": 15,
           "velocity": "rising",
@@ -7761,7 +7678,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Rosmah mohon batal rayuan pendakwaan di Mahkamah Persekutuan"
+            "Semenanjung perlu contohi keharmonian kaum di Sarawak - PM"
           ]
         },
         {
@@ -7777,7 +7694,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "‘Cheers’ Actor Tim Cunningham Dies at 80"
+            "Cheers star Tim Cunningham dead aged 80"
           ]
         },
         {
@@ -7887,7 +7804,7 @@
           "keyword": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "keywordEn": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "volume": "85M+",
-          "volumeRaw": 85467576,
+          "volumeRaw": 85469539,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -7903,7 +7820,7 @@
           "keyword": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "keywordEn": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "volume": "20M+",
-          "volumeRaw": 20550289,
+          "volumeRaw": 20552712,
           "category": "movies",
           "temperature": 96,
           "velocity": "new",
@@ -7919,17 +7836,14 @@
           "keyword": "50,000 Player Minecraft War: Nether VS Overworld",
           "keywordEn": "50,000 Player Minecraft War: Nether VS Overworld",
           "volume": "12M+",
-          "volumeRaw": 12670491,
+          "volumeRaw": 12670568,
           "category": "sports",
           "temperature": 94,
           "velocity": "rising",
           "isGlobal": true,
           "source": "youtube",
           "description": "On the Unstable SMP, the world is split into three different dimensions: the Overworld, the Nether, and the End. For years, all three of the these dimensions lived in peace... but that all changed whe",
-          "relatedNews": [
-            "今年汽车出口有望突破1000万辆 _ 百度搜索",
-            "国考排名第一的岗位竞争超6000 : 1 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "-YEo4K3UcRk",
           "channelTitle": "Parrot"
         },
@@ -7954,7 +7868,7 @@
           "keyword": "Suzy Says",
           "keywordEn": "Suzy Says",
           "volume": "4M+",
-          "volumeRaw": 4665143,
+          "volumeRaw": 4671474,
           "category": "news",
           "temperature": 58,
           "velocity": "steady",
@@ -7970,7 +7884,7 @@
           "keyword": "Marvel's Iron Man - Official Reveal Teaser Trailer",
           "keywordEn": "Marvel's Iron Man - Official Reveal Teaser Trailer",
           "volume": "2M+",
-          "volumeRaw": 2285812,
+          "volumeRaw": 2286203,
           "category": "movies",
           "temperature": 49,
           "velocity": "new",
@@ -7986,7 +7900,7 @@
           "keyword": "DIOR大穎 & 郭家瑋TREVOR - 我以為我們會結婚 - （Official MV）",
           "keywordEn": "DIOR Daying & Guo Jiawei TREVOR - I thought we would get married - (Official MV)",
           "volume": "2M+",
-          "volumeRaw": 2133969,
+          "volumeRaw": 2134191,
           "category": "music",
           "temperature": 36,
           "velocity": "steady",
@@ -8009,9 +7923,7 @@
           "isGlobal": true,
           "source": "youtube",
           "description": "PGL Major Singapore 2026 - Counter-Strike 2\n\nTickets: https://ticketmaster.sg/activity/detail/26sg_pglcs2major\n\n📅 November 24 - December 13, 2026 | 📍 Singapore (Playoffs: Singapore Indoor Stadium)\n💰 $",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "iuay8vVYwzg",
           "channelTitle": "PGL"
         },
@@ -8020,7 +7932,7 @@
           "keyword": "SteadyGang【木制沙发 ShafaShafa】ft. 徐玉萍 Official MV - 2027贺岁新年歌",
           "keywordEn": "SteadyGang【Wooden Sofa ShafaShafa】ft. Xu Yuping Official MV - 2027 New Year Song",
           "volume": "574K+",
-          "volumeRaw": 574250,
+          "volumeRaw": 574427,
           "category": "music",
           "temperature": 24,
           "velocity": "new",
@@ -8156,7 +8068,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Wilmar expects to remain profitable for FY2026 despite CNY1.617 bil provision for China court ruling on contract fraud"
+            "Wilmar to take US$242 million hit in Q4 after China unit loses appeal in criminal case"
           ]
         },
         {
@@ -8204,7 +8116,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Jazz Trail Blazers Basketball"
+            "Jazz vs. Trail Blazers Prediction, Odds and Best NBA Prop Bets for Thursday, Dec. 3"
           ]
         }
       ]
@@ -8218,7 +8130,7 @@
           "keyword": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "keywordEn": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "volume": "85M+",
-          "volumeRaw": 85467576,
+          "volumeRaw": 85469539,
           "category": "movies",
           "temperature": 98,
           "velocity": "new",
@@ -8234,7 +8146,7 @@
           "keyword": "SON TUNG M-TP | SUPERCAR | OFFICIAL MUSIC VIDEO",
           "keywordEn": "SON TUNG M-TP | SUPERCAR | OFFICIAL MUSIC VIDEO",
           "volume": "2M+",
-          "volumeRaw": 2925489,
+          "volumeRaw": 2932027,
           "category": "music",
           "temperature": 60,
           "velocity": "rising",
@@ -8250,16 +8162,14 @@
           "keyword": "Mashup 500k LỘN XỘN: Sự Thật Đã Bỏ Quên x Vở Kịch Của Em x Nhìn Em Lần Cuối x Quên Người Đã Quá Yêu",
           "keywordEn": "Mashup 500k MESSY: The Forgotten Truth x My Play x Looking at You One Last Time x Forgetting the One You Loved Too Much",
           "volume": "2M+",
-          "volumeRaw": 2544417,
+          "volumeRaw": 2544914,
           "category": "news",
           "temperature": 41,
           "velocity": "new",
           "isGlobal": false,
           "source": "youtube",
           "description": "Mashup 500k LỘN XỘN: Sự Thật Đã Bỏ Quên x Vở Kịch Của Em x Nhìn Em Lần Cuối x Quên Người Đã Quá Yêu\n\n#mashup5in1 #nhacremix #nhactreremix #nhactiktok \n------------------------------/------------------",
-          "relatedNews": [
-            "One - electron universe - Wikipedia"
-          ],
+          "relatedNews": [],
           "youtubeId": "WoFF0W_uJo0",
           "channelTitle": "Việt Mino"
         },
@@ -8275,9 +8185,7 @@
           "isGlobal": false,
           "source": "youtube",
           "description": "🔴 TRỰC TIẾP: BME vs BMG | ANK vs SLX | DCG vs ONE | BRU vs SGP | SWISS STAGE | AIC 2026 (NGÀY 03/12)\n \n⚡ 13:00 ▶ BME vs BMG \n⚡ 15:00 ▶ ANK vs SLX \n⚡ 17:00 ▶ DCG vs ONE\n⚡ 19:00 ▶ BRU vs SGP\n\n#AIC2026 #",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "FUzu1kNldrA",
           "channelTitle": "Liên Quân Mobile eSports-Garena"
         },
@@ -8293,9 +8201,7 @@
           "isGlobal": false,
           "source": "youtube",
           "description": "Ck : nuối tiếc tình đầu \nSt : anh ba trứng \n#anhbatrung #bolero\nMến chào các bạn!\r\nĐây là kênh ANH BA TRỨNG chia sẻ niềm đam mê âm nhạc.  Và cũng là nơi chia sẻ góc nhìn về cuộc sống nơi ANH BA TRỨNG ",
-          "relatedNews": [
-            "Ballmer Peak - Wikipedia"
-          ],
+          "relatedNews": [],
           "youtubeId": "azbpN_dyYrw",
           "channelTitle": "ANH BA TRỨNG"
         },
@@ -8320,7 +8226,7 @@
           "keyword": "TRAILER CUỐI CÙNG của AVENGERS: DOOMSDAY có gì?",
           "keywordEn": "What's in the AVENGERS: DOOMSDAY FINAL TRAILER?",
           "volume": "839K+",
-          "volumeRaw": 839447,
+          "volumeRaw": 839555,
           "category": "movies",
           "temperature": 25,
           "velocity": "rising",
@@ -8392,7 +8298,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "\"Cực căng\" phiên điều trần của Jensen Huang: \"Thông minh đến vậy mà lại ngây ngô đến thế\""
+            "Trump ‘hãm phanh’ sự ủng hộ dành cho Jensen Huang"
           ]
         },
         {
@@ -8456,7 +8362,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Andrey Santos tức giận vì cảnh dự bị tại MU"
+            "Tân binh 48 triệu bảng đang 'vô cùng tức giận' với MU"
           ]
         },
         {
@@ -8550,7 +8456,7 @@
           "keyword": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "keywordEn": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "volume": "85M+",
-          "volumeRaw": 85467576,
+          "volumeRaw": 85469539,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -8566,17 +8472,14 @@
           "keyword": "50,000 Player Minecraft War: Nether VS Overworld",
           "keywordEn": "50,000 Player Minecraft War: Nether VS Overworld",
           "volume": "12M+",
-          "volumeRaw": 12670491,
+          "volumeRaw": 12670568,
           "category": "sports",
           "temperature": 96,
           "velocity": "rising",
           "isGlobal": true,
           "source": "youtube",
           "description": "On the Unstable SMP, the world is split into three different dimensions: the Overworld, the Nether, and the End. For years, all three of the these dimensions lived in peace... but that all changed whe",
-          "relatedNews": [
-            "今年汽车出口有望突破1000万辆 _ 百度搜索",
-            "国考排名第一的岗位竞争超6000 : 1 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "-YEo4K3UcRk",
           "channelTitle": "Parrot"
         },
@@ -8601,7 +8504,7 @@
           "keyword": "Voltron - Official Teaser Trailer | Prime Video",
           "keywordEn": "Voltron - Official Teaser Trailer | Prime Video",
           "volume": "3M+",
-          "volumeRaw": 3964778,
+          "volumeRaw": 3966161,
           "category": "movies",
           "temperature": 51,
           "velocity": "new",
@@ -8617,16 +8520,14 @@
           "keyword": "Shean - ako ang bagyo (Lyrics)",
           "keywordEn": "Shean - ako ang bagyo (Lyrics)",
           "volume": "3M+",
-          "volumeRaw": 3255693,
+          "volumeRaw": 3257414,
           "category": "news",
           "temperature": 41,
           "velocity": "rising",
           "isGlobal": false,
           "source": "youtube",
           "description": "🎵 Follow the official 7clouds playlist on Spotify : http://spoti.fi/2SJsUcZ\n​🎧 Shean - ako ang bagyo (Lyrics)\n⏬ Download / Stream:  https://open.spotify.com/track/1EqRuhrJZU5R7aeWyw1z8D\n🔔 Turn on noti",
-          "relatedNews": [
-            "「 SIPA 」 Heavy rain causes a city - wide flood disaster in Bangkok , Thailand"
-          ],
+          "relatedNews": [],
           "youtubeId": "odH09ua1CeE",
           "channelTitle": "7clouds Rock"
         },
@@ -8635,7 +8536,7 @@
           "keyword": "Marvel's Iron Man - Official Reveal Teaser Trailer",
           "keywordEn": "Marvel's Iron Man - Official Reveal Teaser Trailer",
           "volume": "2M+",
-          "volumeRaw": 2285812,
+          "volumeRaw": 2286203,
           "category": "movies",
           "temperature": 49,
           "velocity": "new",
@@ -8667,16 +8568,14 @@
           "keyword": "Nahanap Ko ang SECRET BASE ng OWNER sa Steal an Egg...",
           "keywordEn": "Nahanap Ko ang SECRET BASE ng OWNER sa Steal an Egg...",
           "volume": "242K+",
-          "volumeRaw": 242667,
+          "volumeRaw": 242668,
           "category": "news",
           "temperature": 20,
           "velocity": "steady",
           "isGlobal": false,
           "source": "youtube",
           "description": "💙MY SOCIALS💙\n📱TikTok:https://www.tiktok.com/@edo.creator\nFacebook:https://facebook.com/people/Edo/61576981257878\nRoblox Profile:https://www.roblox.com/users/2650114992/profile\n\nTags:\n#roblox #gameplay",
-          "relatedNews": [
-            "「 SIPA 」 Heavy rain causes a city - wide flood disaster in Bangkok , Thailand"
-          ],
+          "relatedNews": [],
           "youtubeId": "5pJjxnimnFg",
           "channelTitle": "Edo"
         },
@@ -8700,8 +8599,8 @@
           "rank": 10,
           "keyword": "From the Start - Reverie Music (Official Lyric Video)",
           "keywordEn": "From the Start - Reverie Music (Official Lyric Video)",
-          "volume": "187K+",
-          "volumeRaw": 187425,
+          "volume": "188K+",
+          "volumeRaw": 188036,
           "category": "music",
           "temperature": 15,
           "velocity": "steady",
@@ -8741,7 +8640,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Sara Duterte arrives in Senate for impeachment trial"
+            "VP Sara's 'Hail Mary': Kapunan lays out scenarios ahead of Duterte testimony"
           ]
         },
         {
@@ -8883,7 +8782,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 98,
           "velocity": "new",
@@ -8899,7 +8798,7 @@
           "keyword": "Voltron - Official Teaser Trailer | Prime Video",
           "keywordEn": "Voltron - Official Teaser Trailer | Prime Video",
           "volume": "3M+",
-          "volumeRaw": 3964778,
+          "volumeRaw": 3966161,
           "category": "movies",
           "temperature": 55,
           "velocity": "rising",
@@ -8915,7 +8814,7 @@
           "keyword": "SON TUNG M-TP | SUPERCAR | OFFICIAL MUSIC VIDEO",
           "keywordEn": "SON TUNG M-TP | SUPERCAR | OFFICIAL MUSIC VIDEO",
           "volume": "2M+",
-          "volumeRaw": 2925489,
+          "volumeRaw": 2932027,
           "category": "music",
           "temperature": 58,
           "velocity": "new",
@@ -8931,7 +8830,7 @@
           "keyword": "Love is Blind (Feat. Jung Kook of BTS)",
           "keywordEn": "Love is Blind (Feat. Jung Kook of BTS)",
           "volume": "2M+",
-          "volumeRaw": 2567882,
+          "volumeRaw": 2575172,
           "category": "news",
           "temperature": 54,
           "velocity": "rising",
@@ -8945,9 +8844,9 @@
         {
           "rank": 5,
           "keyword": "這一刻等了26年！《復仇者聯盟5》 最終預告解析 | 超粒方",
-          "keywordEn": "I have been waiting for this moment for 26 years! \"Avengers 5\" Final Trailer Analysis | Super Grain Fang",
+          "keywordEn": "I have been waiting for this moment for 26 years! Analysis of the final trailer of \"Avengers 5\" | Super Grain Fang",
           "volume": "1M+",
-          "volumeRaw": 1345705,
+          "volumeRaw": 1345758,
           "category": "movies",
           "temperature": 36,
           "velocity": "new",
@@ -8963,7 +8862,7 @@
           "keyword": "看AI玩跑跑卡丁車！超越人類極限整整兩秒！城鎮高速公路竟然開發出新跑法？｜跑跑卡丁車【爆哥Neal】",
           "keywordEn": "Watch the AI ​​play Kart Racing! Beyond human limits for a full two seconds! A new running method has been developed on urban highways? ｜Go Karting [Neal]",
           "volume": "1M+",
-          "volumeRaw": 1243159,
+          "volumeRaw": 1243518,
           "category": "news",
           "temperature": 29,
           "velocity": "new",
@@ -8986,16 +8885,14 @@
           "isGlobal": false,
           "source": "youtube",
           "description": "#AIC #2026 #GCS #起風了#EPICliveson\n\n🔥AIC 2026 瑞士輪W1D1  |  BO3\n#14:00｜ROUND 0-0：BME  vs. BMG\n#16:00｜ROUND 0-0：ANK  vs. SLX\n#18:00｜ROUND 0-0：DCG  vs. ONE\n#20:00｜ROUND 0-0：BRU  vs. SGP\n\n\n📍 播報陣容\n。上半場\n主播：阿修 ",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "dKP87_JVaek",
           "channelTitle": "Garena 傳說對決"
         },
         {
           "rank": 8,
           "keyword": "我被超巨大的可樂海嘯包圍了！",
-          "keywordEn": "I was surrounded by a huge tsunami of cola!",
+          "keywordEn": "I was surrounded by a huge tsunami of coke!",
           "volume": "95K+",
           "volumeRaw": 95241,
           "category": "news",
@@ -9048,7 +8945,7 @@
           "volumeRaw": 1000,
           "category": "news",
           "temperature": 13,
-          "velocity": "new",
+          "velocity": "steady",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
@@ -9074,28 +8971,12 @@
         },
         {
           "rank": 13,
-          "keyword": "田馥甄",
-          "keywordEn": "Tian Fuzhen",
-          "volume": "500",
-          "volumeRaw": 500,
-          "category": "news",
-          "temperature": 9,
-          "velocity": "steady",
-          "isGlobal": false,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "全網狂喊「田馥甄妳給我下來」 祭出兄弟本色招牌曲警語"
-          ]
-        },
-        {
-          "rank": 14,
           "keyword": "言承旭",
           "keywordEn": "Yan Chengxu",
           "volume": "200",
           "volumeRaw": 200,
           "category": "news",
-          "temperature": 7,
+          "temperature": 9,
           "velocity": "rising",
           "isGlobal": false,
           "source": "google_trends",
@@ -9105,30 +8986,62 @@
           ]
         },
         {
+          "rank": 14,
+          "keyword": "发票",
+          "keywordEn": "bill",
+          "volume": "100",
+          "volumeRaw": 100,
+          "category": "news",
+          "temperature": 7,
+          "velocity": "rising",
+          "isGlobal": false,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "冒領中獎發票 警逮六人"
+          ]
+        },
+        {
           "rank": 15,
+          "keyword": "trail blazers vs jazz",
+          "keywordEn": "trail blazers vs jazz",
+          "volume": "100",
+          "volumeRaw": 100,
+          "category": "news",
+          "temperature": 15,
+          "velocity": "rising",
+          "isGlobal": true,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "Jazz Trail Blazers Basketball"
+          ]
+        },
+        {
+          "rank": 16,
           "keyword": "蘇晏霈",
           "keywordEn": "Su Yanpei",
           "volume": "100",
           "volumeRaw": 100,
           "category": "news",
           "temperature": 5,
-          "velocity": "rising",
+          "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "蘇晏霈任公益大使送家電圓夢！中華聖母基金會募到家安心箱"
+            "蘇晏霈快閃新加坡32小時慘槓龜　失落三秒鐘大吃發洩"
           ]
         },
         {
-          "rank": 16,
+          "rank": 17,
           "keyword": "ticc",
           "keywordEn": "ticc",
           "volume": "100",
           "volumeRaw": 100,
           "category": "news",
           "temperature": 5,
-          "velocity": "rising",
+          "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
@@ -9137,7 +9050,7 @@
           ]
         },
         {
-          "rank": 17,
+          "rank": 18,
           "keyword": "周軒",
           "keywordEn": "Zhou Xuan",
           "volume": "100",
@@ -9151,7 +9064,7 @@
           "relatedNews": []
         },
         {
-          "rank": 18,
+          "rank": 19,
           "keyword": "王妃天崩開局穿越整頓霸凌者佀廣洋本名",
           "keywordEn": "Princess Tianbeng starts time travel and rectifies the bully Ji Guangyang’s real name",
           "volume": "100",
@@ -9167,25 +9080,9 @@
           ]
         },
         {
-          "rank": 19,
+          "rank": 20,
           "keyword": "安東尼·戴維斯",
           "keywordEn": "Anthony Davis",
-          "volume": "100",
-          "volumeRaw": 100,
-          "category": "news",
-          "temperature": 5,
-          "velocity": "new",
-          "isGlobal": false,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "勇士只出1枚首輪籤就可得到AD？美媒：不用理會巫師獅子大開口"
-          ]
-        },
-        {
-          "rank": 20,
-          "keyword": "卓荣泰",
-          "keywordEn": "Zhuo Rongtai",
           "volume": "100",
           "volumeRaw": 100,
           "category": "news",
@@ -9195,7 +9092,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "是否普發2萬？卓榮泰：不舉債等3條件下審慎檢視"
+            "勇士只出1枚首輪籤就可得到AD？美媒：不用理會巫師獅子大開口"
           ]
         }
       ]
@@ -9209,7 +9106,7 @@
           "keyword": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "keywordEn": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "volume": "85M+",
-          "volumeRaw": 85467576,
+          "volumeRaw": 85469539,
           "category": "movies",
           "temperature": 98,
           "velocity": "new",
@@ -9223,9 +9120,9 @@
         {
           "rank": 2,
           "keyword": "這一刻等了26年！《復仇者聯盟5》 最終預告解析 | 超粒方",
-          "keywordEn": "I have been waiting for this moment for 26 years! \"Avengers 5\" Final Trailer Analysis | Super Grain Fang",
+          "keywordEn": "I have been waiting for this moment for 26 years! Analysis of the final trailer of \"Avengers 5\" | Super Grain Fang",
           "volume": "1M+",
-          "volumeRaw": 1345705,
+          "volumeRaw": 1345758,
           "category": "movies",
           "temperature": 42,
           "velocity": "new",
@@ -9241,7 +9138,7 @@
           "keyword": "halfway",
           "keywordEn": "halfway",
           "volume": "400K+",
-          "volumeRaw": 400008,
+          "volumeRaw": 400188,
           "category": "news",
           "temperature": 31,
           "velocity": "new",
@@ -9255,9 +9152,9 @@
         {
           "rank": 4,
           "keyword": "《復仇者聯盟5》預告解析 | 復仇者 X戰警集結慘被屠殺！雷神進化為符文之王！鐳射眼重獲榮耀！！ | 復仇者聯盟5 末日 末日掘起 Avengers Doomsday (廣東話 中字)",
-          "keywordEn": "\"Avengers 5\" trailer analysis | The Avengers X-Men assembled and were massacred! Thor evolves into the Rune King! Cyclops regains his glory! ! | Avengers Doomsday Avengers Doomsday (Cantonese Chinese subtitles)",
+          "keywordEn": "\"Avengers 5\" trailer analysis | The Avengers X-Men assembled and were massacred! Thor evolves into the Rune King! Cyclops regains his glory! ! | Avengers 5 Doomsday Avengers Doomsday (Cantonese Chinese subtitles)",
           "volume": "366K+",
-          "volumeRaw": 366677,
+          "volumeRaw": 366689,
           "category": "movies",
           "temperature": 28,
           "velocity": "rising",
@@ -9273,16 +9170,14 @@
           "keyword": "合家歡的實況主因玩GTA 6玩得太自由而被眾人檢討！各種邪惡行為嚇壞其他人？GTA 6最可怕的實況主【NickEh30】的爭議事件",
           "keywordEn": "The family-friendly streamer was criticized for playing GTA 6 too freely! All sorts of evil deeds that scare other people? The controversial incident of GTA 6’s most terrifying live streamer [NickEh30]",
           "volume": "314K+",
-          "volumeRaw": 314082,
+          "volumeRaw": 314143,
           "category": "news",
           "temperature": 26,
           "velocity": "steady",
           "isGlobal": false,
           "source": "youtube",
           "description": "👇🏻紳士們 $1 加入我們的 P站，觀看獨家的紳士游戲介紹\nhttps://bit.ly/GamerSecret\n\n想觀看更多有趣資訊和新聞，不妨贊和關注我們 👇🏻\nTwitter 👉🏻 https://www.twitter.com/GamerSecretTV\nBiliBili 👉🏻 https://space.bilibili.com/669239450\nFacebook 👉🏻 https:/",
-          "relatedNews": [
-            "Ballmer Peak - Wikipedia"
-          ],
+          "relatedNews": [],
           "youtubeId": "GIkY0Zk8sx4",
           "channelTitle": "GamerSecret 玩家機密"
         },
@@ -9291,7 +9186,7 @@
           "keyword": "Pilotless (5:55pm on the bus) [Live]",
           "keywordEn": "Pilotless (5:55pm on the bus) [Live]",
           "volume": "236K+",
-          "volumeRaw": 236087,
+          "volumeRaw": 236223,
           "category": "news",
           "temperature": 24,
           "velocity": "new",
@@ -9330,10 +9225,7 @@
           "isGlobal": false,
           "source": "youtube",
           "description": "人哋《GTA 6》都爆晒機，多明尼加有位玩家等咗近一個禮拜，部 PS5 仲 download 緊。佢對住鏡頭話自己差唔多有得玩，畫面明明寫住 92%，點知下一秒，部電視竟然黑埋……\n\n另一邊廂，平時連小朋友都可以睇嘅直播主 NickEh30，玩咗 12 日《GTA 6》，通關一睇紀錄，竟然殺咗 498,276 個 NPC！今集同大家聽吓佢點回應，順便睇埋 Rockstar 今次更新，點解連划獨木舟",
-          "relatedNews": [
-            "今年汽车出口有望突破1000万辆 _ 百度搜索",
-            "国考排名第一的岗位竞争超6000 : 1 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "xG_8bHdj-ro",
           "channelTitle": "希治閣【遊戲情報科】"
         },
@@ -9342,7 +9234,7 @@
           "keyword": "[JFFLIVE打機精華] 四星大盜變老婆奴｜無限賽車輪迴｜自稱無情的溝女機器 | GTA VI 精華 Day3 @JFFLiveChannel @JFFTHK",
           "keywordEn": "[JFFLIVE Gaming Highlights] Four-star thief turns into a wife slave | Infinite racing reincarnation | Self-proclaimed ruthless ditch girl machine | GTA VI Highlights Day3 @JFFLiveChannel @JFFTHK",
           "volume": "76K+",
-          "volumeRaw": 76215,
+          "volumeRaw": 76233,
           "category": "news",
           "temperature": 17,
           "velocity": "rising",
@@ -9382,7 +9274,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "蔡天鳳碎屍案｜鄺港傑、鄺球、鄺港智三人謀殺罪成"
+            "陪審昨商9小時未有結果 官今解答提問 - 20261204 - 要聞"
           ]
         },
         {
@@ -9492,7 +9384,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Abby Choi trial: Jury retires to deliberate on day 51"
+            "BREAKING: Hong Kong court finds ex-husband, former in-laws guilty of murdering model Abby Choi"
           ]
         },
         {
@@ -9538,7 +9430,7 @@
           "keyword": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "keywordEn": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "volume": "85M+",
-          "volumeRaw": 85467576,
+          "volumeRaw": 85469539,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -9554,7 +9446,7 @@
           "keyword": "Peruzzi, Zlatan & Shoday - Inferno (Music Video)",
           "keywordEn": "Peruzzi, Zlatan & Shoday - Inferno (Music Video)",
           "volume": "1M+",
-          "volumeRaw": 1991018,
+          "volumeRaw": 1991104,
           "category": "music",
           "temperature": 40,
           "velocity": "rising",
@@ -9602,7 +9494,7 @@
           "keyword": "【Global】eFootball™ CONNECT Version 6.2.0",
           "keywordEn": "【Global】eFootball™ CONNECT Version 6.2.0",
           "volume": "1M+",
-          "volumeRaw": 1009121,
+          "volumeRaw": 1009305,
           "category": "news",
           "temperature": 30,
           "velocity": "rising",
@@ -9650,7 +9542,7 @@
           "keyword": "Permit Me",
           "keywordEn": "Permit Me",
           "volume": "333K+",
-          "volumeRaw": 333817,
+          "volumeRaw": 333864,
           "category": "news",
           "temperature": 20,
           "velocity": "new",
@@ -9666,16 +9558,14 @@
           "keyword": "Jagun Jagun 2 (War of Warriors) 2026 Official Trailer. A Netlfix Original",
           "keywordEn": "Jagun Jagun 2 (War of Warriors) 2026 Official Trailer. A Netlfix Original",
           "volume": "264K+",
-          "volumeRaw": 264055,
+          "volumeRaw": 264069,
           "category": "movies",
           "temperature": 18,
           "velocity": "new",
           "isGlobal": false,
           "source": "youtube",
           "description": "",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "9j-NO0VFCH0",
           "channelTitle": "Femi Adebayo TV"
         },
@@ -9684,7 +9574,7 @@
           "keyword": "9-5",
           "keywordEn": "9-5",
           "volume": "225K+",
-          "volumeRaw": 225244,
+          "volumeRaw": 225284,
           "category": "news",
           "temperature": 16,
           "velocity": "steady",
@@ -9788,7 +9678,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "New Hampshire 55-48 Harvard (Dec 2, 2026) Final Score"
+            "Wizards vs. Heat (Dec 3, 2026) Live Odds, Player Props, and more"
           ]
         },
         {
@@ -9804,7 +9694,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "La plaza de la Virgen de València hará la competencia de la Navidad a la del Ayuntamiento"
+            "València convierte su plaza del Ayuntamiento en un teatro a cielo abierto para encender la Navidad con música, luz y pirotecnia"
           ]
         },
         {
@@ -9866,7 +9756,7 @@
           "keyword": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "keywordEn": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
           "volume": "85M+",
-          "volumeRaw": 85467576,
+          "volumeRaw": 85469539,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -9882,7 +9772,7 @@
           "keyword": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "keywordEn": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
           "volume": "20M+",
-          "volumeRaw": 20550289,
+          "volumeRaw": 20552712,
           "category": "movies",
           "temperature": 96,
           "velocity": "new",
@@ -9898,17 +9788,14 @@
           "keyword": "50,000 Player Minecraft War: Nether VS Overworld",
           "keywordEn": "50,000 Player Minecraft War: Nether VS Overworld",
           "volume": "12M+",
-          "volumeRaw": 12670491,
+          "volumeRaw": 12670568,
           "category": "sports",
           "temperature": 94,
           "velocity": "rising",
           "isGlobal": true,
           "source": "youtube",
           "description": "On the Unstable SMP, the world is split into three different dimensions: the Overworld, the Nether, and the End. For years, all three of the these dimensions lived in peace... but that all changed whe",
-          "relatedNews": [
-            "今年汽车出口有望突破1000万辆 _ 百度搜索",
-            "国考排名第一的岗位竞争超6000 : 1 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "-YEo4K3UcRk",
           "channelTitle": "Parrot"
         },
@@ -9917,7 +9804,7 @@
           "keyword": "GTA 6 #3",
           "keywordEn": "GTA 6 #3",
           "volume": "5M+",
-          "volumeRaw": 5052119,
+          "volumeRaw": 5053981,
           "category": "news",
           "temperature": 52,
           "velocity": "steady",
@@ -9949,7 +9836,7 @@
           "keyword": "Marvel's Iron Man - Official Reveal Teaser Trailer",
           "keywordEn": "Marvel's Iron Man - Official Reveal Teaser Trailer",
           "volume": "2M+",
-          "volumeRaw": 2285812,
+          "volumeRaw": 2286203,
           "category": "movies",
           "temperature": 49,
           "velocity": "new",
@@ -9965,7 +9852,7 @@
           "keyword": "Ngicheme Udede",
           "keywordEn": "Ngicheme Udede",
           "volume": "1M+",
-          "volumeRaw": 1626381,
+          "volumeRaw": 1626387,
           "category": "news",
           "temperature": 29,
           "velocity": "new",
@@ -9981,7 +9868,7 @@
           "keyword": "Lomhlaba",
           "keywordEn": "Lomhlaba",
           "volume": "529K+",
-          "volumeRaw": 529193,
+          "volumeRaw": 529203,
           "category": "news",
           "temperature": 21,
           "velocity": "new",
@@ -10069,7 +9956,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Zendaya reveals the 5-word rule that dictates her marriage to Tom Holland"
+            "Zendaya Is Ready To Introduce Her ‘Husband’ & Their ‘Children’"
           ]
         },
         {
@@ -10195,7 +10082,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -10211,7 +10098,7 @@
           "keyword": "Marvel's Iron Man - Official Reveal Teaser Trailer",
           "keywordEn": "Marvel's Iron Man - Official Reveal Teaser Trailer",
           "volume": "2M+",
-          "volumeRaw": 2285812,
+          "volumeRaw": 2286203,
           "category": "movies",
           "temperature": 57,
           "velocity": "new",
@@ -10250,9 +10137,7 @@
           "isGlobal": false,
           "source": "youtube",
           "description": "لو انت متعرفنيش فأنا بقدم محتوى عن لعبة اي فوتبل والعاب كره قدم \nفلو عجبك المحتوى متنساش تشترك في القناه وتفعل زر الجرس عشان يوصلك كل جديد ❤️\n\nومتنساش تتابعني على باقي منصات التواصل الاجتماعي هناك محت",
-          "relatedNews": [
-            "2026湾区升明月节目单 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "uk-i3oEXycs",
           "channelTitle": "من بره التمنتاشر"
         },
@@ -10260,8 +10145,8 @@
           "rank": 5,
           "keyword": "محمد رمضان و حودة - آه من عيونه ( عيني عينك ) / Mohamed Ramadan & Houda - Ah Men 3eyono",
           "keywordEn": "Mohamed Ramadan and Houda - Ah Men 3eyono",
-          "volume": "208K+",
-          "volumeRaw": 208339,
+          "volume": "209K+",
+          "volumeRaw": 209032,
           "category": "news",
           "temperature": 26,
           "velocity": "rising",
@@ -10277,7 +10162,7 @@
           "keyword": "جربت التحديث الجديد🤯رحلة البحث عن اقوى ارتكاز باللعبه🔥 |efootbal 2027",
           "keywordEn": "I tried the new update 🤯 The journey of searching for the strongest foundation in the game 🔥 | efootbal 2027",
           "volume": "135K+",
-          "volumeRaw": 135346,
+          "volumeRaw": 135815,
           "category": "news",
           "temperature": 23,
           "velocity": "rising",
@@ -10309,7 +10194,7 @@
           "keyword": "لسا عشريناتى - حمو المرشدي - توزيع اشرف مزيكا - حصريا 2027",
           "keywordEn": "I'm Still in My Twenties - Hamo Al Morshedy - arranged by Ashraf Mazzika - exclusively 2027",
           "volume": "56K+",
-          "volumeRaw": 56844,
+          "volumeRaw": 56959,
           "category": "news",
           "temperature": 19,
           "velocity": "steady",
@@ -10354,18 +10239,18 @@
         },
         {
           "rank": 11,
-          "keyword": "محمد فضل الاهلي",
-          "keywordEn": "Muhammad Fadl Al-Ahly",
-          "volume": "200",
-          "volumeRaw": 200,
+          "keyword": "القاهرة",
+          "keywordEn": "Cairo",
+          "volume": "2K+",
+          "volumeRaw": 2000,
           "category": "news",
           "temperature": 13,
-          "velocity": "rising",
+          "velocity": "steady",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "محمد فضل عن دعم زوجته في انتخابات نادي الصيد: أنا بحب مراتي أكتر من النادي"
+            "مواعيد قطارات الصعيد اليوم الأربعاء 2 ديسمبر 2026"
           ]
         },
         {
@@ -10392,7 +10277,7 @@
           "volumeRaw": 200,
           "category": "news",
           "temperature": 9,
-          "velocity": "new",
+          "velocity": "rising",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
@@ -10456,7 +10341,7 @@
           "volumeRaw": 200,
           "category": "news",
           "temperature": 5,
-          "velocity": "steady",
+          "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
@@ -10523,7 +10408,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -10554,17 +10439,15 @@
           "rank": 3,
           "keyword": "Saqué TODA la arena del desierto con una CUCHARA",
           "keywordEn": "I removed ALL the desert sand with a SPOON",
-          "volume": "906K+",
-          "volumeRaw": 906758,
+          "volume": "908K+",
+          "volumeRaw": 908109,
           "category": "news",
           "temperature": 33,
           "velocity": "rising",
           "isGlobal": false,
           "source": "youtube",
           "description": "⭐ MI PROPIO JUEGO EN FORTNITE\n🎮 Código del mapa: 6383-6127-4290\n\n💬 SUMATE A LA COMUNIDAD!\nDiscord ► https://discord.com/robleis\nWhatsApp ► https://whatsapp.com/channel/0029Va8UlW1GU3BDXXT16R19\n\n━━━━━━",
-          "relatedNews": [
-            "Ballmer Peak - Wikipedia"
-          ],
+          "relatedNews": [],
           "youtubeId": "zj3AqHf4kMU",
           "channelTitle": "RobleisIUTU"
         },
@@ -10580,10 +10463,7 @@
           "isGlobal": true,
           "source": "youtube",
           "description": "Like para saber en que se va a gastar mi hijo 2 millones de $\n\nStreams: https://www.twitch.tv/Rubius\nMi Tienda: https://madkat.net\nDiscord: https://discord.gg/rubius",
-          "relatedNews": [
-            "今年汽车出口有望突破1000万辆 _ 百度搜索",
-            "国考排名第一的岗位竞争超6000 : 1 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "t6qnNMOWM4w",
           "channelTitle": "Rubius Z"
         },
@@ -10592,7 +10472,7 @@
           "keyword": "LNMLDM - Hades66 (Official Video)",
           "keywordEn": "LNMLDM - Hades66 (Official Video)",
           "volume": "443K+",
-          "volumeRaw": 443697,
+          "volumeRaw": 443717,
           "category": "news",
           "temperature": 42,
           "velocity": "steady",
@@ -10607,8 +10487,8 @@
           "rank": 6,
           "keyword": "LIMPIA las PELOTAS de COLORES en Roblox",
           "keywordEn": "LIMPIA las PELOTAS de COLORES en Roblox",
-          "volume": "385K+",
-          "volumeRaw": 385957,
+          "volume": "388K+",
+          "volumeRaw": 388911,
           "category": "news",
           "temperature": 24,
           "velocity": "new",
@@ -10623,8 +10503,8 @@
           "rank": 7,
           "keyword": "'Spectre 35' Update Trailer / War Thunder",
           "keywordEn": "'Spectre 35' Update Trailer / War Thunder",
-          "volume": "280K+",
-          "volumeRaw": 280843,
+          "volume": "283K+",
+          "volumeRaw": 283019,
           "category": "movies",
           "temperature": 37,
           "velocity": "new",
@@ -10639,8 +10519,8 @@
           "rank": 8,
           "keyword": "Luis Miguel - Mi Gran Amor",
           "keywordEn": "Luis Miguel - Mi Gran Amor",
-          "volume": "95K+",
-          "volumeRaw": 95476,
+          "volume": "105K+",
+          "volumeRaw": 105728,
           "category": "news",
           "temperature": 29,
           "velocity": "new",
@@ -10671,8 +10551,8 @@
           "rank": 10,
           "keyword": "AIRBAG - Ocarina (Lyrics) - El Club de la Pelea II",
           "keywordEn": "AIRBAG - Ocarina (Lyrics) - El Club de la Pelea II",
-          "volume": "33K+",
-          "volumeRaw": 33043,
+          "volume": "34K+",
+          "volumeRaw": 34723,
           "category": "news",
           "temperature": 15,
           "velocity": "rising",
@@ -10712,7 +10592,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "“Toyota es la muestra de que se puede importar y producir a la vez”, dijo Milei en el lanzamiento de la nueva Hilux"
+            "Javier Milei visitó la planta de Toyota en Zárate y defendió su política económica: “Se puede importar y producir a la vez”"
           ]
         },
         {
@@ -10728,7 +10608,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Jazz vs. Trail Blazers Prediction, Odds and Best NBA Prop Bets for Thursday, Dec. 3"
+            "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on Utah Jazz at Portland Trail Blazers"
           ]
         },
         {
@@ -10840,7 +10720,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Zendaya Just Dropped Major Tomdaya Timeline Lore From 2017"
+            "Zendaya makes rare comment about Tom Holland’s drinking pre-sobriety: ‘It was an issue’"
           ]
         }
       ]
@@ -10854,7 +10734,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -10893,10 +10773,7 @@
           "isGlobal": true,
           "source": "youtube",
           "description": "Like para saber en que se va a gastar mi hijo 2 millones de $\n\nStreams: https://www.twitch.tv/Rubius\nMi Tienda: https://madkat.net\nDiscord: https://discord.gg/rubius",
-          "relatedNews": [
-            "今年汽车出口有望突破1000万辆 _ 百度搜索",
-            "国考排名第一的岗位竞争超6000 : 1 _ 百度搜索"
-          ],
+          "relatedNews": [],
           "youtubeId": "t6qnNMOWM4w",
           "channelTitle": "Rubius Z"
         },
@@ -10904,8 +10781,8 @@
           "rank": 4,
           "keyword": "Reencarné como el hijo MÁS DÉBIL del REY, pero lo RETÉ por su CORONA 👑💪 | Animación de Roblox",
           "keywordEn": "I was reincarnated as the WEAKEST son of the KING, but I CHALLENGED him for his CROWN 👑💪 | Roblox animation",
-          "volume": "541K+",
-          "volumeRaw": 541256,
+          "volume": "544K+",
+          "volumeRaw": 544137,
           "category": "news",
           "temperature": 44,
           "velocity": "new",
@@ -10921,7 +10798,7 @@
           "keyword": "LNMLDM - Hades66 (Official Video)",
           "keywordEn": "LNMLDM - Hades66 (Official Video)",
           "volume": "443K+",
-          "volumeRaw": 443697,
+          "volumeRaw": 443717,
           "category": "news",
           "temperature": 42,
           "velocity": "new",
@@ -10936,8 +10813,8 @@
           "rank": 6,
           "keyword": "'Spectre 35' Update Trailer / War Thunder",
           "keywordEn": "'Spectre 35' Update Trailer / War Thunder",
-          "volume": "280K+",
-          "volumeRaw": 280843,
+          "volume": "283K+",
+          "volumeRaw": 283019,
           "category": "movies",
           "temperature": 39,
           "velocity": "new",
@@ -10968,8 +10845,8 @@
           "rank": 8,
           "keyword": "Luis Miguel - Mi Gran Amor",
           "keywordEn": "Luis Miguel - Mi Gran Amor",
-          "volume": "95K+",
-          "volumeRaw": 95476,
+          "volume": "105K+",
+          "volumeRaw": 105728,
           "category": "news",
           "temperature": 29,
           "velocity": "steady",
@@ -11183,7 +11060,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -11199,7 +11076,7 @@
           "keyword": "Ryan Castro \"Richy\" & SOG - MODITA ANTIGUA (Video Oficial)",
           "keywordEn": "Ryan Castro \"Richy\" & SOG - MODITA ANTIGUA (Video Oficial)",
           "volume": "2M+",
-          "volumeRaw": 2664832,
+          "volumeRaw": 2671021,
           "category": "news",
           "temperature": 44,
           "velocity": "new",
@@ -11215,7 +11092,7 @@
           "keyword": "Love is Blind (Feat. Jung Kook of BTS)",
           "keywordEn": "Love is Blind (Feat. Jung Kook of BTS)",
           "volume": "2M+",
-          "volumeRaw": 2567882,
+          "volumeRaw": 2575172,
           "category": "news",
           "temperature": 56,
           "velocity": "steady",
@@ -11246,8 +11123,8 @@
           "rank": 5,
           "keyword": "BUNKER SECRETO vs DINOSAURIOS GIGANTES en Minecraft!",
           "keywordEn": "BUNKER SECRETO vs DINOSAURIOS GIGANTES en Minecraft!",
-          "volume": "718K+",
-          "volumeRaw": 718384,
+          "volume": "726K+",
+          "volumeRaw": 726383,
           "category": "news",
           "temperature": 38,
           "velocity": "new",
@@ -11262,8 +11139,8 @@
           "rank": 6,
           "keyword": "Reencarné como el hijo MÁS DÉBIL del REY, pero lo RETÉ por su CORONA 👑💪 | Animación de Roblox",
           "keywordEn": "I was reincarnated as the WEAKEST son of the KING, but I CHALLENGED him for his CROWN 👑💪 | Roblox animation",
-          "volume": "541K+",
-          "volumeRaw": 541256,
+          "volume": "544K+",
+          "volumeRaw": 544137,
           "category": "news",
           "temperature": 40,
           "velocity": "rising",
@@ -11279,7 +11156,7 @@
           "keyword": "LNMLDM - Hades66 (Official Video)",
           "keywordEn": "LNMLDM - Hades66 (Official Video)",
           "volume": "443K+",
-          "volumeRaw": 443697,
+          "volumeRaw": 443717,
           "category": "news",
           "temperature": 38,
           "velocity": "rising",
@@ -11295,7 +11172,7 @@
           "keyword": "DON'T FRET - THE FINAL TRAILER",
           "keywordEn": "DON'T FRET - THE FINAL TRAILER",
           "volume": "75K+",
-          "volumeRaw": 75804,
+          "volumeRaw": 75952,
           "category": "movies",
           "temperature": 19,
           "velocity": "new",
@@ -11327,7 +11204,7 @@
           "keyword": "SOBREANÁLISIS del TRÁILER de LANZAMIENTO de SEA OF SORROW",
           "keywordEn": "OVERANALYSIS of the SEA OF SORROW LAUNCH TRAILER",
           "volume": "53K+",
-          "volumeRaw": 53577,
+          "volumeRaw": 53864,
           "category": "movies",
           "temperature": 15,
           "velocity": "new",
@@ -11431,7 +11308,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "The Rams defense is doing WHAT?"
+            "Use FanDuel promo code to get $200 bonus bets by targeting Chiefs-Rams picks, NFL Thursday Night Football"
           ]
         },
         {
@@ -11447,7 +11324,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Jazz vs. Trail Blazers Prediction, Odds and Best NBA Prop Bets for Thursday, Dec. 3"
+            "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on Utah Jazz at Portland Trail Blazers"
           ]
         },
         {
@@ -11509,7 +11386,7 @@
           "keyword": "Marvel’s Iron Man | Official Reveal Trailer",
           "keywordEn": "Marvel’s Iron Man | Official Reveal Trailer",
           "volume": "10M+",
-          "volumeRaw": 10735775,
+          "volumeRaw": 10765716,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -11525,7 +11402,7 @@
           "keyword": "Love is Blind (Feat. Jung Kook of BTS)",
           "keywordEn": "Love is Blind (Feat. Jung Kook of BTS)",
           "volume": "2M+",
-          "volumeRaw": 2567882,
+          "volumeRaw": 2575172,
           "category": "news",
           "temperature": 58,
           "velocity": "new",
@@ -11556,8 +11433,8 @@
           "rank": 4,
           "keyword": "BUNKER SECRETO vs DINOSAURIOS GIGANTES en Minecraft!",
           "keywordEn": "BUNKER SECRETO vs DINOSAURIOS GIGANTES en Minecraft!",
-          "volume": "718K+",
-          "volumeRaw": 718384,
+          "volume": "726K+",
+          "volumeRaw": 726383,
           "category": "news",
           "temperature": 40,
           "velocity": "steady",
@@ -11572,8 +11449,8 @@
           "rank": 5,
           "keyword": "Reencarné como el hijo MÁS DÉBIL del REY, pero lo RETÉ por su CORONA 👑💪 | Animación de Roblox",
           "keywordEn": "I was reincarnated as the WEAKEST son of the KING, but I CHALLENGED him for his CROWN 👑💪 | Roblox animation",
-          "volume": "541K+",
-          "volumeRaw": 541256,
+          "volume": "544K+",
+          "volumeRaw": 544137,
           "category": "news",
           "temperature": 42,
           "velocity": "rising",
@@ -11596,9 +11473,7 @@
           "isGlobal": false,
           "source": "youtube",
           "description": "«THE ONE PIECE»  es una adaptación de «ONE PIECE», el legendario manga del japonés Eiichirō Oda que se publica en Weekly Shōnen Jump (Shūeisha) y que se ha convertido en todo un fenómeno global. Este ",
-          "relatedNews": [
-            "One - electron universe - Wikipedia"
-          ],
+          "relatedNews": [],
           "youtubeId": "YM7D08Ozmwg",
           "channelTitle": "Netflix Latinoamérica"
         },
@@ -11607,7 +11482,7 @@
           "keyword": "LNMLDM - Hades66 (Official Video)",
           "keywordEn": "LNMLDM - Hades66 (Official Video)",
           "volume": "443K+",
-          "volumeRaw": 443697,
+          "volumeRaw": 443717,
           "category": "news",
           "temperature": 38,
           "velocity": "rising",
@@ -12940,7 +12815,7 @@
         "keyword": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
         "keywordEn": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
         "volume": "3K+",
-        "volumeRaw": 3000,
+        "volumeRaw": 3300,
         "category": "tech",
         "temperature": 87,
         "velocity": "new",
@@ -12951,7 +12826,7 @@
         "keyword": "I quit big tech to build with AI",
         "keywordEn": "I quit big tech to build with AI",
         "volume": "44K+",
-        "volumeRaw": 44100,
+        "volumeRaw": 44700,
         "category": "tech",
         "temperature": 86,
         "velocity": "new",
@@ -12961,8 +12836,8 @@
         "rank": 3,
         "keyword": "Qwen4-35B-A3B",
         "keywordEn": "Qwen4-35B-A3B",
-        "volume": "51K+",
-        "volumeRaw": 51300,
+        "volume": "52K+",
+        "volumeRaw": 52350,
         "category": "tech",
         "temperature": 85,
         "velocity": "new",
@@ -12995,7 +12870,7 @@
         "keyword": "Rex is now available to everyone",
         "keywordEn": "Rex is now available to everyone",
         "volume": "112K+",
-        "volumeRaw": 112200,
+        "volumeRaw": 112650,
         "category": "tech",
         "temperature": 82,
         "velocity": "rising",
@@ -13003,10 +12878,10 @@
       },
       {
         "rank": 7,
-        "keyword": "Post-quantum key exchange in Tailscale v1.106",
-        "keywordEn": "Post-quantum key exchange in Tailscale v1.106",
-        "volume": "54K+",
-        "volumeRaw": 54900,
+        "keyword": "Qwen4 35B A3B – Artificial Analysis",
+        "keywordEn": "Qwen4 35B A3B – Artificial Analysis",
+        "volume": "3K+",
+        "volumeRaw": 3300,
         "category": "tech",
         "temperature": 81,
         "velocity": "rising",
@@ -13014,10 +12889,10 @@
       },
       {
         "rank": 8,
-        "keyword": "Qwen4 35B A3B – Artificial Analysis",
-        "keywordEn": "Qwen4 35B A3B – Artificial Analysis",
-        "volume": "2K+",
-        "volumeRaw": 2250,
+        "keyword": "Post-quantum key exchange in Tailscale v1.106",
+        "keywordEn": "Post-quantum key exchange in Tailscale v1.106",
+        "volume": "54K+",
+        "volumeRaw": 54900,
         "category": "tech",
         "temperature": 80,
         "velocity": "rising",
@@ -13050,7 +12925,7 @@
         "keyword": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
         "keywordEn": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
         "volume": "67K+",
-        "volumeRaw": 67200,
+        "volumeRaw": 67350,
         "category": "tech",
         "temperature": 77,
         "velocity": "steady",
@@ -13094,7 +12969,7 @@
         "keyword": "Launching S3 Wormhole",
         "keywordEn": "Launching S3 Wormhole",
         "volume": "27K+",
-        "volumeRaw": 27450,
+        "volumeRaw": 27600,
         "category": "tech",
         "temperature": 73,
         "velocity": "steady",
@@ -13124,10 +12999,10 @@
       },
       {
         "rank": 18,
-        "keyword": "Am I a developer or just a good Googler? (2013)",
-        "keywordEn": "Am I a developer or just a good Googler? (2013)",
-        "volume": "2K+",
-        "volumeRaw": 2700,
+        "keyword": "Certificate Transparency Search: All CT Logs, Free JSON API",
+        "keywordEn": "Certificate Transparency Search: All CT Logs, Free JSON API",
+        "volume": "3K+",
+        "volumeRaw": 3000,
         "category": "tech",
         "temperature": 70,
         "velocity": "steady",
@@ -13135,10 +13010,10 @@
       },
       {
         "rank": 19,
-        "keyword": "Jensen Huang’s defiant approach during appearance before Senate committee",
-        "keywordEn": "Jensen Huang’s defiant approach during appearance before Senate committee",
-        "volume": "22K+",
-        "volumeRaw": 22200,
+        "keyword": "Am I a developer or just a good Googler? (2013)",
+        "keywordEn": "Am I a developer or just a good Googler? (2013)",
+        "volume": "2K+",
+        "volumeRaw": 2700,
         "category": "tech",
         "temperature": 69,
         "velocity": "steady",
@@ -13146,10 +13021,10 @@
       },
       {
         "rank": 20,
-        "keyword": "Certificate Transparency Search: All CT Logs, Free JSON API",
-        "keywordEn": "Certificate Transparency Search: All CT Logs, Free JSON API",
+        "keyword": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+        "keywordEn": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
         "volume": "2K+",
-        "volumeRaw": 2850,
+        "volumeRaw": 2250,
         "category": "tech",
         "temperature": 68,
         "velocity": "steady",
@@ -13157,10 +13032,10 @@
       },
       {
         "rank": 21,
-        "keyword": "Flux 3.1 Image",
-        "keywordEn": "Flux 3.1 Image",
-        "volume": "18K+",
-        "volumeRaw": 18750,
+        "keyword": "Jensen Huang’s defiant approach during appearance before Senate committee",
+        "keywordEn": "Jensen Huang’s defiant approach during appearance before Senate committee",
+        "volume": "22K+",
+        "volumeRaw": 22350,
         "category": "tech",
         "temperature": 67,
         "velocity": "steady",
@@ -13168,10 +13043,10 @@
       },
       {
         "rank": 22,
-        "keyword": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-        "keywordEn": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-        "volume": "2K+",
-        "volumeRaw": 2100,
+        "keyword": "Flux 3.1 Image",
+        "keywordEn": "Flux 3.1 Image",
+        "volume": "18K+",
+        "volumeRaw": 18750,
         "category": "tech",
         "temperature": 66,
         "velocity": "steady",
@@ -13204,7 +13079,7 @@
         "keyword": "Honeypots that hack the hacking agent back",
         "keywordEn": "Honeypots that hack the hacking agent back",
         "volume": "8K+",
-        "volumeRaw": 8550,
+        "volumeRaw": 8850,
         "category": "tech",
         "temperature": 63,
         "velocity": "steady",
@@ -13278,10 +13153,10 @@
       },
       {
         "rank": 32,
-        "keyword": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
-        "keywordEn": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
-        "volume": "7K+",
-        "volumeRaw": 7200,
+        "keyword": "What Could Object Pascal Look Like in 2030?",
+        "keywordEn": "What Could Object Pascal Look Like in 2030?",
+        "volume": "11K+",
+        "volumeRaw": 11700,
         "category": "tech",
         "temperature": 56,
         "velocity": "steady",
@@ -13289,10 +13164,10 @@
       },
       {
         "rank": 33,
-        "keyword": "What Could Object Pascal Look Like in 2030?",
-        "keywordEn": "What Could Object Pascal Look Like in 2030?",
-        "volume": "11K+",
-        "volumeRaw": 11700,
+        "keyword": "Transferring Human Thoughts into Qwen",
+        "keywordEn": "Transferring Human Thoughts into Qwen",
+        "volume": "33K+",
+        "volumeRaw": 33300,
         "category": "tech",
         "temperature": 55,
         "velocity": "steady",
@@ -13300,10 +13175,10 @@
       },
       {
         "rank": 34,
-        "keyword": "Transferring Human Thoughts into Qwen",
-        "keywordEn": "Transferring Human Thoughts into Qwen",
-        "volume": "33K+",
-        "volumeRaw": 33300,
+        "keyword": "NSA advises immediate transition to post-quantum cryptography",
+        "keywordEn": "NSA advises immediate transition to post-quantum cryptography",
+        "volume": "408K+",
+        "volumeRaw": 408450,
         "category": "tech",
         "temperature": 54,
         "velocity": "steady",
@@ -13311,10 +13186,10 @@
       },
       {
         "rank": 35,
-        "keyword": "NSA advises immediate transition to post-quantum cryptography",
-        "keywordEn": "NSA advises immediate transition to post-quantum cryptography",
-        "volume": "408K+",
-        "volumeRaw": 408450,
+        "keyword": "Mistral Crash Dynamics, aka Crashtral",
+        "keywordEn": "Mistral Crash Dynamics, aka Crashtral",
+        "volume": "22K+",
+        "volumeRaw": 22800,
         "category": "tech",
         "temperature": 53,
         "velocity": "steady",
@@ -13322,10 +13197,10 @@
       },
       {
         "rank": 36,
-        "keyword": "Mistral Crash Dynamics, aka Crashtral",
-        "keywordEn": "Mistral Crash Dynamics, aka Crashtral",
-        "volume": "22K+",
-        "volumeRaw": 22800,
+        "keyword": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+        "keywordEn": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+        "volume": "39K+",
+        "volumeRaw": 39450,
         "category": "tech",
         "temperature": 52,
         "velocity": "steady",
@@ -13333,10 +13208,10 @@
       },
       {
         "rank": 37,
-        "keyword": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-        "keywordEn": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-        "volume": "39K+",
-        "volumeRaw": 39450,
+        "keyword": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
+        "keywordEn": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
+        "volume": "17K+",
+        "volumeRaw": 17550,
         "category": "tech",
         "temperature": 51,
         "velocity": "steady",
@@ -13347,7 +13222,7 @@
         "keyword": "Silicon Valley, is this your king?",
         "keywordEn": "Silicon Valley, is this your king?",
         "volume": "1K+",
-        "volumeRaw": 1050,
+        "volumeRaw": 1350,
         "category": "tech",
         "temperature": 50,
         "velocity": "steady",
@@ -13355,10 +13230,10 @@
       },
       {
         "rank": 39,
-        "keyword": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
-        "keywordEn": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
-        "volume": "17K+",
-        "volumeRaw": 17550,
+        "keyword": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+        "keywordEn": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+        "volume": "5K+",
+        "volumeRaw": 5700,
         "category": "tech",
         "temperature": 49,
         "velocity": "steady",
@@ -13366,10 +13241,10 @@
       },
       {
         "rank": 40,
-        "keyword": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
-        "keywordEn": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
-        "volume": "5K+",
-        "volumeRaw": 5700,
+        "keyword": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+        "keywordEn": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+        "volume": "77K+",
+        "volumeRaw": 77100,
         "category": "tech",
         "temperature": 48,
         "velocity": "steady",
@@ -13377,10 +13252,10 @@
       },
       {
         "rank": 41,
-        "keyword": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-        "keywordEn": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-        "volume": "77K+",
-        "volumeRaw": 77100,
+        "keyword": "I wish we’d stop talking about how we’re going to cure cancer",
+        "keywordEn": "I wish we’d stop talking about how we’re going to cure cancer",
+        "volume": "188K+",
+        "volumeRaw": 188250,
         "category": "tech",
         "temperature": 47,
         "velocity": "steady",
@@ -13388,10 +13263,10 @@
       },
       {
         "rank": 42,
-        "keyword": "I wish we’d stop talking about how we’re going to cure cancer",
-        "keywordEn": "I wish we’d stop talking about how we’re going to cure cancer",
-        "volume": "188K+",
-        "volumeRaw": 188250,
+        "keyword": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
+        "keywordEn": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
+        "volume": "3K+",
+        "volumeRaw": 3000,
         "category": "tech",
         "temperature": 46,
         "velocity": "steady",
@@ -13399,10 +13274,10 @@
       },
       {
         "rank": 43,
-        "keyword": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
-        "keywordEn": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
-        "volume": "3K+",
-        "volumeRaw": 3000,
+        "keyword": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+        "keywordEn": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+        "volume": "46K+",
+        "volumeRaw": 46350,
         "category": "tech",
         "temperature": 45,
         "velocity": "steady",
@@ -13421,10 +13296,10 @@
       },
       {
         "rank": 45,
-        "keyword": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
-        "keywordEn": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
-        "volume": "46K+",
-        "volumeRaw": 46200,
+        "keyword": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+        "keywordEn": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+        "volume": "15K+",
+        "volumeRaw": 15150,
         "category": "tech",
         "temperature": 43,
         "velocity": "steady",
@@ -13432,10 +13307,10 @@
       },
       {
         "rank": 46,
-        "keyword": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
-        "keywordEn": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
-        "volume": "15K+",
-        "volumeRaw": 15150,
+        "keyword": "We moved 1.7 TB off pgvector to our own Rust search engine",
+        "keywordEn": "We moved 1.7 TB off pgvector to our own Rust search engine",
+        "volume": "8K+",
+        "volumeRaw": 8700,
         "category": "tech",
         "temperature": 42,
         "velocity": "steady",
@@ -13443,10 +13318,10 @@
       },
       {
         "rank": 47,
-        "keyword": "We moved 1.7 TB off pgvector to our own Rust search engine",
-        "keywordEn": "We moved 1.7 TB off pgvector to our own Rust search engine",
-        "volume": "8K+",
-        "volumeRaw": 8700,
+        "keyword": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+        "keywordEn": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+        "volume": "148K+",
+        "volumeRaw": 148050,
         "category": "tech",
         "temperature": 41,
         "velocity": "steady",
@@ -13457,7 +13332,7 @@
         "keyword": "Stop Linking by Symbol",
         "keywordEn": "Stop Linking by Symbol",
         "volume": "1K+",
-        "volumeRaw": 1500,
+        "volumeRaw": 1650,
         "category": "tech",
         "temperature": 40,
         "velocity": "steady",
@@ -13465,10 +13340,10 @@
       },
       {
         "rank": 49,
-        "keyword": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-        "keywordEn": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-        "volume": "148K+",
-        "volumeRaw": 148050,
+        "keyword": "Is my website post-quantum?",
+        "keywordEn": "Is my website post-quantum?",
+        "volume": "1K+",
+        "volumeRaw": 1650,
         "category": "tech",
         "temperature": 39,
         "velocity": "steady",
@@ -13476,10 +13351,10 @@
       },
       {
         "rank": 50,
-        "keyword": "Is my website post-quantum?",
-        "keywordEn": "Is my website post-quantum?",
-        "volume": "1K+",
-        "volumeRaw": 1650,
+        "keyword": "Agent harnesses need their eBPF",
+        "keywordEn": "Agent harnesses need their eBPF",
+        "volume": "42K+",
+        "volumeRaw": 42600,
         "category": "tech",
         "temperature": 38,
         "velocity": "steady",
@@ -14041,481 +13916,481 @@
     "sports": [
       {
         "rank": 1,
-        "keyword": "Patrick Mahomes, Kenneth Walker III lead Chiefs to win over Rams",
-        "keywordEn": "Patrick Mahomes, Kenneth Walker III lead Chiefs to win over Rams",
+        "keyword": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
+        "keywordEn": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
         "volume": "294K+",
         "volumeRaw": 294500,
         "category": "sports",
         "temperature": 84,
         "velocity": "new",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 2,
-        "keyword": "Sources: Michigan picks Kerr as interim AD to determine Whittingham's future",
-        "keywordEn": "Sources: Michigan picks Kerr as interim AD to determine Whittingham's future",
+        "keyword": "Liverpool opener included mistake, Pro Ref tells Sunderland",
+        "keywordEn": "Liverpool opener included mistake, Pro Ref tells Sunderland",
         "volume": "289K+",
         "volumeRaw": 289000,
         "category": "sports",
         "temperature": 83,
         "velocity": "new",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 3,
-        "keyword": "ACC penalizes Clemson, Virginia, Virginia Tech, suspends five players",
-        "keywordEn": "ACC penalizes Clemson, Virginia, Virginia Tech, suspends five players",
+        "keyword": "A bad month for VAR - but has it actually got worse?",
+        "keywordEn": "A bad month for VAR - but has it actually got worse?",
         "volume": "283K+",
         "volumeRaw": 283500,
         "category": "sports",
         "temperature": 82,
         "velocity": "new",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 4,
-        "keyword": "Sources: Wade suspension for playing Luis part of LSU-SEC aftermath",
-        "keywordEn": "Sources: Wade suspension for playing Luis part of LSU-SEC aftermath",
+        "keyword": "'I was racing' - Woods shoots 77 on Tour comeback",
+        "keywordEn": "'I was racing' - Woods shoots 77 on Tour comeback",
         "volume": "278K+",
         "volumeRaw": 278000,
         "category": "sports",
         "temperature": 81,
         "velocity": "rising",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 5,
-        "keyword": "No. 3 in 3s: Heat's Thompson passes Allen",
-        "keywordEn": "No. 3 in 3s: Heat's Thompson passes Allen",
+        "keyword": "'I really enjoyed that' - Allen into UK quarter-final",
+        "keywordEn": "'I really enjoyed that' - Allen into UK quarter-final",
         "volume": "272K+",
         "volumeRaw": 272500,
         "category": "sports",
         "temperature": 80,
         "velocity": "rising",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 6,
-        "keyword": "Tiger in last place after 77 but takes positives from long-awaited return",
-        "keywordEn": "Tiger in last place after 77 but takes positives from long-awaited return",
+        "keyword": "Bergvall rescues a point for Spurs against Fulham",
+        "keywordEn": "Bergvall rescues a point for Spurs against Fulham",
         "volume": "267K+",
         "volumeRaw": 267000,
         "category": "sports",
         "temperature": 79,
         "velocity": "rising",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 7,
-        "keyword": "Rangers explode for first 10-goal game since 1998 in blowout of Sharks",
-        "keywordEn": "Rangers explode for first 10-goal game since 1998 in blowout of Sharks",
+        "keyword": "Who has made Troy's Premier League team of the week?",
+        "keywordEn": "Who has made Troy's Premier League team of the week?",
         "volume": "261K+",
         "volumeRaw": 261500,
         "category": "sports",
         "temperature": 78,
         "velocity": "rising",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 8,
-        "keyword": "Parents of ASU hockey player who collapsed allege negligence, seek $44.5M",
-        "keywordEn": "Parents of ASU hockey player who collapsed allege negligence, seek $44.5M",
+        "keyword": "Who is talking rubbish? Sutton's predictions v Count Binface",
+        "keywordEn": "Who is talking rubbish? Sutton's predictions v Count Binface",
         "volume": "256K+",
         "volumeRaw": 256000,
         "category": "sports",
         "temperature": 77,
         "velocity": "rising",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 9,
-        "keyword": "Bobby Bonilla Day redux: Benge, Ewing to get Mets deferred money through 2050",
-        "keywordEn": "Bobby Bonilla Day redux: Benge, Ewing to get Mets deferred money through 2050",
+        "keyword": "I can do better when racing Leclerc, says Hamilton",
+        "keywordEn": "I can do better when racing Leclerc, says Hamilton",
         "volume": "250K+",
         "volumeRaw": 250500,
         "category": "sports",
         "temperature": 76,
         "velocity": "rising",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 10,
-        "keyword": "🏀 2027 NBA mock draft: Who the Pelicans, Wizards take at the top",
-        "keywordEn": "🏀 2027 NBA mock draft: Who the Pelicans, Wizards take at the top",
+        "keyword": "How Genk goalkeepers became envy of Europe",
+        "keywordEn": "How Genk goalkeepers became envy of Europe",
         "volume": "245K+",
         "volumeRaw": 245000,
         "category": "sports",
         "temperature": 75,
         "velocity": "rising",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 11,
-        "keyword": "Klay Thompson's impressive journey up the NBA's 3-point list",
-        "keywordEn": "Klay Thompson's impressive journey up the NBA's 3-point list",
+        "keyword": "£65 for seven matches - Women's World Cup praised for not pricing out fans",
+        "keywordEn": "£65 for seven matches - Women's World Cup praised for not pricing out fans",
         "volume": "239K+",
         "volumeRaw": 239500,
         "category": "sports",
         "temperature": 74,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 12,
-        "keyword": "As we say goodbye to them, here are the best conference title games ever",
-        "keywordEn": "As we say goodbye to them, here are the best conference title games ever",
+        "keyword": "Endrick asks to leave Real Madrid  - Friday's gossip",
+        "keywordEn": "Endrick asks to leave Real Madrid  - Friday's gossip",
         "volume": "234K+",
         "volumeRaw": 234000,
         "category": "sports",
         "temperature": 73,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 13,
-        "keyword": "Game Day Kickoff: Wake Forest is a true Cinderella in Champ Week",
-        "keywordEn": "Game Day Kickoff: Wake Forest is a true Cinderella in Champ Week",
+        "keyword": "Voting open for World Sport Star of the Year - meet the contenders",
+        "keywordEn": "Voting open for World Sport Star of the Year - meet the contenders",
         "volume": "228K+",
         "volumeRaw": 228500,
         "category": "sports",
         "temperature": 72,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 14,
-        "keyword": "The impact the lockout has on the free agent market -- and best fits for those left",
-        "keywordEn": "The impact the lockout has on the free agent market -- and best fits for those left",
+        "keyword": "Kilmarnock sack manager McCann - reaction, analysis & have your say",
+        "keywordEn": "Kilmarnock sack manager McCann - reaction, analysis & have your say",
         "volume": "223K+",
         "volumeRaw": 223000,
         "category": "sports",
         "temperature": 71,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 15,
-        "keyword": "Sorry, baseball fans, the lockout is here and it's going to last a while",
-        "keywordEn": "Sorry, baseball fans, the lockout is here and it's going to last a while",
+        "keyword": "One-quarter of players say Tests most important format",
+        "keywordEn": "One-quarter of players say Tests most important format",
         "volume": "217K+",
         "volumeRaw": 217500,
         "category": "sports",
         "temperature": 70,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 16,
-        "keyword": "How shadowboxing is taking over NFL locker rooms: 'It's Rock, Paper, Scissors on steroids.'",
-        "keywordEn": "How shadowboxing is taking over NFL locker rooms: 'It's Rock, Paper, Scissors on steroids.'",
+        "keyword": "England 'asked cameras to look for 2017-18 Ashes ball-tampering'",
+        "keywordEn": "England 'asked cameras to look for 2017-18 Ashes ball-tampering'",
         "volume": "212K+",
         "volumeRaw": 212000,
         "category": "sports",
         "temperature": 69,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 17,
-        "keyword": "Highlights from Tiger Wood's first-round struggles at the Hero World Challenge",
-        "keywordEn": "Highlights from Tiger Wood's first-round struggles at the Hero World Challenge",
+        "keyword": "Bielle-Biarrey to miss Six Nations after leg break",
+        "keywordEn": "Bielle-Biarrey to miss Six Nations after leg break",
         "volume": "206K+",
         "volumeRaw": 206500,
         "category": "sports",
         "temperature": 68,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 18,
-        "keyword": "Wysh List: On Matvei Michkov and 'bad NHL teammates'",
-        "keywordEn": "Wysh List: On Matvei Michkov and 'bad NHL teammates'",
+        "keyword": "Heavyweight great Louis given posthumous pardon by Trump",
+        "keywordEn": "Heavyweight great Louis given posthumous pardon by Trump",
         "volume": "201K+",
         "volumeRaw": 201000,
         "category": "sports",
         "temperature": 67,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 19,
-        "keyword": "Ranking NFL free agent deals from last offseason, from No. 1 (Kenneth Walker III) to No. 165 (???)",
-        "keywordEn": "Ranking NFL free agent deals from last offseason, from No. 1 (Kenneth Walker III) to No. 165 (???)",
+        "keyword": "Trump sinks 'incredible' back-to-back shots to beat O'Connor",
+        "keywordEn": "Trump sinks 'incredible' back-to-back shots to beat O'Connor",
         "volume": "195K+",
         "volumeRaw": 195500,
         "category": "sports",
         "temperature": 66,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 20,
-        "keyword": "Early look at the offseason's free agent class: The top 25 players who could be available",
-        "keywordEn": "Early look at the offseason's free agent class: The top 25 players who could be available",
+        "keyword": "Are Man Utd genuinely one of the worst three teams in the league?",
+        "keywordEn": "Are Man Utd genuinely one of the worst three teams in the league?",
         "volume": "190K+",
         "volumeRaw": 190000,
         "category": "sports",
         "temperature": 65,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 21,
-        "keyword": "From twin to singular star: Inside Olivia Babcock's fourth NCAA title bid",
-        "keywordEn": "From twin to singular star: Inside Olivia Babcock's fourth NCAA title bid",
+        "keyword": "'We have to keep believing' - Pochettino urges Man Utd to 'stay strong'",
+        "keywordEn": "'We have to keep believing' - Pochettino urges Man Utd to 'stay strong'",
         "volume": "184K+",
         "volumeRaw": 184500,
         "category": "sports",
         "temperature": 64,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 22,
-        "keyword": "Tournament bold predictions, sleeper picks and more",
-        "keywordEn": "Tournament bold predictions, sleeper picks and more",
+        "keyword": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?",
+        "keywordEn": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?",
         "volume": "179K+",
         "volumeRaw": 179000,
         "category": "sports",
         "temperature": 63,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 23,
-        "keyword": "Ohio State holds on, FSU rebounds, A&M and Bama slip and more signing day takeaways",
-        "keywordEn": "Ohio State holds on, FSU rebounds, A&M and Bama slip and more signing day takeaways",
+        "keyword": "Iraola hails 'big moment' for match-winner Barcola",
+        "keywordEn": "Iraola hails 'big moment' for match-winner Barcola",
         "volume": "173K+",
         "volumeRaw": 173500,
         "category": "sports",
         "temperature": 62,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 24,
-        "keyword": "2027 recruiting class rankings: Miami holds top spot; Notre Dame, Georgia on rise",
-        "keywordEn": "2027 recruiting class rankings: Miami holds top spot; Notre Dame, Georgia on rise",
+        "keyword": "'Not sustainable' - does rugby union have a long-haul travel problem?",
+        "keywordEn": "'Not sustainable' - does rugby union have a long-haul travel problem?",
         "volume": "168K+",
         "volumeRaw": 168000,
         "category": "sports",
         "temperature": 61,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 25,
-        "keyword": "Twenty teams to watch in a 'weird' QB transfer portal market",
-        "keywordEn": "Twenty teams to watch in a 'weird' QB transfer portal market",
+        "keyword": "Lamine Yamal out for a month & will miss Man City Champions League game",
+        "keywordEn": "Lamine Yamal out for a month & will miss Man City Champions League game",
         "volume": "162K+",
         "volumeRaw": 162500,
         "category": "sports",
         "temperature": 60,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 26,
-        "keyword": "Power Rankings: Everything looks different after Feast Week shake-ups",
-        "keywordEn": "Power Rankings: Everything looks different after Feast Week shake-ups",
+        "keyword": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+        "keywordEn": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
         "volume": "157K+",
         "volumeRaw": 157000,
         "category": "sports",
         "temperature": 59,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 27,
-        "keyword": "What's the matter with Kentucky? Is it a talent problem or a Mark Pope problem?",
-        "keywordEn": "What's the matter with Kentucky? Is it a talent problem or a Mark Pope problem?",
+        "keyword": "Ex-Scotland boss Clarke 'one phone call away' from next job",
+        "keywordEn": "Ex-Scotland boss Clarke 'one phone call away' from next job",
         "volume": "151K+",
         "volumeRaw": 151500,
         "category": "sports",
         "temperature": 58,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 28,
-        "keyword": "Grading Premier League summer transfers: Which clubs, players have been hits?",
-        "keywordEn": "Grading Premier League summer transfers: Which clubs, players have been hits?",
+        "keyword": "Innocent Bellingham 'in prison' after losing appeal - Mourinho",
+        "keywordEn": "Innocent Bellingham 'in prison' after losing appeal - Mourinho",
         "volume": "146K+",
         "volumeRaw": 146000,
         "category": "sports",
         "temperature": 57,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 29,
-        "keyword": "How Pascal Gross, 35, became the Premier League's best player this season",
-        "keywordEn": "How Pascal Gross, 35, became the Premier League's best player this season",
+        "keyword": "New Swansea boss offers Williams coaching role",
+        "keywordEn": "New Swansea boss offers Williams coaching role",
         "volume": "140K+",
         "volumeRaw": 140500,
         "category": "sports",
         "temperature": 56,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 30,
-        "keyword": "Let's rerank the top 10 rookies in the NFL through 12 weeks -- including Fernando Mendoza",
-        "keywordEn": "Let's rerank the top 10 rookies in the NFL through 12 weeks -- including Fernando Mendoza",
+        "keyword": "Ferdinand, Hegerberg join stars telling Fifa: Let players be game's guardians",
+        "keywordEn": "Ferdinand, Hegerberg join stars telling Fifa: Let players be game's guardians",
         "volume": "135K+",
         "volumeRaw": 135000,
         "category": "sports",
         "temperature": 55,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 31,
-        "keyword": "Week 13 buzz: What now for the Browns, Seahawks? Which QBs could get paid in 2027?",
-        "keywordEn": "Week 13 buzz: What now for the Browns, Seahawks? Which QBs could get paid in 2027?",
+        "keyword": "'It's what we needed' - Alonso praises Chelsea spirit after victory",
+        "keywordEn": "'It's what we needed' - Alonso praises Chelsea spirit after victory",
         "volume": "129K+",
         "volumeRaw": 129500,
         "category": "sports",
         "temperature": 54,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 32,
-        "keyword": "Fantasy football playoffs are coming! How to set yourself up for a championship run",
-        "keywordEn": "Fantasy football playoffs are coming! How to set yourself up for a championship run",
+        "keyword": "Crystal Palace 'deserved three points' against Chelsea - Frank",
+        "keywordEn": "Crystal Palace 'deserved three points' against Chelsea - Frank",
         "volume": "124K+",
         "volumeRaw": 124000,
         "category": "sports",
         "temperature": 53,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 33,
-        "keyword": "The Playbook: Lineup locks and projected scores for every Week 13 game",
-        "keywordEn": "The Playbook: Lineup locks and projected scores for every Week 13 game",
+        "keyword": "Putellas and Bronze talk friendship and rivalry",
+        "keywordEn": "Putellas and Bronze talk friendship and rivalry",
         "volume": "118K+",
         "volumeRaw": 118500,
         "category": "sports",
         "temperature": 52,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 34,
-        "keyword": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
-        "keywordEn": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
+        "keyword": "Thomas-Asante double earns Coventry win over Ipswich",
+        "keywordEn": "Thomas-Asante double earns Coventry win over Ipswich",
         "volume": "113K+",
         "volumeRaw": 113000,
         "category": "sports",
         "temperature": 51,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 35,
-        "keyword": "Grading the Murray-Green trade: Why the Pelicans get a C",
-        "keywordEn": "Grading the Murray-Green trade: Why the Pelicans get a C",
+        "keyword": "Scotland beaten by Sweden in World Cup play-off first leg",
+        "keywordEn": "Scotland beaten by Sweden in World Cup play-off first leg",
         "volume": "107K+",
         "volumeRaw": 107500,
         "category": "sports",
         "temperature": 50,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 36,
-        "keyword": "'Controlled chaos' -- satirical newspaper The Onion to sponsor 2026 Holiday Bowl",
-        "keywordEn": "'Controlled chaos' -- satirical newspaper The Onion to sponsor 2026 Holiday Bowl",
+        "keyword": "Weekly sports quiz: VAR, Lionesses & Littler's wish",
+        "keywordEn": "Weekly sports quiz: VAR, Lionesses & Littler's wish",
         "volume": "102K+",
         "volumeRaw": 102000,
         "category": "sports",
         "temperature": 49,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 37,
-        "keyword": "A potential reason for the Bills' recent defensive surge? An optical illusion",
-        "keywordEn": "A potential reason for the Bills' recent defensive surge? An optical illusion",
+        "keyword": "Maresca finds solution to Fernandez problem as Man City's £125m man shines",
+        "keywordEn": "Maresca finds solution to Fernandez problem as Man City's £125m man shines",
         "volume": "96K+",
         "volumeRaw": 96500,
         "category": "sports",
         "temperature": 48,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 38,
-        "keyword": "MLS Round 1 talking points: Nashville, Miami exits make playoffs wide open",
-        "keywordEn": "MLS Round 1 talking points: Nashville, Miami exits make playoffs wide open",
+        "keyword": "Mansell shares lead as McIlroy scraps in Melbourne",
+        "keywordEn": "Mansell shares lead as McIlroy scraps in Melbourne",
         "volume": "91K+",
         "volumeRaw": 91000,
         "category": "sports",
         "temperature": 47,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 39,
-        "keyword": "January transfer window preview: What do Europe's big clubs need?",
-        "keywordEn": "January transfer window preview: What do Europe's big clubs need?",
+        "keyword": "Ex-Warwickshire & England fast bowler Brown dies",
+        "keywordEn": "Ex-Warwickshire & England fast bowler Brown dies",
         "volume": "85K+",
         "volumeRaw": 85500,
         "category": "sports",
         "temperature": 46,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 40,
-        "keyword": "Transfer rumors, news: Chelsea, Liverpool chase midfielder Camara",
-        "keywordEn": "Transfer rumors, news: Chelsea, Liverpool chase midfielder Camara",
+        "keyword": "Cardiff boss sickened by racist abuse of Cabango",
+        "keywordEn": "Cardiff boss sickened by racist abuse of Cabango",
         "volume": "80K+",
         "volumeRaw": 80000,
         "category": "sports",
         "temperature": 45,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 41,
-        "keyword": "CFP committee releases its fifth top 25 and bracket",
-        "keywordEn": "CFP committee releases its fifth top 25 and bracket",
+        "keyword": "Champions Wakefield kick off Super League season against Leeds",
+        "keywordEn": "Champions Wakefield kick off Super League season against Leeds",
         "volume": "74K+",
         "volumeRaw": 74500,
         "category": "sports",
         "temperature": 44,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 42,
-        "keyword": "10 conference championships, 10 bets: Predictions, odds and more for every game",
-        "keywordEn": "10 conference championships, 10 bets: Predictions, odds and more for every game",
+        "keyword": "Twelve games, 48 goals - five days of chaos in the Scottish Premiership",
+        "keywordEn": "Twelve games, 48 goals - five days of chaos in the Scottish Premiership",
         "volume": "69K+",
         "volumeRaw": 69000,
         "category": "sports",
         "temperature": 43,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 43,
-        "keyword": "Why Murray benefits more than Green in the Pelicans-Suns trade",
-        "keywordEn": "Why Murray benefits more than Green in the Pelicans-Suns trade",
+        "keyword": "Norway comeback sinks Wales in World Cup play-off",
+        "keywordEn": "Norway comeback sinks Wales in World Cup play-off",
         "volume": "63K+",
         "volumeRaw": 63500,
         "category": "sports",
         "temperature": 42,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 44,
-        "keyword": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
-        "keywordEn": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
+        "keyword": "Lampard praises 'invaluable' match-winner Thomas-Asante",
+        "keywordEn": "Lampard praises 'invaluable' match-winner Thomas-Asante",
         "volume": "58K+",
         "volumeRaw": 58000,
         "category": "sports",
@@ -14525,8 +14400,8 @@
       },
       {
         "rank": 45,
-        "keyword": "Liverpool opener included mistake, Pro Ref tells Sunderland",
-        "keywordEn": "Liverpool opener included mistake, Pro Ref tells Sunderland",
+        "keyword": "Entire world needs VAR explanation - Maresca",
+        "keywordEn": "Entire world needs VAR explanation - Maresca",
         "volume": "52K+",
         "volumeRaw": 52500,
         "category": "sports",
@@ -14536,8 +14411,8 @@
       },
       {
         "rank": 46,
-        "keyword": "A bad month for VAR - but has it actually got worse?",
-        "keywordEn": "A bad month for VAR - but has it actually got worse?",
+        "keyword": "Highlights: Northern Ireland beat Greece in friendly",
+        "keywordEn": "Highlights: Northern Ireland beat Greece in friendly",
         "volume": "47K+",
         "volumeRaw": 47000,
         "category": "sports",
@@ -14547,8 +14422,8 @@
       },
       {
         "rank": 47,
-        "keyword": "'I was racing' - Woods shoots 77 on Tour comeback",
-        "keywordEn": "'I was racing' - Woods shoots 77 on Tour comeback",
+        "keyword": "'This is where I belong' - Allen after winning return to UK Championships",
+        "keywordEn": "'This is where I belong' - Allen after winning return to UK Championships",
         "volume": "41K+",
         "volumeRaw": 41500,
         "category": "sports",
@@ -14558,8 +14433,8 @@
       },
       {
         "rank": 48,
-        "keyword": "'I really enjoyed that' - Allen into UK quarter-final",
-        "keywordEn": "'I really enjoyed that' - Allen into UK quarter-final",
+        "keyword": "MLB lockout begins after failure to agree deal",
+        "keywordEn": "MLB lockout begins after failure to agree deal",
         "volume": "36K+",
         "volumeRaw": 36000,
         "category": "sports",
@@ -14569,8 +14444,8 @@
       },
       {
         "rank": 49,
-        "keyword": "Bergvall rescues a point for Spurs against Fulham",
-        "keywordEn": "Bergvall rescues a point for Spurs against Fulham",
+        "keyword": "'Like Hogwarts' - why rising female tennis stars are off to US colleges",
+        "keywordEn": "'Like Hogwarts' - why rising female tennis stars are off to US colleges",
         "volume": "30K+",
         "volumeRaw": 30500,
         "category": "sports",
@@ -14580,8 +14455,8 @@
       },
       {
         "rank": 50,
-        "keyword": "Who has made Troy's Premier League team of the week?",
-        "keywordEn": "Who has made Troy's Premier League team of the week?",
+        "keyword": "American dream: The growing MLS influence in the Championship",
+        "keywordEn": "American dream: The growing MLS influence in the Championship",
         "volume": "25K+",
         "volumeRaw": 25000,
         "category": "sports",
@@ -14649,7 +14524,7 @@
     },
     "totalCountries": 36,
     "totalTrends": 719,
-    "nextUpdate": "2026-12-04T06:00:08.556398+00:00",
+    "nextUpdate": "2026-12-04T06:03:11.488766+00:00",
     "risingFast": [
       {
         "keyword": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
@@ -14680,9 +14555,9 @@
     }
   },
   "pipelineStats": {
-    "startTime": "2026-12-04T04:58:31.936766+00:00",
-    "endTime": "2026-12-04T05:00:08.556559+00:00",
-    "duration": 96,
+    "startTime": "2026-12-04T05:00:47.885724+00:00",
+    "endTime": "2026-12-04T05:03:11.488951+00:00",
+    "duration": 143,
     "successCount": 36,
     "errorCount": 0,
     "blockedKeywords": 0,
