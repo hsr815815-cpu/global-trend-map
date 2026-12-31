@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T07:02:59.997267+00:00",
+  "lastUpdated": "2026-12-31T07:05:17.046248+00:00",
   "sources": {
     "googleTrends": true,
     "youtube": true,
@@ -16,7 +16,7 @@
           "keyword": "SZA - Low (Official Video) ft. Travis Scott",
           "keywordEn": "SZA - Low (Official Video) ft. Travis Scott",
           "volume": "2M+",
-          "volumeRaw": 2168858,
+          "volumeRaw": 2172291,
           "category": "news",
           "temperature": 48,
           "velocity": "steady",
@@ -79,10 +79,10 @@
           "rank": 5,
           "keyword": "Santa Isn’t Happy…",
           "keywordEn": "Santa Isn’t Happy…",
-          "volume": "396K+",
-          "volumeRaw": 396465,
+          "volume": "400K+",
+          "volumeRaw": 400961,
           "category": "news",
-          "temperature": 26,
+          "temperature": 27,
           "velocity": "new",
           "isGlobal": false,
           "source": "youtube",
@@ -160,7 +160,7 @@
           "keyword": "Maxed Out",
           "keywordEn": "Maxed Out",
           "volume": "24K+",
-          "volumeRaw": 24793,
+          "volumeRaw": 24997,
           "category": "news",
           "temperature": 15,
           "velocity": "new",
@@ -173,28 +173,12 @@
         },
         {
           "rank": 11,
-          "keyword": "houston rockets vs golden state warriors",
-          "keywordEn": "houston rockets vs golden state warriors",
-          "volume": "20K+",
-          "volumeRaw": 20000,
-          "category": "news",
-          "temperature": 13,
-          "velocity": "new",
-          "isGlobal": false,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "Kevin Durant Out for Rockets vs. Warriors in 1st Game Since Draymond Green Trade, Details Revealed"
-          ]
-        },
-        {
-          "rank": 12,
           "keyword": "adam driver",
           "keywordEn": "adam driver",
           "volume": "500",
           "volumeRaw": 500,
           "category": "news",
-          "temperature": 11,
+          "temperature": 13,
           "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
@@ -204,13 +188,13 @@
           ]
         },
         {
-          "rank": 13,
+          "rank": 12,
           "keyword": "paul rudd",
           "keywordEn": "paul rudd",
           "volume": "500",
           "volumeRaw": 500,
           "category": "news",
-          "temperature": 9,
+          "temperature": 11,
           "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
@@ -220,29 +204,13 @@
           ]
         },
         {
-          "rank": 14,
-          "keyword": "tia chan",
-          "keywordEn": "tia chan",
-          "volume": "500",
-          "volumeRaw": 500,
-          "category": "news",
-          "temperature": 7,
-          "velocity": "steady",
-          "isGlobal": false,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "Chan Backstops Sea Lions Past Fleet For Third Straight Win"
-          ]
-        },
-        {
-          "rank": 15,
+          "rank": 13,
           "keyword": "what day is it",
           "keywordEn": "what day is it",
           "volume": "500",
           "volumeRaw": 500,
           "category": "news",
-          "temperature": 5,
+          "temperature": 9,
           "velocity": "steady",
           "isGlobal": false,
           "source": "google_trends",
@@ -252,23 +220,23 @@
           ]
         },
         {
-          "rank": 16,
+          "rank": 14,
           "keyword": "australian open",
           "keywordEn": "australian open",
           "volume": "200",
           "volumeRaw": 200,
           "category": "news",
-          "temperature": 10,
+          "temperature": 12,
           "velocity": "rising",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Best matchups United Cup 2027 | United Cup | Tennis"
+            "Andy Roddick rips critics for downplaying Alexander Zverev's 2026 success"
           ]
         },
         {
-          "rank": 17,
+          "rank": 15,
           "keyword": "the office",
           "keywordEn": "the office",
           "volume": "200",
@@ -284,7 +252,7 @@
           ]
         },
         {
-          "rank": 18,
+          "rank": 16,
           "keyword": "hawaii women's basketball",
           "keywordEn": "hawaii women's basketball",
           "volume": "200",
@@ -300,7 +268,7 @@
           ]
         },
         {
-          "rank": 19,
+          "rank": 17,
           "keyword": "2026",
           "keywordEn": "2026",
           "volume": "200",
@@ -316,9 +284,25 @@
           ]
         },
         {
-          "rank": 20,
-          "keyword": "the rookie cast",
-          "keywordEn": "the rookie cast",
+          "rank": 18,
+          "keyword": "countdown nye",
+          "keywordEn": "countdown nye",
+          "volume": "200",
+          "volumeRaw": 200,
+          "category": "news",
+          "temperature": 5,
+          "velocity": "steady",
+          "isGlobal": false,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "Ry Rivers Headlines Fort Lauderdale New Year Countdown"
+          ]
+        },
+        {
+          "rank": 19,
+          "keyword": "san diego",
+          "keywordEn": "san diego",
           "volume": "100",
           "volumeRaw": 100,
           "category": "news",
@@ -328,7 +312,23 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "The Rookie Season 9: Premiere Date and New Cast"
+            "San Diego County ramps up storm preparations ahead of heavy rain"
+          ]
+        },
+        {
+          "rank": 20,
+          "keyword": "the rookie cast",
+          "keywordEn": "the rookie cast",
+          "volume": "100",
+          "volumeRaw": 100,
+          "category": "news",
+          "temperature": 5,
+          "velocity": "new",
+          "isGlobal": false,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "Where to Watch ‘The Rookie’ Season 9: Chenford’s Proposal Ended in a Kidnapping"
           ]
         }
       ]
@@ -357,8 +357,8 @@
           "rank": 2,
           "keyword": "어떤 포켓몬이 설정상 제일 강할까?【전설&환상의 포켓몬 설정상 강함 순위】",
           "keywordEn": "Which Pokemon is the strongest according to the settings? [Legendary & Fantasy Pokemon Strength Ranking according to the settings]",
-          "volume": "858K+",
-          "volumeRaw": 858187,
+          "volume": "861K+",
+          "volumeRaw": 861143,
           "category": "news",
           "temperature": 35,
           "velocity": "new",
@@ -373,8 +373,8 @@
           "rank": 3,
           "keyword": "\"상호는 솔직히 내 밸런스는 아니지\"  이상호의 정글을 개무시하는 톰?!   교톰상깐CK 5판 3선으로 끝장을 보는 이상호 vs 톰 감독!",
           "keywordEn": "“Honestly, Sangho is not my balance.” Tom ignores Lee Sangho’s jungle?!   Lee Sang-ho vs. Director Tom, who ends with the 3rd line in the 5th edition of Kyotom Sangkan CK!",
-          "volume": "682K+",
-          "volumeRaw": 682847,
+          "volume": "683K+",
+          "volumeRaw": 683280,
           "category": "news",
           "temperature": 32,
           "velocity": "steady",
@@ -421,8 +421,8 @@
           "rank": 6,
           "keyword": "Because I Will",
           "keywordEn": "Because I Will",
-          "volume": "288K+",
-          "volumeRaw": 288252,
+          "volume": "289K+",
+          "volumeRaw": 289140,
           "category": "news",
           "temperature": 24,
           "velocity": "new",
@@ -499,29 +499,13 @@
         },
         {
           "rank": 11,
-          "keyword": "삼성 갤럭시 z 시리즈",
-          "keywordEn": "samsung galaxy z series",
-          "volume": "2K+",
-          "volumeRaw": 2000,
-          "category": "movies",
-          "temperature": 13,
-          "velocity": "steady",
-          "isGlobal": false,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "‘폴더블 전쟁’ 호기롭게 참전했지만…끝내 갤럭시 못 넘은 아이폰 [2026 스마트폰 결산]"
-          ]
-        },
-        {
-          "rank": 12,
           "keyword": "지예은",
           "keywordEn": "Ji Ye-eun",
           "volume": "1K+",
           "volumeRaw": 1000,
           "category": "news",
-          "temperature": 11,
-          "velocity": "rising",
+          "temperature": 13,
+          "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
@@ -530,14 +514,14 @@
           ]
         },
         {
-          "rank": 13,
+          "rank": 12,
           "keyword": "천대엽",
           "keywordEn": "Daeyeop Cheon",
           "volume": "1K+",
           "volumeRaw": 1000,
           "category": "news",
-          "temperature": 9,
-          "velocity": "rising",
+          "temperature": 11,
+          "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
@@ -546,13 +530,13 @@
           ]
         },
         {
-          "rank": 14,
+          "rank": 13,
           "keyword": "이서진",
           "keywordEn": "Seojin Lee",
           "volume": "1K+",
           "volumeRaw": 1000,
           "category": "news",
-          "temperature": 7,
+          "temperature": 9,
           "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
@@ -562,19 +546,35 @@
           ]
         },
         {
-          "rank": 15,
+          "rank": 14,
           "keyword": "담보 대출",
           "keywordEn": "secured loan",
           "volume": "1K+",
           "volumeRaw": 1000,
           "category": "news",
-          "temperature": 5,
+          "temperature": 7,
           "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "새해 은행권 대출문 열린다…신한·하나·우리銀 신용대 제한 해제"
+            "새해 은행권 대출 문턱 낮아진다…국민·하나은행 가계대출 제한 완화"
+          ]
+        },
+        {
+          "rank": 15,
+          "keyword": "토트넘 홋스퍼 fc",
+          "keywordEn": "tottenham hotspur fc",
+          "volume": "500",
+          "volumeRaw": 500,
+          "category": "news",
+          "temperature": 5,
+          "velocity": "rising",
+          "isGlobal": false,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "‘깜짝’ 소식! 손흥민, 토트넘 복귀 원한다…“10년 지내면서 사람들과 깊은 유대감 형성, 은퇴 이후 어떤 형태로든 돌아가길 바라고 있다”"
           ]
         },
         {
@@ -601,7 +601,7 @@
           "volumeRaw": 500,
           "category": "sports",
           "temperature": 5,
-          "velocity": "new",
+          "velocity": "steady",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
@@ -611,6 +611,22 @@
         },
         {
           "rank": 18,
+          "keyword": "스타일난다",
+          "keywordEn": "I have style",
+          "volume": "100",
+          "volumeRaw": 100,
+          "category": "news",
+          "temperature": 5,
+          "velocity": "rising",
+          "isGlobal": false,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "대출 없이 '올 현금'으로 싹쓸이…'스타일 난다' 김소희, 성수동 빌딩도 470억에 샀다"
+          ]
+        },
+        {
+          "rank": 19,
           "keyword": "대한민국 해병대",
           "keywordEn": "Republic of Korea Marine Corps",
           "volume": "100",
@@ -626,25 +642,9 @@
           ]
         },
         {
-          "rank": 19,
+          "rank": 20,
           "keyword": "енпф",
           "keywordEn": "enpf",
-          "volume": "100",
-          "volumeRaw": 100,
-          "category": "news",
-          "temperature": 5,
-          "velocity": "new",
-          "isGlobal": false,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "Почти 30 триллионов теңге: куда вложили пенсионные деньги казахстанцев и кто заработал больше"
-          ]
-        },
-        {
-          "rank": 20,
-          "keyword": "t1",
-          "keywordEn": "t1",
           "volume": "100",
           "volumeRaw": 100,
           "category": "news",
@@ -653,7 +653,9 @@
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
-          "relatedNews": []
+          "relatedNews": [
+            "Почти 30 триллионов теңге: куда вложили пенсионные деньги казахстанцев и кто заработал больше"
+          ]
         }
       ]
     },
@@ -682,7 +684,7 @@
           "keyword": "Mrs. GREEN APPLE – Brand New（第68回 輝く！日本レコード大賞 受賞曲）【LIVE from “Ringo Jam Tour “SHADOWS”】",
           "keywordEn": "Mrs. GREEN APPLE – Brand New (68th Shining! Japan Record Award winning song) [LIVE from “Ringo Jam Tour “SHADOWS”]",
           "volume": "1M+",
-          "volumeRaw": 1264658,
+          "volumeRaw": 1266871,
           "category": "music",
           "temperature": 37,
           "velocity": "rising",
@@ -697,8 +699,8 @@
           "rank": 3,
           "keyword": "史上最高傑作と称賛された神ゲー『 ゼルダの伝説 時のオカリナ 』#7 END",
           "keywordEn": "The legendary game “The Legend of Zelda: Ocarina of Time” #7 END, hailed as the greatest masterpiece of all time",
-          "volume": "707K+",
-          "volumeRaw": 707211,
+          "volume": "709K+",
+          "volumeRaw": 709569,
           "category": "news",
           "temperature": 32,
           "velocity": "new",
@@ -761,8 +763,8 @@
           "rank": 7,
           "keyword": "『ドラゴンクエストウォーク』の新情報をお届け「スマートウォーク」#159",
           "keywordEn": "Delivering new information on “Dragon Quest Walk” “Smart Walk” #159",
-          "volume": "250K+",
-          "volumeRaw": 250987,
+          "volume": "251K+",
+          "volumeRaw": 251122,
           "category": "news",
           "temperature": 22,
           "velocity": "rising",
@@ -778,7 +780,7 @@
           "keyword": "Pale Blue - 米津玄師 / ゆめおいまちた(夢追翔&町田ちま)〖Cover〗",
           "keywordEn": "Pale Blue - Kenshi Yonezu / Yume Oi Machita (Yumeoisho & Machida Chima)〖Cover〗",
           "volume": "164K+",
-          "volumeRaw": 164561,
+          "volumeRaw": 164861,
           "category": "news",
           "temperature": 19,
           "velocity": "steady",
@@ -794,7 +796,7 @@
           "keyword": "INI｜'Lose To Love Me' from 2026 INI 5TH ANNIVERSARY DOME TOUR [CITY OF LIGHTS]",
           "keywordEn": "INI｜'Lose To Love Me' from 2026 INI 5TH ANNIVERSARY DOME TOUR [CITY OF LIGHTS]",
           "volume": "100K+",
-          "volumeRaw": 100635,
+          "volumeRaw": 100824,
           "category": "music",
           "temperature": 17,
           "velocity": "new",
@@ -810,7 +812,7 @@
           "keyword": "ONE N' ONLY／ “Drip Drop” Dance Performance Video",
           "keywordEn": "ONE N' ONLY／ “Drip Drop” Dance Performance Video",
           "volume": "34K+",
-          "volumeRaw": 34700,
+          "volumeRaw": 34906,
           "category": "news",
           "temperature": 15,
           "velocity": "new",
@@ -824,7 +826,7 @@
         {
           "rank": 11,
           "keyword": "堺 雅人",
-          "keywordEn": "堺 雅人",
+          "keywordEn": "Masato Sakai",
           "volume": "5K+",
           "volumeRaw": 5000,
           "category": "news",
@@ -902,7 +904,7 @@
         {
           "rank": 16,
           "keyword": "星稜高校",
-          "keywordEn": "星稜高校",
+          "keywordEn": "Seiryo High School",
           "volume": "100",
           "volumeRaw": 100,
           "category": "news",
@@ -934,7 +936,7 @@
         {
           "rank": 18,
           "keyword": "パトリック・ウィズダム",
-          "keywordEn": "パトリック・ウィズダム",
+          "keywordEn": "Patrick Wisdom",
           "volume": "100",
           "volumeRaw": 100,
           "category": "news",
@@ -966,7 +968,7 @@
         {
           "rank": 20,
           "keyword": "宮島競艇",
-          "keywordEn": "宮島競艇",
+          "keywordEn": "Miyajima boat race",
           "volume": "100",
           "volumeRaw": 100,
           "category": "news",
@@ -1006,7 +1008,7 @@
           "keyword": "Gladiators - Official Trailer | Ajith Kumar | G.V. Prakash Kumar | Vijay | Shalini Ajith Kumar",
           "keywordEn": "Gladiators - Official Trailer | Ajith Kumar | G.V. Prakash Kumar | Vijay | Shalini Ajith Kumar",
           "volume": "4M+",
-          "volumeRaw": 4190191,
+          "volumeRaw": 4193631,
           "category": "movies",
           "temperature": 66,
           "velocity": "new",
@@ -1038,7 +1040,7 @@
           "keyword": "MAGNUS CARLSEN WINS THE WORLD CHESS CHAMPIONSHIP!!!!!!!",
           "keywordEn": "MAGNUS CARLSEN WINS THE WORLD CHESS CHAMPIONSHIP!!!!!!!",
           "volume": "1M+",
-          "volumeRaw": 1179884,
+          "volumeRaw": 1185117,
           "category": "sports",
           "temperature": 42,
           "velocity": "steady",
@@ -1102,7 +1104,7 @@
           "keyword": "Leo de la Rosiori - Cat costa sa iubesti (Official Video)",
           "keywordEn": "Leo de la Rosiori - Cat costa sa iubesti (Official Video)",
           "volume": "164K+",
-          "volumeRaw": 164616,
+          "volumeRaw": 164903,
           "category": "news",
           "temperature": 24,
           "velocity": "new",
@@ -1118,7 +1120,7 @@
           "keyword": "Tzanca Uraganu - Jale,jale ❌ Balkanik tallava [oficial video] 2026",
           "keywordEn": "Tzanca Uraganu - Jale,jale ❌ Balkanik tallava [oficial video] 2026",
           "volume": "114K+",
-          "volumeRaw": 114321,
+          "volumeRaw": 114533,
           "category": "news",
           "temperature": 22,
           "velocity": "rising",
@@ -1147,28 +1149,12 @@
         },
         {
           "rank": 11,
-          "keyword": "catherine, princess of wales",
-          "keywordEn": "catherine, princess of wales",
-          "volume": "2K+",
-          "volumeRaw": 2000,
-          "category": "news",
-          "temperature": 13,
-          "velocity": "rising",
-          "isGlobal": false,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "Lipreader reveals Kate's 9-word message to young royals at Christmas walkabout"
-          ]
-        },
-        {
-          "rank": 12,
           "keyword": "musician",
           "keywordEn": "musician",
           "volume": "1K+",
           "volumeRaw": 1000,
           "category": "news",
-          "temperature": 11,
+          "temperature": 13,
           "velocity": "rising",
           "isGlobal": false,
           "source": "google_trends",
@@ -1178,19 +1164,35 @@
           ]
         },
         {
-          "rank": 13,
+          "rank": 12,
           "keyword": "warriors vs rockets",
           "keywordEn": "warriors vs rockets",
           "volume": "1K+",
           "volumeRaw": 1000,
           "category": "news",
-          "temperature": 24,
-          "velocity": "steady",
+          "temperature": 26,
+          "velocity": "new",
           "isGlobal": true,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
             "Brandin Podziemski hits six triples, scores 26"
+          ]
+        },
+        {
+          "rank": 13,
+          "keyword": "suns vs 76ers",
+          "keywordEn": "suns vs 76ers",
+          "volume": "500",
+          "volumeRaw": 500,
+          "category": "news",
+          "temperature": 19,
+          "velocity": "steady",
+          "isGlobal": true,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "Why Is LeBron James Out vs. the Suns? Back Management on His 42nd Birthday"
           ]
         },
         {
@@ -1201,7 +1203,7 @@
           "volumeRaw": 200,
           "category": "news",
           "temperature": 7,
-          "velocity": "new",
+          "velocity": "rising",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
@@ -1302,7 +1304,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "ZUS: tysiące zwolnień z kodem C po nadużyciu alkoholu w Polsce"
+            "Kot do szafy, pies na kanapę! Osiem tipów lekarki weterynarii, jak pomóc zwierzakom przetrwać sylwestra"
           ]
         }
       ]
@@ -1332,7 +1334,7 @@
           "keyword": "Pashanim - liegen bleiben freestyle",
           "keywordEn": "Pashanim - liegen bleiben freestyle",
           "volume": "327K+",
-          "volumeRaw": 327157,
+          "volumeRaw": 327200,
           "category": "news",
           "temperature": 32,
           "velocity": "steady",
@@ -1348,7 +1350,7 @@
           "keyword": "Der Autobahn Polizei Simulator 4 ist noch viel Schlechter als Du Denkst",
           "keywordEn": "Der Autobahn Polizei Simulator 4 ist noch viel Schlechter als Du Denkst",
           "volume": "282K+",
-          "volumeRaw": 282468,
+          "volumeRaw": 282706,
           "category": "news",
           "temperature": 30,
           "velocity": "new",
@@ -1364,7 +1366,7 @@
           "keyword": "FALLOUT Staffel 3 Teaser Trailer German Deutsch (2027)",
           "keywordEn": "FALLOUT Staffel 3 Teaser Trailer German Deutsch (2027)",
           "volume": "190K+",
-          "volumeRaw": 190412,
+          "volumeRaw": 190443,
           "category": "movies",
           "temperature": 27,
           "velocity": "rising",
@@ -1380,7 +1382,7 @@
           "keyword": "ich bekomme MEIN BESTES PET in 2 JAHREN STEAL A BRAINROT!",
           "keywordEn": "ich bekomme MEIN BESTES PET in 2 JAHREN STEAL A BRAINROT!",
           "volume": "180K+",
-          "volumeRaw": 180213,
+          "volumeRaw": 180283,
           "category": "news",
           "temperature": 25,
           "velocity": "steady",
@@ -1396,7 +1398,7 @@
           "keyword": "Leo de la Rosiori - Cat costa sa iubesti (Official Video)",
           "keywordEn": "Leo de la Rosiori - Cat costa sa iubesti (Official Video)",
           "volume": "164K+",
-          "volumeRaw": 164616,
+          "volumeRaw": 164903,
           "category": "news",
           "temperature": 28,
           "velocity": "new",
@@ -1412,7 +1414,7 @@
           "keyword": "DAS ULTIMATIVE FUSSBALL QUIZ MIT BASTIGHG⚽🤔",
           "keywordEn": "THE ULTIMATE FOOTBALL QUIZ WITH BASTIGHG⚽🤔",
           "volume": "146K+",
-          "volumeRaw": 146205,
+          "volumeRaw": 146343,
           "category": "sports",
           "temperature": 21,
           "velocity": "rising",
@@ -1428,7 +1430,7 @@
           "keyword": "Tzanca Uraganu - Jale,jale ❌ Balkanik tallava [oficial video] 2026",
           "keywordEn": "Tzanca Uraganu - Jale,jale ❌ Balkanik tallava [oficial video] 2026",
           "volume": "114K+",
-          "volumeRaw": 114321,
+          "volumeRaw": 114533,
           "category": "news",
           "temperature": 24,
           "velocity": "new",
@@ -1491,8 +1493,8 @@
           "rank": 12,
           "keyword": "donald trump kuba angriff",
           "keywordEn": "donald trump kuba angriff",
-          "volume": "500",
-          "volumeRaw": 500,
+          "volume": "1K+",
+          "volumeRaw": 1000,
           "category": "news",
           "temperature": 11,
           "velocity": "rising",
@@ -1507,11 +1509,11 @@
           "rank": 13,
           "keyword": "rentenreform",
           "keywordEn": "rentenreform",
-          "volume": "500",
-          "volumeRaw": 500,
+          "volume": "1K+",
+          "volumeRaw": 1000,
           "category": "news",
           "temperature": 9,
-          "velocity": "new",
+          "velocity": "steady",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
@@ -1559,7 +1561,7 @@
           "volumeRaw": 200,
           "category": "news",
           "temperature": 5,
-          "velocity": "new",
+          "velocity": "steady",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
@@ -1567,36 +1569,22 @@
         },
         {
           "rank": 17,
-          "keyword": "weer",
-          "keywordEn": "weer",
-          "volume": "200",
-          "volumeRaw": 200,
+          "keyword": "benzinpreise",
+          "keywordEn": "benzinpreise",
+          "volume": "100",
+          "volumeRaw": 100,
           "category": "news",
-          "temperature": 10,
-          "velocity": "steady",
+          "temperature": 5,
+          "velocity": "rising",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Zo guur verloopt de jaarwisseling!"
+            "Mit Tankrabatt: So viel kosten Benzin und Diesel aktuell in Augsburg"
           ]
         },
         {
           "rank": 18,
-          "keyword": "vrijeme",
-          "keywordEn": "vrijeme",
-          "volume": "200",
-          "volumeRaw": 200,
-          "category": "news",
-          "temperature": 5,
-          "velocity": "steady",
-          "isGlobal": false,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": []
-        },
-        {
-          "rank": 19,
           "keyword": "zendaya",
           "keywordEn": "zendaya",
           "volume": "100",
@@ -1612,19 +1600,35 @@
           ]
         },
         {
-          "rank": 20,
+          "rank": 19,
           "keyword": "kindesunterhalt",
           "keywordEn": "kindesunterhalt",
           "volume": "100",
           "volumeRaw": 100,
           "category": "news",
           "temperature": 5,
-          "velocity": "rising",
+          "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
             "Neue Düsseldorfer Tabelle: Mehr Geld für Trennungskinder"
+          ]
+        },
+        {
+          "rank": 20,
+          "keyword": "30. dezember",
+          "keywordEn": "30. dezember",
+          "volume": "100",
+          "volumeRaw": 100,
+          "category": "news",
+          "temperature": 5,
+          "velocity": "new",
+          "isGlobal": false,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "[Video] Weltnachrichten 30.12.: UN hält Dringlichkeitssitzung zu Kuba ab; Frankreich veröffentlicht 81 Millionen Immobiliendatensätze; VAE genehmigen neues Brustkrebsmedikament"
           ]
         }
       ]
@@ -1654,7 +1658,7 @@
           "keyword": "BANGAARU RAVANAMMA Lyrical | KAAKA | Megastar Chiranjeevi | Bobby Kolli | Thaman S | Faria | KVN",
           "keywordEn": "BANGAARU RAVANAMMA Lyrical | KAAKA | Megastar Chiranjeevi | Bobby Kolli | Thaman S | Faria | KVN",
           "volume": "9M+",
-          "volumeRaw": 9707315,
+          "volumeRaw": 9729126,
           "category": "news",
           "temperature": 84,
           "velocity": "rising",
@@ -1702,7 +1706,7 @@
           "keyword": "WHO'S NEXT? 😈 FULL MAP CUSTOM LIVE | RIOT FF LIVE",
           "keywordEn": "WHO'S NEXT? 😈 FULL MAP CUSTOM LIVE | RIOT FF LIVE",
           "volume": "1M+",
-          "volumeRaw": 1675384,
+          "volumeRaw": 1675489,
           "category": "news",
           "temperature": 33,
           "velocity": "new",
@@ -1781,8 +1785,8 @@
           "rank": 10,
           "keyword": "Chhota Sheru Bhai Died 💉😭 | Indian Theft Auto 🦁💔",
           "keywordEn": "Chhota Sheru Bhai Died 💉😭 | Indian Theft Auto 🦁💔",
-          "volume": "469K+",
-          "volumeRaw": 469466,
+          "volume": "470K+",
+          "volumeRaw": 470223,
           "category": "news",
           "temperature": 17,
           "velocity": "rising",
@@ -1827,8 +1831,8 @@
         },
         {
           "rank": 13,
-          "keyword": "ಭವಿಷ್ಯ",
-          "keywordEn": "the future",
+          "keyword": "ಅನುಶ್ರೀ",
+          "keywordEn": "Anushree",
           "volume": "500",
           "volumeRaw": 500,
           "category": "news",
@@ -1838,39 +1842,39 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Daily horoscope 31-12-2026 ಗುರುವಾರ:ಹಿತಮಿತವಾದ ಮಾತುಗಳಿಂದ ಕಾರ್ಯಸಾಧನೆ"
+            "Anchor Anushree: ಕೊರಿಯೋಗ್ರಾಫರ್‌ಗೆ ವೇದಿಕೆಯಲ್ಲೇ ಅಚ್ಚರಿಯ ಉಡುಗೊರೆ ಘೋಷಿಸಿದ ನಿರೂಪಕಿ ಅನುಶ್ರೀ"
           ]
         },
         {
           "rank": 14,
-          "keyword": "golden state warriors vs houston rockets",
-          "keywordEn": "golden state warriors vs houston rockets",
+          "keyword": "ಭವಿಷ್ಯ",
+          "keywordEn": "the future",
           "volume": "500",
           "volumeRaw": 500,
           "category": "news",
-          "temperature": 17,
-          "velocity": "steady",
-          "isGlobal": true,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "Warriors Make Stephen Curry Decision Before Rockets Game"
-          ]
-        },
-        {
-          "rank": 15,
-          "keyword": "ಅನುಶ್ರೀ",
-          "keywordEn": "Anushree",
-          "volume": "200",
-          "volumeRaw": 200,
-          "category": "news",
-          "temperature": 5,
+          "temperature": 7,
           "velocity": "rising",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Anchor Anushree: ಕೊರಿಯೋಗ್ರಾಫರ್‌ಗೆ ವೇದಿಕೆಯಲ್ಲೇ ಅಚ್ಚರಿಯ ಉಡುಗೊರೆ ಘೋಷಿಸಿದ ನಿರೂಪಕಿ ಅನುಶ್ರೀ"
+            "2027ರ ಶನಿ ಸಂಚಾರ: ಕರ್ಕಾಟಕ ರಾಶಿಯವರಿಗೆ ಯಾವ ತಿಂಗಳು ಶುಭ? ಯಾವಾಗ ಸಂಕಷ್ಟ?"
+          ]
+        },
+        {
+          "rank": 15,
+          "keyword": "கைதி",
+          "keywordEn": "Prisoner",
+          "volume": "500",
+          "volumeRaw": 500,
+          "category": "news",
+          "temperature": 5,
+          "velocity": "steady",
+          "isGlobal": false,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "'துணிமணிகளுக்குத் தீ வைப்பு; கற்களை வீசி ரகளை' -அதிரடிப்படை போலீசார் குவிப்பு"
           ]
         },
         {
@@ -1939,8 +1943,8 @@
         },
         {
           "rank": 20,
-          "keyword": "கைதி",
-          "keywordEn": "Prisoner",
+          "keyword": "pli",
+          "keywordEn": "pli",
           "volume": "200",
           "volumeRaw": 200,
           "category": "news",
@@ -1950,7 +1954,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "'துணிமணிகளுக்குத் தீ வைப்பு; கற்களை வீசி ரகளை' -அதிரடிப்படை போலீசார் குவிப்பு"
+            "Govt extends textile PLI application deadline by 2 months till Feb 28"
           ]
         }
       ]
@@ -1980,7 +1984,7 @@
           "keyword": "JOGUEI O MEU NOVO SERVIDOR DE ROBLOX COM A LIGA MISTÉRIO! *Roube um palhaço",
           "keywordEn": "I PLAYED MY NEW ROBLOX SERVER WITH THE MYSTERY LEAGUE! *Steal a clown",
           "volume": "657K+",
-          "volumeRaw": 657332,
+          "volumeRaw": 657579,
           "category": "news",
           "temperature": 34,
           "velocity": "new",
@@ -2012,7 +2016,7 @@
           "keyword": "COLAMOS NA PROVA PRA PASSAR DE ANO! | Finals Week",
           "keywordEn": "COLAMOS NA PROVA PRA PASSAR DE ANO! | Finals Week",
           "volume": "382K+",
-          "volumeRaw": 382340,
+          "volumeRaw": 382855,
           "category": "news",
           "temperature": 28,
           "velocity": "rising",
@@ -2043,8 +2047,8 @@
           "rank": 6,
           "keyword": "Zé Neto e Cristiano - TE AMO (15 Anos - Ao Vivo em Brasília)",
           "keywordEn": "Zé Neto and Cristiano - TE AMO (15 Years - Live in Brasília)",
-          "volume": "140K+",
-          "volumeRaw": 140591,
+          "volume": "141K+",
+          "volumeRaw": 141324,
           "category": "news",
           "temperature": 23,
           "velocity": "rising",
@@ -2076,7 +2080,7 @@
           "keyword": "TE AMO DE VERDADE - SERESTÃO DE VERÃO LUAN COSTA",
           "keywordEn": "I REALLY LOVE YOU - SUMMER SERESTON LUAN COSTA",
           "volume": "70K+",
-          "volumeRaw": 70078,
+          "volumeRaw": 70110,
           "category": "news",
           "temperature": 19,
           "velocity": "steady",
@@ -2092,7 +2096,7 @@
           "keyword": "Homem de Ferro, Injustice 3, Destino, KOTOR, Veronica, Bioshock Remake, KH, Witcher 4, Ananta...",
           "keywordEn": "Homem de Ferro, Injustice 3, Destino, KOTOR, Veronica, Bioshock Remake, KH, Witcher 4, Ananta...",
           "volume": "63K+",
-          "volumeRaw": 63232,
+          "volumeRaw": 63305,
           "category": "news",
           "temperature": 17,
           "velocity": "new",
@@ -2142,9 +2146,9 @@
           "volume": "1K+",
           "volumeRaw": 1000,
           "category": "news",
-          "temperature": 21,
+          "temperature": 16,
           "velocity": "rising",
-          "isGlobal": true,
+          "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
@@ -2290,7 +2294,7 @@
           "keyword": "Mia Guisse - Demandez-le (Clip Officiel)",
           "keywordEn": "Mia Guisse - Demandez-le (Clip Officiel)",
           "volume": "915K+",
-          "volumeRaw": 915165,
+          "volumeRaw": 915283,
           "category": "news",
           "temperature": 37,
           "velocity": "new",
@@ -2305,8 +2309,8 @@
           "rank": 2,
           "keyword": "RDB - 201 (disstrack)",
           "keywordEn": "RDB - 201 (disstrack)",
-          "volume": "689K+",
-          "volumeRaw": 689964,
+          "volume": "690K+",
+          "volumeRaw": 690101,
           "category": "news",
           "temperature": 34,
           "velocity": "new",
@@ -2338,7 +2342,7 @@
           "keyword": "Samara - Tracki (Official Visualizer)",
           "keywordEn": "Samara - Tracki (Official Visualizer)",
           "volume": "309K+",
-          "volumeRaw": 309099,
+          "volumeRaw": 309546,
           "category": "news",
           "temperature": 33,
           "velocity": "rising",
@@ -2402,7 +2406,7 @@
           "keyword": "AVIS DE TEMPÊTE Bande Annonce (2026) Christian Clavier",
           "keywordEn": "STORM WARNING Trailer (2026) Christian Clavier",
           "volume": "77K+",
-          "volumeRaw": 77892,
+          "volumeRaw": 77912,
           "category": "movies",
           "temperature": 19,
           "velocity": "new",
@@ -2632,7 +2636,7 @@
           "keyword": "BANGAARU RAVANAMMA Lyrical | KAAKA | Megastar Chiranjeevi | Bobby Kolli | Thaman S | Faria | KVN",
           "keywordEn": "BANGAARU RAVANAMMA Lyrical | KAAKA | Megastar Chiranjeevi | Bobby Kolli | Thaman S | Faria | KVN",
           "volume": "9M+",
-          "volumeRaw": 9707315,
+          "volumeRaw": 9729126,
           "category": "news",
           "temperature": 84,
           "velocity": "steady",
@@ -2648,7 +2652,7 @@
           "keyword": "Don Omar - Danza Kuduro Remix",
           "keywordEn": "Don Omar - Danza Kuduro Remix",
           "volume": "5M+",
-          "volumeRaw": 5112447,
+          "volumeRaw": 5116705,
           "category": "news",
           "temperature": 54,
           "velocity": "new",
@@ -2664,7 +2668,7 @@
           "keyword": "SZA - Low (Official Video) ft. Travis Scott",
           "keywordEn": "SZA - Low (Official Video) ft. Travis Scott",
           "volume": "2M+",
-          "volumeRaw": 2168858,
+          "volumeRaw": 2172291,
           "category": "news",
           "temperature": 42,
           "velocity": "rising",
@@ -2680,7 +2684,7 @@
           "keyword": "Reacting To IN THIS WORLD Stories..",
           "keywordEn": "Reacting To IN THIS WORLD Stories..",
           "volume": "1M+",
-          "volumeRaw": 1887772,
+          "volumeRaw": 1888549,
           "category": "news",
           "temperature": 34,
           "velocity": "steady",
@@ -2744,7 +2748,7 @@
           "keyword": "WOLF CRE3K Official Trailer (2027)",
           "keywordEn": "WOLF CRE3K Official Trailer (2027)",
           "volume": "107K+",
-          "volumeRaw": 107379,
+          "volumeRaw": 107440,
           "category": "movies",
           "temperature": 17,
           "velocity": "rising",
@@ -2759,8 +2763,8 @@
           "rank": 10,
           "keyword": "New Years Music Playlist ✨ 2027 Mix 🎉 Party Music",
           "keywordEn": "New Years Music Playlist ✨ 2027 Mix 🎉 Party Music",
-          "volume": "12K+",
-          "volumeRaw": 12777,
+          "volume": "13K+",
+          "volumeRaw": 13261,
           "category": "music",
           "temperature": 15,
           "velocity": "new",
@@ -2942,7 +2946,7 @@
           "keyword": "ENTRAMOS por ACCIDENTE a los BACKROOMS... Y SOLO VOLVIÓ UNO | PELICULA ANIMADA",
           "keywordEn": "WE ENTERED THE BACKROOMS BY ACCIDENT... AND ONLY ONE CAME BACK | ANIMATED MOVIE",
           "volume": "3M+",
-          "volumeRaw": 3918461,
+          "volumeRaw": 3922682,
           "category": "movies",
           "temperature": 57,
           "velocity": "new",
@@ -2957,8 +2961,8 @@
           "rank": 2,
           "keyword": "Romeo Santos - Que Se Mueran (Letra/Lyrics) (432Hz)",
           "keywordEn": "Romeo Santos - Que Se Mueran (Letra/Lyrics) (432Hz)",
-          "volume": "768K+",
-          "volumeRaw": 768813,
+          "volume": "769K+",
+          "volumeRaw": 769750,
           "category": "news",
           "temperature": 49,
           "velocity": "steady",
@@ -2990,7 +2994,7 @@
           "keyword": "RENACI Con La GENETICA De TODOS Los DIOSES",
           "keywordEn": "RENACI Con La GENETICA De TODOS Los DIOSES",
           "volume": "692K+",
-          "volumeRaw": 692050,
+          "volumeRaw": 692218,
           "category": "news",
           "temperature": 45,
           "velocity": "new",
@@ -3021,8 +3025,8 @@
           "rank": 6,
           "keyword": "Christian Nodal - Ya No Somos Ni Seremos (LYRICS)",
           "keywordEn": "Christian Nodal - Ya No Somos Ni Seremos (LYRICS)",
-          "volume": "407K+",
-          "volumeRaw": 407970,
+          "volume": "408K+",
+          "volumeRaw": 408601,
           "category": "news",
           "temperature": 40,
           "velocity": "rising",
@@ -3038,7 +3042,7 @@
           "keyword": "Encontré a FAST FREDBEAR en MINECRAFT... 😨🧸💀 SILVIOGAMER MINECRAFT PERO",
           "keywordEn": "Encontré a FAST FREDBEAR en MINECRAFT... 😨🧸💀 SILVIOGAMER MINECRAFT PERO",
           "volume": "259K+",
-          "volumeRaw": 259068,
+          "volumeRaw": 259695,
           "category": "news",
           "temperature": 22,
           "velocity": "steady",
@@ -3085,8 +3089,8 @@
           "rank": 10,
           "keyword": "Por Tu Amor",
           "keywordEn": "Por Tu Amor",
-          "volume": "44K+",
-          "volumeRaw": 44871,
+          "volume": "45K+",
+          "volumeRaw": 45883,
           "category": "news",
           "temperature": 15,
           "velocity": "new",
@@ -3284,7 +3288,7 @@
           "keyword": "Gladiators - Official Trailer | Ajith Kumar | G.V. Prakash Kumar | Vijay | Shalini Ajith Kumar",
           "keywordEn": "Gladiators - Official Trailer | Ajith Kumar | G.V. Prakash Kumar | Vijay | Shalini Ajith Kumar",
           "volume": "4M+",
-          "volumeRaw": 4190191,
+          "volumeRaw": 4193631,
           "category": "movies",
           "temperature": 66,
           "velocity": "new",
@@ -3300,7 +3304,7 @@
           "keyword": "I WILL BE GRAND MASTER ONE DAY",
           "keywordEn": "I WILL BE GRAND MASTER ONE DAY",
           "volume": "1M+",
-          "volumeRaw": 1263404,
+          "volumeRaw": 1264341,
           "category": "news",
           "temperature": 45,
           "velocity": "rising",
@@ -3316,7 +3320,7 @@
           "keyword": "Bigul (Official Video) R Nait | Deepak Dhillon | Isha Sharma | Latest Punjabi Songs 2026",
           "keywordEn": "Bigul (Official Video) R Nait | Deepak Dhillon | Isha Sharma | Latest Punjabi Songs 2026",
           "volume": "1M+",
-          "volumeRaw": 1239788,
+          "volumeRaw": 1245089,
           "category": "news",
           "temperature": 33,
           "velocity": "new",
@@ -3332,7 +3336,7 @@
           "keyword": "MAGNUS CARLSEN WINS THE WORLD CHESS CHAMPIONSHIP!!!!!!!",
           "keywordEn": "MAGNUS CARLSEN WINS THE WORLD CHESS CHAMPIONSHIP!!!!!!!",
           "volume": "1M+",
-          "volumeRaw": 1179884,
+          "volumeRaw": 1185117,
           "category": "sports",
           "temperature": 40,
           "velocity": "new",
@@ -3347,8 +3351,8 @@
           "rank": 6,
           "keyword": "Anya Ranger - Ljósið Lifir Live (Live Performance) | Official Video",
           "keywordEn": "Anya Ranger - The Light Lives Live (Live Performance) | Official Video",
-          "volume": "710K+",
-          "volumeRaw": 710820,
+          "volume": "712K+",
+          "volumeRaw": 712388,
           "category": "news",
           "temperature": 31,
           "velocity": "steady",
@@ -3396,7 +3400,7 @@
           "keyword": "THINKING SPACE II 95%x3 (29-100x5) 🔴 31 END ATTEMPTS",
           "keywordEn": "THINKING SPACE II 95%x3 (29-100x5) 🔴 31 END ATTEMPTS",
           "volume": "432K+",
-          "volumeRaw": 432263,
+          "volumeRaw": 432288,
           "category": "news",
           "temperature": 19,
           "velocity": "steady",
@@ -3462,9 +3466,9 @@
           "volume": "500",
           "volumeRaw": 500,
           "category": "news",
-          "temperature": 19,
+          "temperature": 14,
           "velocity": "new",
-          "isGlobal": true,
+          "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
@@ -3593,8 +3597,8 @@
           "rank": 1,
           "keyword": "Anya Ranger - Ljósið Lifir Live (Live Performance) | Official Video",
           "keywordEn": "Anya Ranger - The Light Lives Live (Live Performance) | Official Video",
-          "volume": "710K+",
-          "volumeRaw": 710820,
+          "volume": "712K+",
+          "volumeRaw": 712388,
           "category": "news",
           "temperature": 41,
           "velocity": "new",
@@ -3625,8 +3629,8 @@
           "rank": 3,
           "keyword": "Этот мод отнял у меня 2 ГОДА ЖИЗНИ | Plants vs. Zombies: DOMINATION",
           "keywordEn": "This mod took 2 YEARS OF MY LIFE | Plants vs. Zombies: DOMINATION",
-          "volume": "362K+",
-          "volumeRaw": 362992,
+          "volume": "363K+",
+          "volumeRaw": 363966,
           "category": "news",
           "temperature": 30,
           "velocity": "rising",
@@ -3639,28 +3643,12 @@
         },
         {
           "rank": 4,
-          "keyword": "Гарри Поттер: Разбор трейлера 1 сезона. Снейп против Макгонагалл!",
-          "keywordEn": "Harry Potter: Season 1 trailer analysis. Snape vs McGonagall!",
-          "volume": "128K+",
-          "volumeRaw": 128439,
-          "category": "movies",
-          "temperature": 27,
-          "velocity": "new",
-          "isGlobal": false,
-          "source": "youtube",
-          "description": "Ознакомьтесь с новинками из серии «Гарри Поттер» от издательства Эксмо:\n\nЧитай-город: https://clc.am/chg__2812\nWB: https://clc.am/wb_2812\nOzon: https://clc.am/oz_2812\n\nРеклама. ООО «ИЗДАТЕЛЬСТВО «ЭКСМ",
-          "relatedNews": [],
-          "youtubeId": "BGaX0rBwM9U",
-          "channelTitle": "НеСпойлер"
-        },
-        {
-          "rank": 5,
           "keyword": "Страфный новый год!🎄 🎅 🥂 🎆 ✨ 🥳 🎁 ❄️",
           "keywordEn": "Happy New Year!🎄 🎅 🥂 🎆 ✨ 🥳 🎁 ❄️",
-          "volume": "126K+",
-          "volumeRaw": 126843,
+          "volume": "129K+",
+          "volumeRaw": 129583,
           "category": "news",
-          "temperature": 25,
+          "temperature": 27,
           "velocity": "steady",
           "isGlobal": false,
           "source": "youtube",
@@ -3670,11 +3658,27 @@
           "channelTitle": "Valera Ghosther"
         },
         {
+          "rank": 5,
+          "keyword": "Гарри Поттер: Разбор трейлера 1 сезона. Снейп против Макгонагалл!",
+          "keywordEn": "Harry Potter: Season 1 trailer analysis. Snape vs McGonagall!",
+          "volume": "128K+",
+          "volumeRaw": 128439,
+          "category": "movies",
+          "temperature": 25,
+          "velocity": "new",
+          "isGlobal": false,
+          "source": "youtube",
+          "description": "Ознакомьтесь с новинками из серии «Гарри Поттер» от издательства Эксмо:\n\nЧитай-город: https://clc.am/chg__2812\nWB: https://clc.am/wb_2812\nOzon: https://clc.am/oz_2812\n\nРеклама. ООО «ИЗДАТЕЛЬСТВО «ЭКСМ",
+          "relatedNews": [],
+          "youtubeId": "BGaX0rBwM9U",
+          "channelTitle": "НеСпойлер"
+        },
+        {
           "rank": 6,
           "keyword": "БИСКАС - РЫЦАРЬ (4D КЛИП)",
           "keywordEn": "BISKAS - KNIGHT (4D CLIP)",
           "volume": "97K+",
-          "volumeRaw": 97050,
+          "volumeRaw": 97219,
           "category": "news",
           "temperature": 23,
           "velocity": "rising",
@@ -3706,7 +3710,7 @@
           "keyword": "АБЕЛОТ ВЕРНУЛАСЬ! НОВЫЙ ТИЗЕР 2 СЕЗОНА АСОКИ - ЭТО БЕЗУМИЕ!",
           "keywordEn": "ABELOTH IS BACK! NEW TEASER FOR AHSOKA SEASON 2 IS INSANE!",
           "volume": "49K+",
-          "volumeRaw": 49904,
+          "volumeRaw": 49922,
           "category": "movies",
           "temperature": 19,
           "velocity": "rising",
@@ -3722,7 +3726,7 @@
           "keyword": "🎄 Дай пожелать от всей души… | Новый год, ты не спеши | EDISONFIT BARVEE",
           "keywordEn": "🎄 Let me wish you with all my heart... | New Year, don't rush | EDISONFIT BARVEE",
           "volume": "38K+",
-          "volumeRaw": 38459,
+          "volumeRaw": 38579,
           "category": "news",
           "temperature": 17,
           "velocity": "new",
@@ -3738,7 +3742,7 @@
           "keyword": "Слишком поздно Песня_ которая трогает до глубины...",
           "keywordEn": "Too late A song that touches deeply...",
           "volume": "30K+",
-          "volumeRaw": 30962,
+          "volumeRaw": 30992,
           "category": "music",
           "temperature": 15,
           "velocity": "steady",
@@ -3757,7 +3761,7 @@
           "volumeRaw": 5000,
           "category": "news",
           "temperature": 13,
-          "velocity": "new",
+          "velocity": "steady",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
@@ -3768,7 +3772,7 @@
         {
           "rank": 12,
           "keyword": "ан-124",
-          "keywordEn": "ан-124",
+          "keywordEn": "an-124",
           "volume": "2K+",
           "volumeRaw": 2000,
           "category": "news",
@@ -3794,7 +3798,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "СМИ: Два истребителя F-16 загорелись в аэропорту в США"
+            "Стал известен темп поставок истребителей Су-35С в 2026 году"
           ]
         },
         {
@@ -3874,11 +3878,27 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "В честь Тарасовой предложено назвать каток на Красной площади: «Она мечтала о своем льду»"
+            "Дом Татьяны Тарасовой за 100 млн: как выглядит интерьер и кто наследники"
           ]
         },
         {
           "rank": 19,
+          "keyword": "новогоднее поздравление",
+          "keywordEn": "New Year's greetings",
+          "volume": "100",
+          "volumeRaw": 100,
+          "category": "news",
+          "temperature": 5,
+          "velocity": "new",
+          "isGlobal": false,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "10 идей для тёплых и запоминающихся новогодних поздравлений"
+          ]
+        },
+        {
+          "rank": 20,
           "keyword": "девятая планета",
           "keywordEn": "ninth planet",
           "volume": "100",
@@ -3891,22 +3911,6 @@
           "description": "",
           "relatedNews": [
             "Учёные опубликовали прогноз магнитных бурь на Новый год"
-          ]
-        },
-        {
-          "rank": 20,
-          "keyword": "салат сельдь под шубой",
-          "keywordEn": "herring salad under a fur coat",
-          "volume": "100",
-          "volumeRaw": 100,
-          "category": "news",
-          "temperature": 5,
-          "velocity": "steady",
-          "isGlobal": false,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "Серебристая кожа и упругое филе: биолог перечислил признаки хорошей сельди для главного новогоднего салата"
           ]
         }
       ]
@@ -3936,7 +3940,7 @@
           "keyword": "Trailer ufficiale \"Magari un'altra volta\" | Aldo Giovanni e Giacomo",
           "keywordEn": "Trailer ufficiale \"Magari un'altra volta\" | Aldo Giovanni e Giacomo",
           "volume": "352K+",
-          "volumeRaw": 352714,
+          "volumeRaw": 352757,
           "category": "movies",
           "temperature": 32,
           "velocity": "rising",
@@ -3952,7 +3956,7 @@
           "keyword": "Samara - Tracki (Official Visualizer)",
           "keywordEn": "Samara - Tracki (Official Visualizer)",
           "volume": "309K+",
-          "volumeRaw": 309099,
+          "volumeRaw": 309546,
           "category": "news",
           "temperature": 35,
           "velocity": "new",
@@ -4032,7 +4036,7 @@
           "keyword": "DoDoMusic & Doamna Elena – Hai cu Anul Nou 🥂 | Revelion 2027 (Official Video)",
           "keywordEn": "DoDoMusic & Doamna Elena – Let's celebrate the New Year 🥂 | New Year's Eve 2027 (Official Video)",
           "volume": "105K+",
-          "volumeRaw": 105560,
+          "volumeRaw": 105648,
           "category": "news",
           "temperature": 19,
           "velocity": "new",
@@ -4136,7 +4140,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Sciame sismico sul Vesuvio: registrati 27 lievi terremoti mentre la terra trema anche nei Campi Flegrei"
+            "Scossa di terremoto nei Campi Flegrei: torna a tremare a terra"
           ]
         },
         {
@@ -4262,7 +4266,7 @@
           "keyword": "Tengo Que Vender 1 BILLÓN de Limones",
           "keywordEn": "I Have to Sell 1 BILLION Lemons",
           "volume": "5M+",
-          "volumeRaw": 5826155,
+          "volumeRaw": 5826542,
           "category": "news",
           "temperature": 60,
           "velocity": "new",
@@ -4278,7 +4282,7 @@
           "keyword": "JUEGAZO O NOSTALGIA? 🤔 - Los Simpson: Hit and Run Remastered [Completo]",
           "keywordEn": "GREAT GAME OR NOSTALGIA? 🤔 - The Simpsons: Hit and Run Remastered [Complete]",
           "volume": "1M+",
-          "volumeRaw": 1514642,
+          "volumeRaw": 1515454,
           "category": "news",
           "temperature": 36,
           "velocity": "rising",
@@ -4293,8 +4297,8 @@
           "rank": 4,
           "keyword": "Romeo Santos - Que Se Mueran (Letra/Lyrics) (432Hz)",
           "keywordEn": "Romeo Santos - Que Se Mueran (Letra/Lyrics) (432Hz)",
-          "volume": "768K+",
-          "volumeRaw": 768813,
+          "volume": "769K+",
+          "volumeRaw": 769750,
           "category": "news",
           "temperature": 45,
           "velocity": "steady",
@@ -4326,7 +4330,7 @@
           "keyword": "Clarent - Lágrimas De Alegría (Video Oficial)",
           "keywordEn": "Clarent - Tears of Joy (Official Video)",
           "volume": "397K+",
-          "volumeRaw": 397183,
+          "volumeRaw": 397586,
           "category": "news",
           "temperature": 24,
           "velocity": "new",
@@ -4462,7 +4466,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Celtics trio puts on a show in Chicago"
+            "Jayson Tatum, Celtics clinch first undefeated month since 1959 as win streak reaches 13 - The Athletic"
           ]
         },
         {
@@ -4572,7 +4576,7 @@
           "keyword": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
           "keywordEn": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
           "volume": "22M+",
-          "volumeRaw": 22720604,
+          "volumeRaw": 22721098,
           "category": "movies",
           "temperature": 98,
           "velocity": "new",
@@ -4588,7 +4592,7 @@
           "keyword": "The Legend of Zelda – Official Trailer",
           "keywordEn": "The Legend of Zelda – Official Trailer",
           "volume": "18M+",
-          "volumeRaw": 18017644,
+          "volumeRaw": 18017970,
           "category": "movies",
           "temperature": 96,
           "velocity": "rising",
@@ -4604,7 +4608,7 @@
           "keyword": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
           "keywordEn": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
           "volume": "15M+",
-          "volumeRaw": 15480696,
+          "volumeRaw": 15483009,
           "category": "music",
           "temperature": 94,
           "velocity": "rising",
@@ -4636,7 +4640,7 @@
           "keyword": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
           "keywordEn": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
           "volume": "4M+",
-          "volumeRaw": 4204262,
+          "volumeRaw": 4205328,
           "category": "movies",
           "temperature": 46,
           "velocity": "new",
@@ -4684,7 +4688,7 @@
           "keyword": "Get Ready for a Frosty January in Hay Day!",
           "keywordEn": "Get Ready for a Frosty January in Hay Day!",
           "volume": "1M+",
-          "volumeRaw": 1072955,
+          "volumeRaw": 1073147,
           "category": "news",
           "temperature": 29,
           "velocity": "steady",
@@ -4716,7 +4720,7 @@
           "keyword": "Isabèl Usher, Armin van Buuren & EV - South West North East (Spijt Komt Later)",
           "keywordEn": "Isabèl Usher, Armin van Buuren & EV - South West North East (Regret Comes Later)",
           "volume": "81K+",
-          "volumeRaw": 81592,
+          "volumeRaw": 81664,
           "category": "news",
           "temperature": 15,
           "velocity": "new",
@@ -4731,11 +4735,11 @@
           "rank": 11,
           "keyword": "oekraïne",
           "keywordEn": "Ukraine",
-          "volume": "2K+",
-          "volumeRaw": 2000,
+          "volume": "5K+",
+          "volumeRaw": 5000,
           "category": "news",
           "temperature": 13,
-          "velocity": "new",
+          "velocity": "steady",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
@@ -4751,7 +4755,7 @@
           "volumeRaw": 1000,
           "category": "news",
           "temperature": 11,
-          "velocity": "new",
+          "velocity": "steady",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
@@ -4772,29 +4776,29 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Ga je in Duitsland tanken? Doe dat dan nog vóór de jaarwisseling"
+            "Prijsverschil snelwegtanken loopt verder op: benzine ruim 20 cent duurder"
           ]
         },
         {
           "rank": 14,
-          "keyword": "radio 2 top 2000 live",
-          "keywordEn": "radio 2 top 2000 live",
+          "keyword": "carbidschieten",
+          "keywordEn": "carbidschieten",
           "volume": "200",
           "volumeRaw": 200,
           "category": "news",
           "temperature": 7,
-          "velocity": "rising",
+          "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "782.000 kijkers zien laatste Top 2000 mash-up Bart Arens: ‘Prachtig moment om dit laatste te noemen’"
+            "Carbidschieten ongekend populair door vuurwerkverbod: hier mag het en zo doe je het veilig"
           ]
         },
         {
           "rank": 15,
-          "keyword": "carbidschieten",
-          "keywordEn": "carbidschieten",
+          "keyword": "radio 2 top 2000 live",
+          "keywordEn": "radio 2 top 2000 live",
           "volume": "200",
           "volumeRaw": 200,
           "category": "news",
@@ -4804,7 +4808,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Carbidschieten ongekend populair door vuurwerkverbod: hier mag het en zo doe je het veilig"
+            "782.000 kijkers zien laatste Top 2000 mash-up Bart Arens: ‘Prachtig moment om dit laatste te noemen’"
           ]
         },
         {
@@ -4825,26 +4829,10 @@
         },
         {
           "rank": 17,
-          "keyword": "staphorst",
-          "keywordEn": "staphorst",
-          "volume": "100",
-          "volumeRaw": 100,
-          "category": "news",
-          "temperature": 5,
-          "velocity": "rising",
-          "isGlobal": false,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "De voorbereidingen voor de komende jaarwisseling op evenemententerrein De Tippe zijn in volle gang"
-          ]
-        },
-        {
-          "rank": 18,
           "keyword": "24 uur van daytona",
           "keywordEn": "24 uur van daytona",
-          "volume": "100",
-          "volumeRaw": 100,
+          "volume": "200",
+          "volumeRaw": 200,
           "category": "news",
           "temperature": 5,
           "velocity": "new",
@@ -4856,35 +4844,49 @@
           ]
         },
         {
-          "rank": 19,
-          "keyword": "hava durumu",
-          "keywordEn": "hava durumu",
+          "rank": 18,
+          "keyword": "jaarhoroscoop 2027",
+          "keywordEn": "jaarhoroscoop 2027",
           "volume": "100",
           "volumeRaw": 100,
           "category": "news",
           "temperature": 5,
-          "velocity": "steady",
+          "velocity": "rising",
+          "isGlobal": false,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": []
+        },
+        {
+          "rank": 19,
+          "keyword": "martine bokkers bevallen",
+          "keywordEn": "martine bokkers bevallen",
+          "volume": "100",
+          "volumeRaw": 100,
+          "category": "news",
+          "temperature": 5,
+          "velocity": "rising",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Beş ile yağmur, bir ile kar uyarısı"
+            "Opnieuw babygeluk voor Wouter en Michael: draagmoeder Martine Bökkers bevallen"
           ]
         },
         {
           "rank": 20,
-          "keyword": "belegging",
-          "keywordEn": "belegging",
+          "keyword": "staphorst",
+          "keywordEn": "staphorst",
           "volume": "100",
           "volumeRaw": 100,
           "category": "news",
           "temperature": 5,
-          "velocity": "steady",
+          "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "ASN Milieu & Waterfonds bestaat 25 jaar en is gegroeid tot ruim 700 miljoen euro"
+            "De voorbereidingen voor de komende jaarwisseling op evenemententerrein De Tippe zijn in volle gang"
           ]
         }
       ]
@@ -4914,7 +4916,7 @@
           "keyword": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
           "keywordEn": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
           "volume": "22M+",
-          "volumeRaw": 22720604,
+          "volumeRaw": 22721098,
           "category": "movies",
           "temperature": 96,
           "velocity": "new",
@@ -4930,7 +4932,7 @@
           "keyword": "The Legend of Zelda – Official Trailer",
           "keywordEn": "The Legend of Zelda – Official Trailer",
           "volume": "18M+",
-          "volumeRaw": 18017644,
+          "volumeRaw": 18017970,
           "category": "movies",
           "temperature": 94,
           "velocity": "rising",
@@ -4946,7 +4948,7 @@
           "keyword": "Hollow Knight: Silksong - Steelslayer Teaser",
           "keywordEn": "Hollow Knight: Silksong - Steelslayer Teaser",
           "volume": "5M+",
-          "volumeRaw": 5860922,
+          "volumeRaw": 5861033,
           "category": "movies",
           "temperature": 71,
           "velocity": "new",
@@ -4960,10 +4962,10 @@
         {
           "rank": 5,
           "keyword": "Tamer Hosny & Adam - Ya Helou (Live from Kuwait) / تامر حسني وآدم - يا حلو (من حفل الكويت)",
-          "keywordEn": "Tamer Hosny & Adam - Ya Helou (Live from Kuwait) / تامر حسني وآدم - يا حلو (من حفل الكويت)",
+          "keywordEn": "Tamer Hosny & Adam - Ya Helou (Live from Kuwait) / Tamer Hosny and Adam - Ya Helou (from Kuwait concert)",
           "volume": "5M+",
           "volumeRaw": 5741707,
-          "category": "news",
+          "category": "music",
           "temperature": 53,
           "velocity": "new",
           "isGlobal": false,
@@ -5010,7 +5012,7 @@
           "keyword": "ROBLOX LITA INTE PÅ DINA VÄNNER..",
           "keywordEn": "ROBLOX DON'T TRUST YOUR FRIENDS..",
           "volume": "50K+",
-          "volumeRaw": 50584,
+          "volumeRaw": 50586,
           "category": "news",
           "temperature": 19,
           "velocity": "new",
@@ -5103,8 +5105,8 @@
         },
         {
           "rank": 14,
-          "keyword": "bensin",
-          "keywordEn": "bensin",
+          "keyword": "silly season",
+          "keywordEn": "silly season",
           "volume": "1K+",
           "volumeRaw": 1000,
           "category": "news",
@@ -5114,31 +5116,15 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Bensin- och dieselpriset sänks"
+            "Hammarby värvar Olle Backlund"
           ]
         },
         {
           "rank": 15,
-          "keyword": "weather",
-          "keywordEn": "weather",
-          "volume": "200",
-          "volumeRaw": 200,
-          "category": "news",
-          "temperature": 20,
-          "velocity": "new",
-          "isGlobal": true,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "Our favourite photos from Lincolnshire in 2026"
-          ]
-        },
-        {
-          "rank": 16,
-          "keyword": "ssu ordförande utvisas",
-          "keywordEn": "ssu chairman is expelled",
-          "volume": "200",
-          "volumeRaw": 200,
+          "keyword": "bensin",
+          "keywordEn": "bensin",
+          "volume": "1K+",
+          "volumeRaw": 1000,
           "category": "news",
           "temperature": 5,
           "velocity": "steady",
@@ -5146,31 +5132,31 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "DEBATT: SSU-medlemmen Shahed Ismaeel ska utvisas"
+            "Bensin- och dieselpriset sänks"
           ]
         },
         {
-          "rank": 17,
-          "keyword": "nikita kucherov",
-          "keywordEn": "nikita kucherov",
+          "rank": 16,
+          "keyword": "böter",
+          "keywordEn": "fine",
           "volume": "200",
           "volumeRaw": 200,
           "category": "news",
-          "temperature": 10,
-          "velocity": "steady",
+          "temperature": 5,
+          "velocity": "rising",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Why has Nikita Kucherov been absent from Lightning’s shootout rotation?"
+            "Johan har tillstånd att parkera – fick ändå böter: ”Trodde inte det var sant”"
           ]
         },
         {
-          "rank": 18,
+          "rank": 17,
           "keyword": "ringhals kärnkraftverk",
           "keywordEn": "Ring Hals nuclear power plant",
-          "volume": "100",
-          "volumeRaw": 100,
+          "volume": "200",
+          "volumeRaw": 200,
           "category": "news",
           "temperature": 5,
           "velocity": "rising",
@@ -5179,6 +5165,22 @@
           "description": "",
           "relatedNews": [
             "Återstart av Ringhals 3 försenas ännu en gång"
+          ]
+        },
+        {
+          "rank": 18,
+          "keyword": "weather",
+          "keywordEn": "weather",
+          "volume": "200",
+          "volumeRaw": 200,
+          "category": "news",
+          "temperature": 15,
+          "velocity": "steady",
+          "isGlobal": true,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "Warmer New Year’s Eve ahead after Hong Kong logs lowest temperature this winter"
           ]
         },
         {
@@ -5205,7 +5207,7 @@
           "volumeRaw": 100,
           "category": "news",
           "temperature": 5,
-          "velocity": "rising",
+          "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
@@ -5224,7 +5226,7 @@
           "keyword": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
           "keywordEn": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
           "volume": "22M+",
-          "volumeRaw": 22720604,
+          "volumeRaw": 22721098,
           "category": "movies",
           "temperature": 98,
           "velocity": "new",
@@ -5240,7 +5242,7 @@
           "keyword": "The Legend of Zelda – Official Trailer",
           "keywordEn": "The Legend of Zelda – Official Trailer",
           "volume": "18M+",
-          "volumeRaw": 18017644,
+          "volumeRaw": 18017970,
           "category": "movies",
           "temperature": 96,
           "velocity": "rising",
@@ -5272,7 +5274,7 @@
           "keyword": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
           "keywordEn": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
           "volume": "15M+",
-          "volumeRaw": 15480696,
+          "volumeRaw": 15483009,
           "category": "music",
           "temperature": 92,
           "velocity": "new",
@@ -5304,7 +5306,7 @@
           "keyword": "Hollow Knight: Silksong - Steelslayer Teaser",
           "keywordEn": "Hollow Knight: Silksong - Steelslayer Teaser",
           "volume": "5M+",
-          "volumeRaw": 5860922,
+          "volumeRaw": 5861033,
           "category": "movies",
           "temperature": 67,
           "velocity": "new",
@@ -5368,7 +5370,7 @@
           "keyword": "MAGNUS CARLSEN WINS THE WORLD CHESS CHAMPIONSHIP!!!!!!!",
           "keywordEn": "MAGNUS CARLSEN WINS THE WORLD CHESS CHAMPIONSHIP!!!!!!!",
           "volume": "1M+",
-          "volumeRaw": 1185095,
+          "volumeRaw": 1185117,
           "category": "sports",
           "temperature": 30,
           "velocity": "new",
@@ -5550,7 +5552,7 @@
           "keyword": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
           "keywordEn": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
           "volume": "22M+",
-          "volumeRaw": 22720604,
+          "volumeRaw": 22721098,
           "category": "movies",
           "temperature": 98,
           "velocity": "new",
@@ -5566,7 +5568,7 @@
           "keyword": "The Legend of Zelda – Official Trailer",
           "keywordEn": "The Legend of Zelda – Official Trailer",
           "volume": "18M+",
-          "volumeRaw": 18017644,
+          "volumeRaw": 18017970,
           "category": "movies",
           "temperature": 96,
           "velocity": "rising",
@@ -5582,7 +5584,7 @@
           "keyword": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
           "keywordEn": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
           "volume": "15M+",
-          "volumeRaw": 15480696,
+          "volumeRaw": 15483009,
           "category": "music",
           "temperature": 94,
           "velocity": "steady",
@@ -5614,7 +5616,7 @@
           "keyword": "Hollow Knight: Silksong - Steelslayer Teaser",
           "keywordEn": "Hollow Knight: Silksong - Steelslayer Teaser",
           "volume": "5M+",
-          "volumeRaw": 5860922,
+          "volumeRaw": 5861033,
           "category": "movies",
           "temperature": 69,
           "velocity": "new",
@@ -5646,7 +5648,7 @@
           "keyword": "Shakin' Stevens - Merry Christmas Everyone (Lyrics in Polish and English)",
           "keywordEn": "Shakin' Stevens - Merry Christmas Everyone (Lyrics in Polish and English)",
           "volume": "3M+",
-          "volumeRaw": 3037595,
+          "volumeRaw": 3037613,
           "category": "news",
           "temperature": 41,
           "velocity": "new",
@@ -5678,7 +5680,7 @@
           "keyword": "Jeg Fyrede Gården Af Med Fyrværkeri! // Fireworks Mania",
           "keywordEn": "I Fired Up The Farm With Fireworks! // Fireworks Mania",
           "volume": "19K+",
-          "volumeRaw": 19184,
+          "volumeRaw": 19192,
           "category": "news",
           "temperature": 17,
           "velocity": "steady",
@@ -5694,7 +5696,7 @@
           "keyword": "1 Kanonslag vs. 10.000 Kanonslag?",
           "keywordEn": "1 Kanonslag vs. 10.000 Kanonslag?",
           "volume": "15K+",
-          "volumeRaw": 15804,
+          "volumeRaw": 15826,
           "category": "news",
           "temperature": 15,
           "velocity": "new",
@@ -5718,7 +5720,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "NSW Police launch largescale NYE Operation"
+            "‘It’s not looking too good’: Thunderstorms for Brisbane on sweltering New Year’s Eve"
           ]
         },
         {
@@ -5854,7 +5856,7 @@
           "volume": "100",
           "volumeRaw": 100,
           "category": "news",
-          "temperature": 20,
+          "temperature": 15,
           "velocity": "new",
           "isGlobal": true,
           "source": "google_trends",
@@ -5874,7 +5876,7 @@
           "keyword": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
           "keywordEn": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
           "volume": "22M+",
-          "volumeRaw": 22720604,
+          "volumeRaw": 22721098,
           "category": "movies",
           "temperature": 98,
           "velocity": "new",
@@ -5890,7 +5892,7 @@
           "keyword": "The Legend of Zelda – Official Trailer",
           "keywordEn": "The Legend of Zelda – Official Trailer",
           "volume": "18M+",
-          "volumeRaw": 18017644,
+          "volumeRaw": 18017970,
           "category": "movies",
           "temperature": 96,
           "velocity": "rising",
@@ -5906,7 +5908,7 @@
           "keyword": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
           "keywordEn": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
           "volume": "15M+",
-          "volumeRaw": 15480696,
+          "volumeRaw": 15483009,
           "category": "music",
           "temperature": 94,
           "velocity": "new",
@@ -5938,7 +5940,7 @@
           "keyword": "Hollow Knight: Silksong - Steelslayer Teaser",
           "keywordEn": "Hollow Knight: Silksong - Steelslayer Teaser",
           "volume": "5M+",
-          "volumeRaw": 5860922,
+          "volumeRaw": 5861033,
           "category": "movies",
           "temperature": 69,
           "velocity": "new",
@@ -5970,7 +5972,7 @@
           "keyword": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎄 Christmas Songs Playlist",
           "keywordEn": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎄 Christmas Songs Playlist",
           "volume": "1M+",
-          "volumeRaw": 1340768,
+          "volumeRaw": 1340896,
           "category": "music",
           "temperature": 27,
           "velocity": "steady",
@@ -5986,7 +5988,7 @@
           "keyword": "Get Ready for a Frosty January in Hay Day!",
           "keywordEn": "Get Ready for a Frosty January in Hay Day!",
           "volume": "1M+",
-          "volumeRaw": 1072955,
+          "volumeRaw": 1073147,
           "category": "news",
           "temperature": 29,
           "velocity": "steady",
@@ -6018,7 +6020,7 @@
           "keyword": "OG Ulla-Maija - The Cage I Build",
           "keywordEn": "OG Ulla-Maija - The Cage I Build",
           "volume": "44K+",
-          "volumeRaw": 44258,
+          "volumeRaw": 44277,
           "category": "news",
           "temperature": 15,
           "velocity": "rising",
@@ -6180,7 +6182,7 @@
           "volume": "200",
           "volumeRaw": 200,
           "category": "news",
-          "temperature": 10,
+          "temperature": 5,
           "velocity": "steady",
           "isGlobal": false,
           "source": "google_trends",
@@ -6216,7 +6218,7 @@
           "keyword": "Sobel \"8:08\" feat. Malik Montana, Oskar83",
           "keywordEn": "Sobel \"8:08\" feat. Malik Montana, Oskar83",
           "volume": "422K+",
-          "volumeRaw": 422355,
+          "volumeRaw": 422402,
           "category": "news",
           "temperature": 33,
           "velocity": "rising",
@@ -6248,7 +6250,7 @@
           "keyword": "TESTUJE 26 NOWE TNT w Minecraft! *ON TNT!* 💣💥",
           "keywordEn": "TESTING 26 NEW TNTs in Minecraft! *ON TNT!* 💣💥",
           "volume": "253K+",
-          "volumeRaw": 253161,
+          "volumeRaw": 253170,
           "category": "news",
           "temperature": 28,
           "velocity": "new",
@@ -6280,7 +6282,7 @@
           "keyword": "Bajorson, Natalia Magical - Mleko i miód",
           "keywordEn": "Bajorson, Natalia Magical - Milk and Honey",
           "volume": "174K+",
-          "volumeRaw": 174289,
+          "volumeRaw": 174374,
           "category": "news",
           "temperature": 23,
           "velocity": "new",
@@ -6312,7 +6314,7 @@
           "keyword": "Idź przodem, bracie: sezon 2 | Oficjalny teaser | Netflix",
           "keywordEn": "Go Ahead, Brother: Season 2 | Official teaser | Netflix",
           "volume": "105K+",
-          "volumeRaw": 105018,
+          "volumeRaw": 105029,
           "category": "movies",
           "temperature": 19,
           "velocity": "rising",
@@ -6344,7 +6346,7 @@
           "keyword": "Wszystkie SZCZEGÓŁY, które przegapiłeś w BEYOND THE SPIDER-VERSE Trailer / Spider-Man",
           "keywordEn": "All the DETAILS you missed in BEYOND THE SPIDER-VERSE Trailer / Spider-Man",
           "volume": "36K+",
-          "volumeRaw": 36762,
+          "volumeRaw": 36768,
           "category": "movies",
           "temperature": 15,
           "velocity": "new",
@@ -6394,7 +6396,7 @@
           "volume": "200",
           "volumeRaw": 200,
           "category": "news",
-          "temperature": 24,
+          "temperature": 19,
           "velocity": "steady",
           "isGlobal": true,
           "source": "google_trends",
@@ -6542,7 +6544,7 @@
           "keyword": "CRUSH & EDIS - illüzyon | Gözleri Kapalı Dans Challenge",
           "keywordEn": "CRUSH & EDIS - illusion | Eyes Closed Dance Challenge",
           "volume": "780K+",
-          "volumeRaw": 780700,
+          "volumeRaw": 780849,
           "category": "news",
           "temperature": 34,
           "velocity": "rising",
@@ -6573,8 +6575,8 @@
           "rank": 4,
           "keyword": "Bengü - Saygımdan | Akustik",
           "keywordEn": "Bengü - From my respect | Acoustic",
-          "volume": "740K+",
-          "volumeRaw": 740824,
+          "volume": "741K+",
+          "volumeRaw": 741012,
           "category": "news",
           "temperature": 30,
           "velocity": "new",
@@ -6654,7 +6656,7 @@
           "keyword": "Dayı Sizi Bekliyor",
           "keywordEn": "Uncle is waiting for you",
           "volume": "260K+",
-          "volumeRaw": 260526,
+          "volumeRaw": 260700,
           "category": "news",
           "temperature": 18,
           "velocity": "rising",
@@ -6669,8 +6671,8 @@
           "rank": 10,
           "keyword": "senle zor x ati242",
           "keywordEn": "senle zor x ati242",
-          "volume": "49K+",
-          "volumeRaw": 49914,
+          "volume": "50K+",
+          "volumeRaw": 50192,
           "category": "news",
           "temperature": 15,
           "velocity": "steady",
@@ -6683,8 +6685,8 @@
         },
         {
           "rank": 11,
-          "keyword": "basketbol",
-          "keywordEn": "basketbol",
+          "keyword": "burak yılmaz",
+          "keywordEn": "Burak Yilmaz",
           "volume": "2K+",
           "volumeRaw": 2000,
           "category": "news",
@@ -6694,15 +6696,15 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Beşiktaş Son Saniyede Zafere Uçtu"
+            "Süper Lig ekibi rotayı Fatih Tekke'ye çevirdi! Görüşmeler başladı"
           ]
         },
         {
           "rank": 12,
-          "keyword": "halkbank",
-          "keywordEn": "halkbank",
-          "volume": "500",
-          "volumeRaw": 500,
+          "keyword": "basketbol",
+          "keywordEn": "basketbol",
+          "volume": "2K+",
+          "volumeRaw": 2000,
           "category": "news",
           "temperature": 11,
           "velocity": "rising",
@@ -6710,23 +6712,23 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Kredi çekeceklere iyi haber, komisyon sınırı getirildi"
+            "Beşiktaş Son Saniyede Zafere Uçtu"
           ]
         },
         {
           "rank": 13,
-          "keyword": "yılın kelimesi",
-          "keywordEn": "word of the year",
+          "keyword": "halkbank",
+          "keywordEn": "halkbank",
           "volume": "500",
           "volumeRaw": 500,
           "category": "news",
           "temperature": 9,
-          "velocity": "steady",
+          "velocity": "rising",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Bakan Ersoy duyurdu! 2026 yılının kelimesi “Gerçeklik” oldu"
+            "Kredi çekeceklere iyi haber, komisyon sınırı getirildi"
           ]
         },
         {
@@ -6737,12 +6739,12 @@
           "volumeRaw": 200,
           "category": "news",
           "temperature": 7,
-          "velocity": "rising",
+          "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Aydın Eczacı Odası'ndan takviye ürünleri uyarısı Başkan Karaarslan: \"Sağlık ürünleri eczaneden alınmalı\""
+            "Sağlık hizmetlerinde yeni tarife! Hastanelerde muayene ücreti değişti"
           ]
         },
         {
@@ -6763,6 +6765,22 @@
         },
         {
           "rank": 16,
+          "keyword": "kırsal kalkınma",
+          "keywordEn": "rural development",
+          "volume": "100",
+          "volumeRaw": 100,
+          "category": "news",
+          "temperature": 5,
+          "velocity": "new",
+          "isGlobal": false,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "Antalya'daki üreticileri de kapsıyor! Yüzde 70'e varan hibe desteği 1 Ocak'ta yürürlüğe giriyor"
+          ]
+        },
+        {
+          "rank": 17,
           "keyword": "murat ülker",
           "keywordEn": "Murat Ülker",
           "volume": "100",
@@ -6778,7 +6796,7 @@
           ]
         },
         {
-          "rank": 17,
+          "rank": 18,
           "keyword": "mustafa er",
           "keywordEn": "mustafa er",
           "volume": "100",
@@ -6794,14 +6812,14 @@
           ]
         },
         {
-          "rank": 18,
+          "rank": 19,
           "keyword": "vakifbank",
           "keywordEn": "vakifbank",
           "volume": "100",
           "volumeRaw": 100,
           "category": "news",
           "temperature": 5,
-          "velocity": "new",
+          "velocity": "steady",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
@@ -6810,35 +6828,19 @@
           ]
         },
         {
-          "rank": 19,
+          "rank": 20,
           "keyword": "iller arası tayin sağlık bakanlığı 2027",
           "keywordEn": "interprovincial appointment ministry of health 2027",
           "volume": "100",
           "volumeRaw": 100,
           "category": "news",
           "temperature": 5,
-          "velocity": "new",
+          "velocity": "steady",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
             "EKİP tayin başvuru ekranı nasıl kullanılır? Münhal kadro listesi nerede ve başvurular ne zaman başlayacak?"
-          ]
-        },
-        {
-          "rank": 20,
-          "keyword": "brandin podziemski",
-          "keywordEn": "brandin podziemski",
-          "volume": "100",
-          "volumeRaw": 100,
-          "category": "news",
-          "temperature": 15,
-          "velocity": "steady",
-          "isGlobal": true,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "Brandon Williams’ late surge lifts Warriors to victory over Rockets"
           ]
         }
       ]
@@ -6852,7 +6854,7 @@
           "keyword": "หลอนส่งท้ายปี",
           "keywordEn": "End of year haunting",
           "volume": "724K+",
-          "volumeRaw": 724253,
+          "volumeRaw": 724997,
           "category": "news",
           "temperature": 36,
           "velocity": "rising",
@@ -6900,7 +6902,7 @@
           "keyword": "B.o.B - Nothin' On You (Lyrics) ft. Bruno Mars",
           "keywordEn": "B.o.B - Nothin' On You (Lyrics) ft. Bruno Mars",
           "volume": "234K+",
-          "volumeRaw": 234026,
+          "volumeRaw": 234500,
           "category": "news",
           "temperature": 28,
           "velocity": "new",
@@ -7025,13 +7027,29 @@
         },
         {
           "rank": 12,
+          "keyword": "silvester",
+          "keywordEn": "silvester",
+          "volume": "500",
+          "volumeRaw": 500,
+          "category": "news",
+          "temperature": 11,
+          "velocity": "steady",
+          "isGlobal": false,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "\"Langsam wird es traurig!\": Heftige Fan-Kritik an der Gästeliste von Florian Silbereisens \"Silvester-Schlagerbooom\"!"
+          ]
+        },
+        {
+          "rank": 13,
           "keyword": "พลอยลดา",
           "keywordEn": "Ploylada",
           "volume": "200",
           "volumeRaw": 200,
           "category": "news",
-          "temperature": 11,
-          "velocity": "new",
+          "temperature": 9,
+          "velocity": "rising",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
@@ -7040,25 +7058,9 @@
           ]
         },
         {
-          "rank": 13,
+          "rank": 14,
           "keyword": "donald trump",
           "keywordEn": "donald trump",
-          "volume": "200",
-          "volumeRaw": 200,
-          "category": "news",
-          "temperature": 14,
-          "velocity": "new",
-          "isGlobal": false,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "U.S. Enacts Law Banning Sales of Chinese-Made Vehicles, Shutting Them Out Until at Least 2042"
-          ]
-        },
-        {
-          "rank": 14,
-          "keyword": "новый год",
-          "keywordEn": "New Year",
           "volume": "200",
           "volumeRaw": 200,
           "category": "news",
@@ -7068,25 +7070,41 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "С наступающим Новым годом, жители Ростовской области!"
+            "U.S. Enacts Law Banning Sales of Chinese-Made Vehicles, Shutting Them Out Until at Least 2042"
           ]
         },
         {
           "rank": 15,
+          "keyword": "новый год",
+          "keywordEn": "New Year",
+          "volume": "200",
+          "volumeRaw": 200,
+          "category": "news",
+          "temperature": 10,
+          "velocity": "new",
+          "isGlobal": false,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "С Новым годом! Пожелания, поздравления и отсутствие итогов"
+          ]
+        },
+        {
+          "rank": 16,
           "keyword": "大晦日",
           "keywordEn": "New Year's Eve",
           "volume": "200",
           "volumeRaw": 200,
           "category": "news",
           "temperature": 5,
-          "velocity": "steady",
+          "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": []
         },
         {
-          "rank": 16,
+          "rank": 17,
           "keyword": "กระทรวงมหาดไทย",
           "keywordEn": "Ministry of Interior",
           "volume": "100",
@@ -7099,22 +7117,6 @@
           "description": "",
           "relatedNews": [
             "เปิดคำสั่ง มหาดไทย แต่งตั้ง-โยกย้าย 59 รองผู้ว่าราชการจังหวัดรับปีใหม่ มีผล 4 ม.ค.70"
-          ]
-        },
-        {
-          "rank": 17,
-          "keyword": "ส่งท้ายปี",
-          "keywordEn": "End of the year",
-          "volume": "100",
-          "volumeRaw": 100,
-          "category": "news",
-          "temperature": 5,
-          "velocity": "rising",
-          "isGlobal": false,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "พายุถล่มสหรัฐฯ ฝั่งตะวันออก คร่า 3 ศพ ไฟดับกระทบกว่า 6 แสนราย ฝั่งตะวันตกจ่อเจอฝนหนัก-หิมะถล่ม"
           ]
         },
         {
@@ -7146,7 +7148,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "冷氣團要來了！7縣市低溫特報 元旦冷爆「恐跌破10度」"
+            "能救一個是一個！「冷氣團今晚殺到」跨年冷爆　元旦下探10度"
           ]
         },
         {
@@ -7161,7 +7163,9 @@
           "isGlobal": false,
           "source": "google_trends",
           "description": "",
-          "relatedNews": []
+          "relatedNews": [
+            "เปิดแล้ว! ทางพิเศษพระราม 3–ดาวคะนอง เชื่อม M82 ใช้ฟรีเริ่มวันนี้ รับเดินทางปีใหม่"
+          ]
         }
       ]
     },
@@ -7174,7 +7178,7 @@
           "keyword": "#day11  - 1K STARS IN MALAYSIA LETSGOWWWW",
           "keywordEn": "#day11  - 1K STARS IN MALAYSIA LETSGOWWWW",
           "volume": "1M+",
-          "volumeRaw": 1562717,
+          "volumeRaw": 1562924,
           "category": "news",
           "temperature": 40,
           "velocity": "steady",
@@ -7254,7 +7258,7 @@
           "keyword": "Yuta Mio Eksperimen Potong Squishy Butter Pakai Pisau Panas | ROBLOX",
           "keywordEn": "Yuta Mio Eksperimen Potong Squishy Butter Pakai Pisau Panas | ROBLOX",
           "volume": "168K+",
-          "volumeRaw": 168991,
+          "volumeRaw": 168993,
           "category": "news",
           "temperature": 23,
           "velocity": "rising",
@@ -7285,8 +7289,8 @@
           "rank": 8,
           "keyword": "CARA KLAIM & UPGRADE EVO GUN BIZON GRATIS DI FF!",
           "keywordEn": "CARA KLAIM & UPGRADE EVO GUN BIZON GRATIS DI FF!",
-          "volume": "128K+",
-          "volumeRaw": 128997,
+          "volume": "132K+",
+          "volumeRaw": 132942,
           "category": "news",
           "temperature": 19,
           "velocity": "new",
@@ -7400,13 +7404,13 @@
           "volume": "500",
           "volumeRaw": 500,
           "category": "news",
-          "temperature": 15,
+          "temperature": 10,
           "velocity": "rising",
-          "isGlobal": true,
+          "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Brandon Williams' late surge lifts Warriors to victory over Rockets"
+            "Game 34 wrap: (no spoiler title)"
           ]
         },
         {
@@ -7516,7 +7520,7 @@
           "keyword": "O.M - FA FA FA Official Video Song | Dhanush | Mammootty | Sai Pallavi | Rajkumar | Sai Abhyankkar",
           "keywordEn": "O.M - FA FA FA Official Video Song | Dhanush | Mammootty | Sai Pallavi | Rajkumar | Sai Abhyankkar",
           "volume": "25M+",
-          "volumeRaw": 25956504,
+          "volumeRaw": 25969611,
           "category": "music",
           "temperature": 86,
           "velocity": "new",
@@ -7532,7 +7536,7 @@
           "keyword": "Gladiators - Official Trailer | Ajith Kumar | G.V. Prakash Kumar | Vijay | Shalini Ajith Kumar",
           "keywordEn": "Gladiators - Official Trailer | Ajith Kumar | G.V. Prakash Kumar | Vijay | Shalini Ajith Kumar",
           "volume": "4M+",
-          "volumeRaw": 4190191,
+          "volumeRaw": 4193631,
           "category": "movies",
           "temperature": 64,
           "velocity": "rising",
@@ -7548,7 +7552,7 @@
           "keyword": "MEMBURU ANOMALI OPAH DI MINECRAFT",
           "keywordEn": "MEMBURU ANOMALI OPAH DI MINECRAFT",
           "volume": "2M+",
-          "volumeRaw": 2551128,
+          "volumeRaw": 2553299,
           "category": "news",
           "temperature": 39,
           "velocity": "rising",
@@ -7563,8 +7567,8 @@
           "rank": 5,
           "keyword": "3P - '焕'",
           "keywordEn": "3P - 'Huan'",
-          "volume": "767K+",
-          "volumeRaw": 767737,
+          "volume": "768K+",
+          "volumeRaw": 768248,
           "category": "news",
           "temperature": 33,
           "velocity": "rising",
@@ -7579,8 +7583,8 @@
           "rank": 6,
           "keyword": "【2027羊年新年歌】1119 - 《平安岁岁》OFFICIAL MUSIC VIDEO",
           "keywordEn": "【2027 New Year Song for the Year of Sheep】1119 - \"Peaceful Years\" OFFICIAL MUSIC VIDEO",
-          "volume": "500K+",
-          "volumeRaw": 500783,
+          "volume": "501K+",
+          "volumeRaw": 501012,
           "category": "music",
           "temperature": 30,
           "velocity": "new",
@@ -7644,7 +7648,7 @@
           "keyword": "ASTRO ORIGINALS MAT YAM POLIS EVO - OFFICIAL TEASER TRAILER | AKAN DATANG 17 JANUARI 2027",
           "keywordEn": "ASTRO ORIGINALS MAT YAM POLIS EVO - OFFICIAL TEASER TRAILER | AKAN DATANG 17 JANUARI 2027",
           "volume": "90K+",
-          "volumeRaw": 90595,
+          "volumeRaw": 90611,
           "category": "movies",
           "temperature": 15,
           "velocity": "new",
@@ -7726,9 +7730,9 @@
           "volume": "500",
           "volumeRaw": 500,
           "category": "news",
-          "temperature": 15,
+          "temperature": 10,
           "velocity": "new",
-          "isGlobal": true,
+          "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
@@ -7826,7 +7830,7 @@
           "keyword": "O.M - FA FA FA Official Video Song | Dhanush | Mammootty | Sai Pallavi | Rajkumar | Sai Abhyankkar",
           "keywordEn": "O.M - FA FA FA Official Video Song | Dhanush | Mammootty | Sai Pallavi | Rajkumar | Sai Abhyankkar",
           "volume": "25M+",
-          "volumeRaw": 25956504,
+          "volumeRaw": 25969611,
           "category": "music",
           "temperature": 88,
           "velocity": "new",
@@ -7842,7 +7846,7 @@
           "keyword": "The Legend of Zelda – Official Trailer",
           "keywordEn": "The Legend of Zelda – Official Trailer",
           "volume": "18M+",
-          "volumeRaw": 18017644,
+          "volumeRaw": 18017970,
           "category": "movies",
           "temperature": 96,
           "velocity": "new",
@@ -7890,7 +7894,7 @@
           "keyword": "1000 Hunters vs Minecraft's Best Trappers",
           "keywordEn": "1000 Hunters vs Minecraft's Best Trappers",
           "volume": "5M+",
-          "volumeRaw": 5930129,
+          "volumeRaw": 5930800,
           "category": "news",
           "temperature": 54,
           "velocity": "steady",
@@ -7922,7 +7926,7 @@
           "keyword": "Gladiators - Official Trailer | Ajith Kumar | G.V. Prakash Kumar | Vijay | Shalini Ajith Kumar",
           "keywordEn": "Gladiators - Official Trailer | Ajith Kumar | G.V. Prakash Kumar | Vijay | Shalini Ajith Kumar",
           "volume": "4M+",
-          "volumeRaw": 4190191,
+          "volumeRaw": 4193631,
           "category": "movies",
           "temperature": 56,
           "velocity": "rising",
@@ -7937,8 +7941,8 @@
           "rank": 8,
           "keyword": "3P - '焕'",
           "keywordEn": "3P - 'Huan'",
-          "volume": "767K+",
-          "volumeRaw": 767737,
+          "volume": "768K+",
+          "volumeRaw": 768248,
           "category": "news",
           "temperature": 27,
           "velocity": "rising",
@@ -7953,8 +7957,8 @@
           "rank": 9,
           "keyword": "【2027羊年新年歌】1119 - 《平安岁岁》OFFICIAL MUSIC VIDEO",
           "keywordEn": "【2027 New Year Song for the Year of Sheep】1119 - \"Peaceful Years\" OFFICIAL MUSIC VIDEO",
-          "volume": "500K+",
-          "volumeRaw": 500783,
+          "volume": "501K+",
+          "volumeRaw": 501012,
           "category": "music",
           "temperature": 24,
           "velocity": "new",
@@ -8168,7 +8172,7 @@
           "keyword": "HAI GIỌNG CA NHẠC VÀNG HAY NHẤT-TÀN ĐÊM THƯƠNG NHỚ-ÁNH NHƯ-DIỄM TRANG AI",
           "keywordEn": "THE TWO BEST GOLDEN MUSIC VOICES-TAN DAMN NIGHT MISSING-WHY LIKE-DIEM TRANG WHO",
           "volume": "3M+",
-          "volumeRaw": 3907530,
+          "volumeRaw": 3909406,
           "category": "music",
           "temperature": 50,
           "velocity": "new",
@@ -8184,7 +8188,7 @@
           "keyword": "ANK vs FPL | TEN vs BRU | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
           "keywordEn": "ANK vs FPL | TEN vs BRU | SEMI-FINAL | AIC 2026 (DECEMBER 26)",
           "volume": "2M+",
-          "volumeRaw": 2735945,
+          "volumeRaw": 2736008,
           "category": "news",
           "temperature": 42,
           "velocity": "new",
@@ -8232,7 +8236,7 @@
           "keyword": "DISCO REMIX THẬP NIÊN 90 CỰC CUỐN - NGƯỜI EM XÓM ĐẠO | MIMI | Cô gái mập dễ thương có giọng hát ....",
           "keywordEn": "EXTREMELY COOL 90S DISCO REMIX - THE BROTHER IN THE NEIGHBORHOOD | MIMI | Cute fat girl with singing voice....",
           "volume": "1M+",
-          "volumeRaw": 1848096,
+          "volumeRaw": 1848860,
           "category": "news",
           "temperature": 32,
           "velocity": "new",
@@ -8247,8 +8251,8 @@
           "rank": 7,
           "keyword": "Đừng Mở Cửa Cho Sinh Tố Team Cổ Dài Lúc 3H Sáng!",
           "keywordEn": "Don't Open The Door For Team Long Neck Smoothie At 3:00 In The Morning!",
-          "volume": "747K+",
-          "volumeRaw": 747954,
+          "volume": "748K+",
+          "volumeRaw": 748817,
           "category": "news",
           "temperature": 24,
           "velocity": "new",
@@ -8263,8 +8267,8 @@
           "rank": 8,
           "keyword": "LK Nhạc BOLERO 5.0* ALBUM THANH NHÀN Toàn Bài Hay 👉 Nhạc Vàng Xưa Dễ Nghe - CỰC ÊM TAI CẢ XÓM PHÊ",
           "keywordEn": "BOLERO Music LK 5.0* THANH NHAN ALBUM All Good Songs 👉 Golden Old Music Easy to Listen to - EXTREMELY PLEASANT TO ALL THE NEIGHBORS' EARS",
-          "volume": "669K+",
-          "volumeRaw": 669773,
+          "volume": "670K+",
+          "volumeRaw": 670645,
           "category": "music",
           "temperature": 22,
           "velocity": "steady",
@@ -8320,7 +8324,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Facebooker Tần Nguyễn xin lỗi, khai đăng clip câu view kiếm tiền"
+            "Công an TPHCM tạm giữ chủ trang Facebook 'Tần Nguyễn'"
           ]
         },
         {
@@ -8384,7 +8388,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "2 Taiwanese military jets catch fire after ground collision at Tucson International Airport"
+            "2 F-16 fighter jets assigned to Arizona Air National Guard base collide on tarmac: Officials"
           ]
         },
         {
@@ -8494,7 +8498,7 @@
           "keyword": "RAPROJECT SIX - ALABANG (Official Music Video)",
           "keywordEn": "RAPROJECT SIX - ALABANG (Official Music Video)",
           "volume": "1M+",
-          "volumeRaw": 1113795,
+          "volumeRaw": 1115379,
           "category": "music",
           "temperature": 36,
           "velocity": "rising",
@@ -8510,7 +8514,7 @@
           "keyword": "Bruno Mars - Just The Way You Are (Lyrics)",
           "keywordEn": "Bruno Mars - Just The Way You Are (Lyrics)",
           "volume": "1M+",
-          "volumeRaw": 1037443,
+          "volumeRaw": 1037716,
           "category": "news",
           "temperature": 34,
           "velocity": "steady",
@@ -8525,8 +8529,8 @@
           "rank": 4,
           "keyword": "Shean - ako ang bagyo (Lyrics)",
           "keywordEn": "Shean - ako ang bagyo (Lyrics)",
-          "volume": "474K+",
-          "volumeRaw": 474341,
+          "volume": "475K+",
+          "volumeRaw": 475821,
           "category": "news",
           "temperature": 29,
           "velocity": "new",
@@ -8621,8 +8625,8 @@
           "rank": 10,
           "keyword": "ULTI AGAD - Grizzy Bub (Lyrics)",
           "keywordEn": "ULTI AGAD - Grizzy Bub (Lyrics)",
-          "volume": "160K+",
-          "volumeRaw": 160676,
+          "volume": "162K+",
+          "volumeRaw": 162858,
           "category": "news",
           "temperature": 15,
           "velocity": "new",
@@ -8640,9 +8644,9 @@
           "volume": "10K+",
           "volumeRaw": 10000,
           "category": "news",
-          "temperature": 23,
+          "temperature": 18,
           "velocity": "rising",
-          "isGlobal": true,
+          "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
@@ -8662,7 +8666,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "2 F-16 fighter jets assigned to Arizona Air National Guard base collide on tarmac: Officials"
+            "2 Taiwanese military jets catch fire after ground collision at Tucson International Airport"
           ]
         },
         {
@@ -8804,7 +8808,7 @@
           "keyword": "ILLIT (아일릿) '체포하겠어 (You’re Under Arrest)' | PRESS START♥︎ ENCORE in JAPAN",
           "keywordEn": "ILLIT ‘You’re Under Arrest’ | PRESS START♥︎ ENCORE in JAPAN",
           "volume": "7M+",
-          "volumeRaw": 7172950,
+          "volumeRaw": 7178475,
           "category": "news",
           "temperature": 68,
           "velocity": "steady",
@@ -8852,7 +8856,7 @@
           "keyword": "AIC 2026 準決暨冠軍賽－2026/12/27《Garena 傳說對決》",
           "keywordEn": "AIC 2026 Semifinals and Championship-2026/12/27 \"Garena Legend Showdown\"",
           "volume": "737K+",
-          "volumeRaw": 737778,
+          "volumeRaw": 737782,
           "category": "sports",
           "temperature": 30,
           "velocity": "rising",
@@ -8884,7 +8888,7 @@
           "keyword": "【先導預告】「寒戰宇宙」十五載權力風暴終極引爆《寒戰1995: 終章》Cold War 1995: Final Retribution 4月1日 最後一戰",
           "keywordEn": "[Pilot Trailer] The fifteen-year power storm of the \"Cold War Universe\" finally detonates \"Cold War 1995: Final Chapter\" Cold War 1995: Final Retribution April 1 The final battle",
           "volume": "293K+",
-          "volumeRaw": 293797,
+          "volumeRaw": 293913,
           "category": "movies",
           "temperature": 29,
           "velocity": "new",
@@ -8932,7 +8936,7 @@
           "keyword": "薩爾達傳說電影，魔改到可能會顛覆我們的認知，我的劇情猜測，對預告的看法",
           "keywordEn": "The Legend of Zelda movie, so magically modified that it may subvert our cognition, my plot guesses, and my thoughts on the trailer",
           "volume": "54K+",
-          "volumeRaw": 54813,
+          "volumeRaw": 54845,
           "category": "movies",
           "temperature": 17,
           "velocity": "rising",
@@ -9116,7 +9120,7 @@
           "keyword": "The Legend of Zelda – Official Trailer",
           "keywordEn": "The Legend of Zelda – Official Trailer",
           "volume": "18M+",
-          "volumeRaw": 18017644,
+          "volumeRaw": 18017970,
           "category": "movies",
           "temperature": 98,
           "velocity": "new",
@@ -9179,8 +9183,8 @@
           "rank": 5,
           "keyword": "Arvin 曾傲棐 x 晚安莉莉 Goodnight Lillie - OUR 2026 GREATEST HITS：THE SECOND WIND",
           "keywordEn": "Arvin Tseng x Goodnight Lillie - OUR 2026 GREATEST HITS: THE SECOND WIND",
-          "volume": "303K+",
-          "volumeRaw": 303904,
+          "volume": "304K+",
+          "volumeRaw": 304030,
           "category": "news",
           "temperature": 26,
           "velocity": "rising",
@@ -9196,7 +9200,7 @@
           "keyword": "【先導預告】「寒戰宇宙」十五載權力風暴終極引爆《寒戰1995: 終章》Cold War 1995: Final Retribution 4月1日 最後一戰",
           "keywordEn": "[Pilot Trailer] The fifteen-year power storm of the \"Cold War Universe\" finally detonates \"Cold War 1995: Final Chapter\" Cold War 1995: Final Retribution April 1 The final battle",
           "volume": "293K+",
-          "volumeRaw": 293797,
+          "volumeRaw": 293913,
           "category": "movies",
           "temperature": 29,
           "velocity": "rising",
@@ -9244,7 +9248,7 @@
           "keyword": "《Mario》56.8 秒爆機！去到 1-2 公主已經多謝你？仲可以開《踩地雷》？｜Gamehub 遊戲 八卦 花生 新聞 (cc.中文字幕)",
           "keywordEn": "\"Mario\" exploded in 56.8 seconds! Go to 1-2 Princess Thank you already? Can Zhong open \"Stepping on Landmines\"? ｜Gamehub Game Gossip Peanuts News (cc. Chinese subtitles)",
           "volume": "60K+",
-          "volumeRaw": 60829,
+          "volumeRaw": 60907,
           "category": "news",
           "temperature": 17,
           "velocity": "rising",
@@ -9344,7 +9348,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "黑工僱主與吳傑莊另任同公司董事 王丁本7企與「高諾國際」同址 吳：近年沒參與營運 - 20261231 - 要聞"
+            "否認指控｜飛鵝山黑工工程業主或涉經營詐騙園區與立法會議員公司共用辦公室吳傑莊：近年未有參與營運"
           ]
         },
         {
@@ -9436,7 +9440,7 @@
           "keyword": "POOR to RICH 💸",
           "keywordEn": "POOR to RICH 💸",
           "volume": "5M+",
-          "volumeRaw": 5991282,
+          "volumeRaw": 5992405,
           "category": "news",
           "temperature": 67,
           "velocity": "new",
@@ -9516,7 +9520,7 @@
           "keyword": "How My DAD Went From POOR to RICH",
           "keywordEn": "How My DAD Went From POOR to RICH",
           "volume": "1M+",
-          "volumeRaw": 1823941,
+          "volumeRaw": 1824722,
           "category": "news",
           "temperature": 37,
           "velocity": "rising",
@@ -9694,9 +9698,9 @@
           "volume": "200",
           "volumeRaw": 200,
           "category": "news",
-          "temperature": 5,
+          "temperature": 15,
           "velocity": "new",
-          "isGlobal": false,
+          "isGlobal": true,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
@@ -9742,9 +9746,9 @@
           "volume": "100",
           "volumeRaw": 100,
           "category": "news",
-          "temperature": 15,
+          "temperature": 10,
           "velocity": "new",
-          "isGlobal": true,
+          "isGlobal": false,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
@@ -9762,7 +9766,7 @@
           "keyword": "The Legend of Zelda – Official Trailer",
           "keywordEn": "The Legend of Zelda – Official Trailer",
           "volume": "18M+",
-          "volumeRaw": 18017644,
+          "volumeRaw": 18017970,
           "category": "movies",
           "temperature": 98,
           "velocity": "rising",
@@ -9778,7 +9782,7 @@
           "keyword": "POOR to RICH 💸",
           "keywordEn": "POOR to RICH 💸",
           "volume": "5M+",
-          "volumeRaw": 5991282,
+          "volumeRaw": 5992405,
           "category": "news",
           "temperature": 65,
           "velocity": "new",
@@ -9794,7 +9798,7 @@
           "keyword": "ShakaMan YKTV, Lowbass Djy & Royal MusiQ - Xigubu (Visualizer) (feat. Djy Mash SA & Ag'zo)",
           "keywordEn": "ShakaMan YKTV, Lowbass Djy & Royal MusiQ - Xigubu (Visualizer) (feat. Djy Mash SA & Ag'zo)",
           "volume": "5M+",
-          "volumeRaw": 5388857,
+          "volumeRaw": 5389255,
           "category": "news",
           "temperature": 55,
           "velocity": "new",
@@ -9810,7 +9814,7 @@
           "keyword": "uBabawakho",
           "keywordEn": "uBabawakho",
           "volume": "3M+",
-          "volumeRaw": 3137316,
+          "volumeRaw": 3137803,
           "category": "news",
           "temperature": 42,
           "velocity": "rising",
@@ -9826,7 +9830,7 @@
           "keyword": "How My DAD Went From POOR to RICH",
           "keywordEn": "How My DAD Went From POOR to RICH",
           "volume": "1M+",
-          "volumeRaw": 1823941,
+          "volumeRaw": 1824722,
           "category": "news",
           "temperature": 39,
           "velocity": "new",
@@ -9842,7 +9846,7 @@
           "keyword": "Emma Becomes a MOM in GTA 5…",
           "keywordEn": "Emma Becomes a MOM in GTA 5…",
           "volume": "1M+",
-          "volumeRaw": 1191733,
+          "volumeRaw": 1192783,
           "category": "news",
           "temperature": 28,
           "velocity": "rising",
@@ -9858,7 +9862,7 @@
           "keyword": "Tezember",
           "keywordEn": "Tezember",
           "volume": "888K+",
-          "volumeRaw": 888323,
+          "volumeRaw": 888404,
           "category": "news",
           "temperature": 25,
           "velocity": "new",
@@ -9874,7 +9878,7 @@
           "keyword": "Eli Njuchi - Loya (Official Lyric Video) KU.PA.MU Album",
           "keywordEn": "Eli Njuchi - Loya (Official Lyric Video) KU.PA.MU Album",
           "volume": "789K+",
-          "volumeRaw": 789412,
+          "volumeRaw": 789829,
           "category": "music",
           "temperature": 22,
           "velocity": "steady",
@@ -9919,28 +9923,12 @@
         },
         {
           "rank": 11,
-          "keyword": "weather",
-          "keywordEn": "weather",
-          "volume": "100K+",
-          "volumeRaw": 100000,
-          "category": "news",
-          "temperature": 28,
-          "velocity": "new",
-          "isGlobal": true,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "New Year’s Eve sizzler: Hot to very hot in most provinces, severe storms in other parts"
-          ]
-        },
-        {
-          "rank": 12,
           "keyword": "us impact south africa economy",
           "keywordEn": "us impact south africa economy",
           "volume": "2K+",
           "volumeRaw": 2000,
           "category": "finance",
-          "temperature": 11,
+          "temperature": 13,
           "velocity": "rising",
           "isGlobal": false,
           "source": "google_trends",
@@ -9950,13 +9938,13 @@
           ]
         },
         {
-          "rank": 13,
+          "rank": 12,
           "keyword": "zika virus",
           "keywordEn": "zika virus",
           "volume": "1K+",
           "volumeRaw": 1000,
           "category": "news",
-          "temperature": 9,
+          "temperature": 11,
           "velocity": "rising",
           "isGlobal": false,
           "source": "google_trends",
@@ -9966,13 +9954,13 @@
           ]
         },
         {
-          "rank": 14,
+          "rank": 13,
           "keyword": "scuderia ferrari",
           "keywordEn": "scuderia ferrari",
           "volume": "500",
           "volumeRaw": 500,
           "category": "news",
-          "temperature": 7,
+          "temperature": 9,
           "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
@@ -9982,59 +9970,27 @@
           ]
         },
         {
-          "rank": 15,
-          "keyword": "new year's eve 2027",
-          "keywordEn": "new year's eve 2027",
-          "volume": "200",
-          "volumeRaw": 200,
+          "rank": 14,
+          "keyword": "suns vs 76ers",
+          "keywordEn": "suns vs 76ers",
+          "volume": "500",
+          "volumeRaw": 500,
           "category": "news",
-          "temperature": 15,
-          "velocity": "rising",
+          "temperature": 17,
+          "velocity": "steady",
           "isGlobal": true,
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Cape Town NYE: Rooftops, beach bars and a plan for 1 January"
+            "Game Recap: Suns 123, 76ers 117 (Dec. 30)"
           ]
         },
         {
-          "rank": 16,
-          "keyword": "charles leclerc ferrari performance 2026",
-          "keywordEn": "charles leclerc ferrari performance 2026",
-          "volume": "200",
-          "volumeRaw": 200,
-          "category": "news",
-          "temperature": 5,
-          "velocity": "steady",
-          "isGlobal": false,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "Leclerc Tops Formula 1 2026 Crash Damage Costs"
-          ]
-        },
-        {
-          "rank": 17,
-          "keyword": "happy new year",
-          "keywordEn": "happy new year",
-          "volume": "100",
-          "volumeRaw": 100,
-          "category": "news",
-          "temperature": 5,
-          "velocity": "new",
-          "isGlobal": false,
-          "source": "google_trends",
-          "description": "",
-          "relatedNews": [
-            "New Year 2027 wishes: 30+ creative greeting card ideas and AI image prompts"
-          ]
-        },
-        {
-          "rank": 18,
+          "rank": 15,
           "keyword": "anthropic",
           "keywordEn": "anthropic",
-          "volume": "100",
-          "volumeRaw": 100,
+          "volume": "200",
+          "volumeRaw": 200,
           "category": "news",
           "temperature": 15,
           "velocity": "new",
@@ -10046,13 +10002,61 @@
           ]
         },
         {
+          "rank": 16,
+          "keyword": "charles leclerc ferrari performance 2026",
+          "keywordEn": "charles leclerc ferrari performance 2026",
+          "volume": "200",
+          "volumeRaw": 200,
+          "category": "news",
+          "temperature": 5,
+          "velocity": "new",
+          "isGlobal": false,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "Leclerc Tops Formula 1 2026 Crash Damage Costs"
+          ]
+        },
+        {
+          "rank": 17,
+          "keyword": "jürgen klopp",
+          "keywordEn": "Jürgen Klopp",
+          "volume": "100",
+          "volumeRaw": 100,
+          "category": "news",
+          "temperature": 5,
+          "velocity": "rising",
+          "isGlobal": false,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "News Update: Aktuelle Sport News im Ticker"
+          ]
+        },
+        {
+          "rank": 18,
+          "keyword": "happy new year",
+          "keywordEn": "happy new year",
+          "volume": "100",
+          "volumeRaw": 100,
+          "category": "news",
+          "temperature": 5,
+          "velocity": "new",
+          "isGlobal": false,
+          "source": "google_trends",
+          "description": "",
+          "relatedNews": [
+            "Fishing tournaments set to start on New Year's Day"
+          ]
+        },
+        {
           "rank": 19,
           "keyword": "weer",
           "keywordEn": "weer",
           "volume": "100",
           "volumeRaw": 100,
           "category": "news",
-          "temperature": 10,
+          "temperature": 5,
           "velocity": "new",
           "isGlobal": false,
           "source": "google_trends",
@@ -10088,7 +10092,7 @@
           "keyword": "Wegz - El Hazz (Official Video) | ويجز - الحظ",
           "keywordEn": "Wegz - El Hazz (Official Video) | Wijz - luck",
           "volume": "291K+",
-          "volumeRaw": 291009,
+          "volumeRaw": 291387,
           "category": "news",
           "temperature": 34,
           "velocity": "rising",
@@ -10120,7 +10124,7 @@
           "keyword": "Mohamed Ramadan - 3arfa ( Lyrics Video ) / محمد رمضان - عارفة !؟",
           "keywordEn": "Mohamed Ramadan - 3arfa ( Lyrics Video ) / Mohamed Ramadan - Do you know!?",
           "volume": "110K+",
-          "volumeRaw": 110891,
+          "volumeRaw": 110927,
           "category": "news",
           "temperature": 29,
           "velocity": "steady",
@@ -10136,7 +10140,7 @@
           "keyword": "Hossam Habib - Meen Ramak (Official Music Video) | حسام حبيب - مين رماك",
           "keywordEn": "Hossam Habib - Meen Ramak (Official Music Video) | Hossam Habib - Who threw you?",
           "volume": "103K+",
-          "volumeRaw": 103213,
+          "volumeRaw": 103346,
           "category": "music",
           "temperature": 27,
           "velocity": "new",
@@ -10184,7 +10188,7 @@
           "keyword": "اشتغلت قناص للاعبين في لعبه روبلوكس وعملت درع اسطوري يحميني😂 | roblox",
           "keywordEn": "I worked as a sniper for players in the game Roblox and made a legendary shield to protect me 😂 | roblox",
           "volume": "36K+",
-          "volumeRaw": 36695,
+          "volumeRaw": 36792,
           "category": "news",
           "temperature": 21,
           "velocity": "new",
@@ -10200,7 +10204,7 @@
           "keyword": "ماين كرافت : تحدي بناء افضل بيت أمن ضد الدب من عام 2030 المرعب مع استووورم 🔥😱",
           "keywordEn": "Minecraft: Challenge to build the best safe house against a bear from the terrifying year 2030 with Stormworm 🔥😱",
           "volume": "28K+",
-          "volumeRaw": 28575,
+          "volumeRaw": 28605,
           "category": "news",
           "temperature": 19,
           "velocity": "steady",
@@ -10216,7 +10220,7 @@
           "keyword": "اﻹﻋﻼن اﻟﺘﺸﻮﻳﻘﻲ اﻷول ﻟﻔﻴﻠﻢ «ﻣﻌﺎد ﻋﺸﺎ» | إﺧﺮاج راﻣﻲ إﻣﺎم | ﻫﺪى اﻟﻤﻔﺘﻲ وأﺣﻤﺪ ﻋﺒﺪ اﻟﻮﻫﺎب | 2027",
           "keywordEn": "The first teaser for the movie “Maad Asha” | Directed by Ramy Imam Hoda Al-Mufti and Ahmed Abdel-Wahhab | 2027",
           "volume": "16K+",
-          "volumeRaw": 16484,
+          "volumeRaw": 16519,
           "category": "movies",
           "temperature": 17,
           "velocity": "rising",
@@ -10430,7 +10434,7 @@
           "keyword": "Solo HUMANOS Pueden Pasar A Este Elevador...",
           "keywordEn": "Solo HUMANOS Pueden Pasar A Este Elevador...",
           "volume": "1M+",
-          "volumeRaw": 1046213,
+          "volumeRaw": 1050040,
           "category": "news",
           "temperature": 46,
           "velocity": "new",
@@ -10445,8 +10449,8 @@
           "rank": 3,
           "keyword": "Romeo Santos - Que Se Mueran (Letra/Lyrics) (432Hz)",
           "keywordEn": "Romeo Santos - Que Se Mueran (Letra/Lyrics) (432Hz)",
-          "volume": "768K+",
-          "volumeRaw": 768813,
+          "volume": "769K+",
+          "volumeRaw": 769750,
           "category": "news",
           "temperature": 47,
           "velocity": "rising",
@@ -10478,7 +10482,7 @@
           "keyword": "RENACI Con La GENETICA De TODOS Los DIOSES",
           "keywordEn": "RENACI Con La GENETICA De TODOS Los DIOSES",
           "volume": "692K+",
-          "volumeRaw": 692050,
+          "volumeRaw": 692218,
           "category": "news",
           "temperature": 43,
           "velocity": "steady",
@@ -10510,7 +10514,7 @@
           "keyword": "EL HUEVO SOSERISTA",
           "keywordEn": "EL HUEVO SOSERISTA",
           "volume": "263K+",
-          "volumeRaw": 263029,
+          "volumeRaw": 263043,
           "category": "news",
           "temperature": 22,
           "velocity": "rising",
@@ -10541,8 +10545,8 @@
           "rank": 9,
           "keyword": "BOM, Lali, Miranda! - VIVO DEL POP [ LIVE ] [ Official Video ]",
           "keywordEn": "BOM, Lali, Miranda! - VIVO DEL POP [ LIVE ] [ Official Video ]",
-          "volume": "122K+",
-          "volumeRaw": 122970,
+          "volume": "123K+",
+          "volumeRaw": 123171,
           "category": "news",
           "temperature": 17,
           "velocity": "rising",
@@ -10614,7 +10618,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Sydney Residents Question New Year's Eve City Celebrations"
+            "‘It’s not looking too good’: Thunderstorms for Brisbane on sweltering New Year’s Eve"
           ]
         },
         {
@@ -10756,7 +10760,7 @@
           "keyword": "Solo HUMANOS Pueden Pasar A Este Elevador...",
           "keywordEn": "Solo HUMANOS Pueden Pasar A Este Elevador...",
           "volume": "1M+",
-          "volumeRaw": 1046213,
+          "volumeRaw": 1050040,
           "category": "news",
           "temperature": 46,
           "velocity": "rising",
@@ -10771,8 +10775,8 @@
           "rank": 3,
           "keyword": "Romeo Santos - Que Se Mueran (Letra/Lyrics) (432Hz)",
           "keywordEn": "Romeo Santos - Que Se Mueran (Letra/Lyrics) (432Hz)",
-          "volume": "768K+",
-          "volumeRaw": 768813,
+          "volume": "769K+",
+          "volumeRaw": 769750,
           "category": "news",
           "temperature": 47,
           "velocity": "new",
@@ -10851,8 +10855,8 @@
           "rank": 8,
           "keyword": "Christian Nodal - Ya No Somos Ni Seremos (LYRICS)",
           "keywordEn": "Christian Nodal - Ya No Somos Ni Seremos (LYRICS)",
-          "volume": "407K+",
-          "volumeRaw": 407970,
+          "volume": "408K+",
+          "volumeRaw": 408601,
           "category": "news",
           "temperature": 36,
           "velocity": "new",
@@ -10868,7 +10872,7 @@
           "keyword": "Jairo Vera - Desahogo 3 (PROD. AG DADDY)",
           "keywordEn": "Jairo Vera - Desahogo 3 (PROD. AG DADDY)",
           "volume": "25K+",
-          "volumeRaw": 25485,
+          "volumeRaw": 25601,
           "category": "news",
           "temperature": 17,
           "velocity": "new",
@@ -10884,7 +10888,7 @@
           "keyword": "JULIANO CHIEFF - BELICON (VISUALIZER OFICIAL)",
           "keywordEn": "JULIANO CHIEFF - BELICON (VISUALIZER OFICIAL)",
           "volume": "24K+",
-          "volumeRaw": 24814,
+          "volumeRaw": 24881,
           "category": "news",
           "temperature": 15,
           "velocity": "steady",
@@ -10940,7 +10944,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Sydney Residents Question New Year's Eve City Celebrations"
+            "‘It’s not looking too good’: Thunderstorms for Brisbane on sweltering New Year’s Eve"
           ]
         },
         {
@@ -11082,7 +11086,7 @@
           "keyword": "Solo HUMANOS Pueden Pasar A Este Elevador...",
           "keywordEn": "Solo HUMANOS Pueden Pasar A Este Elevador...",
           "volume": "1M+",
-          "volumeRaw": 1046213,
+          "volumeRaw": 1050040,
           "category": "news",
           "temperature": 46,
           "velocity": "steady",
@@ -11098,7 +11102,7 @@
           "keyword": "¿Quién Puede LEVANTAR el MUNDO en Minecraft?",
           "keywordEn": "Who can RAISE the WORLD in Minecraft?",
           "volume": "928K+",
-          "volumeRaw": 928498,
+          "volumeRaw": 928512,
           "category": "news",
           "temperature": 33,
           "velocity": "new",
@@ -11113,8 +11117,8 @@
           "rank": 4,
           "keyword": "Romeo Santos - Que Se Mueran (Letra/Lyrics) (432Hz)",
           "keywordEn": "Romeo Santos - Que Se Mueran (Letra/Lyrics) (432Hz)",
-          "volume": "768K+",
-          "volumeRaw": 768813,
+          "volume": "769K+",
+          "volumeRaw": 769750,
           "category": "news",
           "temperature": 45,
           "velocity": "rising",
@@ -11146,7 +11150,7 @@
           "keyword": "RENACI Con La GENETICA De TODOS Los DIOSES",
           "keywordEn": "RENACI Con La GENETICA De TODOS Los DIOSES",
           "volume": "692K+",
-          "volumeRaw": 692050,
+          "volumeRaw": 692218,
           "category": "news",
           "temperature": 41,
           "velocity": "new",
@@ -11177,8 +11181,8 @@
           "rank": 8,
           "keyword": "Christian Nodal - Ya No Somos Ni Seremos (LYRICS)",
           "keywordEn": "Christian Nodal - Ya No Somos Ni Seremos (LYRICS)",
-          "volume": "407K+",
-          "volumeRaw": 407970,
+          "volume": "408K+",
+          "volumeRaw": 408601,
           "category": "news",
           "temperature": 36,
           "velocity": "rising",
@@ -11330,7 +11334,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Panama ex-president gets 10-year jail term, but avoids prison"
+            "Ex-Panama president hit with 10-year jail term for money laundering"
           ]
         },
         {
@@ -11408,7 +11412,7 @@
           "keyword": "ENTRAMOS por ACCIDENTE a los BACKROOMS... Y SOLO VOLVIÓ UNO | PELICULA ANIMADA",
           "keywordEn": "WE ENTERED THE BACKROOMS BY ACCIDENT... AND ONLY ONE CAME BACK | ANIMATED MOVIE",
           "volume": "3M+",
-          "volumeRaw": 3918461,
+          "volumeRaw": 3922682,
           "category": "movies",
           "temperature": 55,
           "velocity": "new",
@@ -11423,8 +11427,8 @@
           "rank": 3,
           "keyword": "Romeo Santos - Que Se Mueran (Letra/Lyrics) (432Hz)",
           "keywordEn": "Romeo Santos - Que Se Mueran (Letra/Lyrics) (432Hz)",
-          "volume": "768K+",
-          "volumeRaw": 768813,
+          "volume": "769K+",
+          "volumeRaw": 769750,
           "category": "news",
           "temperature": 47,
           "velocity": "new",
@@ -11440,7 +11444,7 @@
           "keyword": "RENACI Con La GENETICA De TODOS Los DIOSES",
           "keywordEn": "RENACI Con La GENETICA De TODOS Los DIOSES",
           "volume": "692K+",
-          "volumeRaw": 692050,
+          "volumeRaw": 692218,
           "category": "news",
           "temperature": 45,
           "velocity": "steady",
@@ -11471,8 +11475,8 @@
           "rank": 6,
           "keyword": "Christian Nodal - Ya No Somos Ni Seremos (LYRICS)",
           "keywordEn": "Christian Nodal - Ya No Somos Ni Seremos (LYRICS)",
-          "volume": "407K+",
-          "volumeRaw": 407970,
+          "volume": "408K+",
+          "volumeRaw": 408601,
           "category": "news",
           "temperature": 40,
           "velocity": "steady",
@@ -11592,7 +11596,7 @@
           "source": "google_trends",
           "description": "",
           "relatedNews": [
-            "Sydney Residents Question New Year's Eve City Celebrations"
+            "NSW Police launch largescale NYE Operation"
           ]
         },
         {
@@ -12818,8 +12822,8 @@
         "rank": 1,
         "keyword": "Cryptographic Algorithm Transitions",
         "keywordEn": "Cryptographic Algorithm Transitions",
-        "volume": "73K+",
-        "volumeRaw": 73800,
+        "volume": "74K+",
+        "volumeRaw": 74550,
         "category": "tech",
         "temperature": 87,
         "velocity": "new",
@@ -12830,7 +12834,7 @@
         "keyword": "Ladybird is now available for Windows",
         "keywordEn": "Ladybird is now available for Windows",
         "volume": "160K+",
-        "volumeRaw": 160050,
+        "volumeRaw": 160200,
         "category": "tech",
         "temperature": 86,
         "velocity": "new",
@@ -12841,7 +12845,7 @@
         "keyword": "How LLMs work, an intuitive and visual guide",
         "keywordEn": "How LLMs work, an intuitive and visual guide",
         "volume": "138K+",
-        "volumeRaw": 138300,
+        "volumeRaw": 138750,
         "category": "tech",
         "temperature": 85,
         "velocity": "new",
@@ -12852,7 +12856,7 @@
         "keyword": "Computer, Please",
         "keywordEn": "Computer, Please",
         "volume": "21K+",
-        "volumeRaw": 21150,
+        "volumeRaw": 21300,
         "category": "tech",
         "temperature": 84,
         "velocity": "rising",
@@ -12907,7 +12911,7 @@
         "keyword": "Card skimmer hiding inside an icon as an invisible 1px image",
         "keywordEn": "Card skimmer hiding inside an icon as an invisible 1px image",
         "volume": "13K+",
-        "volumeRaw": 13200,
+        "volumeRaw": 13350,
         "category": "tech",
         "temperature": 79,
         "velocity": "rising",
@@ -12959,10 +12963,10 @@
       },
       {
         "rank": 14,
-        "keyword": "What's Under VLC's Santa Hat?",
-        "keywordEn": "What's Under VLC's Santa Hat?",
-        "volume": "7K+",
-        "volumeRaw": 7050,
+        "keyword": "We live in a poorly written sci-fi movie",
+        "keywordEn": "We live in a poorly written sci-fi movie",
+        "volume": "15K+",
+        "volumeRaw": 15450,
         "category": "tech",
         "temperature": 74,
         "velocity": "steady",
@@ -12970,10 +12974,10 @@
       },
       {
         "rank": 15,
-        "keyword": "We live in a poorly written sci-fi movie",
-        "keywordEn": "We live in a poorly written sci-fi movie",
-        "volume": "15K+",
-        "volumeRaw": 15300,
+        "keyword": "What's Under VLC's Santa Hat?",
+        "keywordEn": "What's Under VLC's Santa Hat?",
+        "volume": "7K+",
+        "volumeRaw": 7050,
         "category": "tech",
         "temperature": 73,
         "velocity": "steady",
@@ -13006,7 +13010,7 @@
         "keyword": "Terminal Graphics Kit",
         "keywordEn": "Terminal Graphics Kit",
         "volume": "23K+",
-        "volumeRaw": 23250,
+        "volumeRaw": 23550,
         "category": "tech",
         "temperature": 70,
         "velocity": "steady",
@@ -13036,10 +13040,10 @@
       },
       {
         "rank": 21,
-        "keyword": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
-        "keywordEn": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
-        "volume": "8K+",
-        "volumeRaw": 8700,
+        "keyword": "Oooops they did it again [video]",
+        "keywordEn": "Oooops they did it again [video]",
+        "volume": "12K+",
+        "volumeRaw": 12000,
         "category": "tech",
         "temperature": 67,
         "velocity": "steady",
@@ -13047,10 +13051,10 @@
       },
       {
         "rank": 22,
-        "keyword": "Oooops they did it again [video]",
-        "keywordEn": "Oooops they did it again [video]",
-        "volume": "12K+",
-        "volumeRaw": 12000,
+        "keyword": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+        "keywordEn": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+        "volume": "8K+",
+        "volumeRaw": 8700,
         "category": "tech",
         "temperature": 66,
         "velocity": "steady",
@@ -13094,7 +13098,7 @@
         "keyword": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
         "keywordEn": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
         "volume": "28K+",
-        "volumeRaw": 28800,
+        "volumeRaw": 28950,
         "category": "tech",
         "temperature": 62,
         "velocity": "steady",
@@ -13160,7 +13164,7 @@
         "keyword": "SpaceX used Anthropic AI to train Grok",
         "keywordEn": "SpaceX used Anthropic AI to train Grok",
         "volume": "75K+",
-        "volumeRaw": 75300,
+        "volumeRaw": 75450,
         "category": "tech",
         "temperature": 56,
         "velocity": "steady",
@@ -13182,7 +13186,7 @@
         "keyword": "How to install Anubis on SteamOS",
         "keywordEn": "How to install Anubis on SteamOS",
         "volume": "12K+",
-        "volumeRaw": 12300,
+        "volumeRaw": 12450,
         "category": "tech",
         "temperature": 54,
         "velocity": "steady",
@@ -13920,503 +13924,503 @@
     "sports": [
       {
         "rank": 1,
-        "keyword": "Connelly: Breaking down how Utah won the Fiesta Bowl",
-        "keywordEn": "Connelly: Breaking down how Utah won the Fiesta Bowl",
+        "keyword": "Why Man Utd's January agenda hangs on Rashford's future",
+        "keywordEn": "Why Man Utd's January agenda hangs on Rashford's future",
         "volume": "294K+",
         "volumeRaw": 294500,
         "category": "sports",
         "temperature": 84,
         "velocity": "new",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 2,
-        "keyword": "AD takes over Green's locker; Warriors expect Saturday debut, sources say",
-        "keywordEn": "AD takes over Green's locker; Warriors expect Saturday debut, sources say",
+        "keyword": "A sliding doors moment - so will the real Liverpool now stand up?",
+        "keywordEn": "A sliding doors moment - so will the real Liverpool now stand up?",
         "volume": "289K+",
         "volumeRaw": 289000,
         "category": "sports",
         "temperature": 83,
         "velocity": "new",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 3,
-        "keyword": "49ers lead NFL with 10 Pro Bowl picks; Panthers among seven teams shut out",
-        "keywordEn": "49ers lead NFL with 10 Pro Bowl picks; Panthers among seven teams shut out",
+        "keyword": "Tribe could have lost some sight in right eye without Christmas operation",
+        "keywordEn": "Tribe could have lost some sight in right eye without Christmas operation",
         "volume": "283K+",
         "volumeRaw": 283500,
         "category": "sports",
         "temperature": 82,
         "velocity": "new",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 4,
-        "keyword": "'Disrespected': Knicks coach Brown restrained by team after ejection",
-        "keywordEn": "'Disrespected': Knicks coach Brown restrained by team after ejection",
+        "keyword": "MBEs for Weston, Stoecker and Norris in New Year Honours",
+        "keywordEn": "MBEs for Weston, Stoecker and Norris in New Year Honours",
         "volume": "278K+",
         "volumeRaw": 278000,
         "category": "sports",
         "temperature": 81,
         "velocity": "rising",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 5,
-        "keyword": "Scalley leads Utah into CFP semifinals 22 years after busting BCS as player",
-        "keywordEn": "Scalley leads Utah into CFP semifinals 22 years after busting BCS as player",
+        "keyword": "Humphries powers through and Joyce wins thriller to complete last-eight line-up",
+        "keywordEn": "Humphries powers through and Joyce wins thriller to complete last-eight line-up",
         "volume": "272K+",
         "volumeRaw": 272500,
         "category": "sports",
         "temperature": 80,
         "velocity": "rising",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 6,
-        "keyword": "Rose Parade postponed in historic first; Wake-Texas CFP quarterfinal remains on",
-        "keywordEn": "Rose Parade postponed in historic first; Wake-Texas CFP quarterfinal remains on",
+        "keyword": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+        "keywordEn": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
         "volume": "267K+",
         "volumeRaw": 267000,
         "category": "sports",
         "temperature": 79,
         "velocity": "rising",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 7,
-        "keyword": "Lightning suspend Kucherov without pay until 'suitable trade' can be made",
-        "keywordEn": "Lightning suspend Kucherov without pay until 'suitable trade' can be made",
+        "keyword": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card",
+        "keywordEn": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card",
         "volume": "261K+",
         "volumeRaw": 261500,
         "category": "sports",
         "temperature": 78,
         "velocity": "rising",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 8,
-        "keyword": "Prescott ends speculation about future in Dallas: 'I'm a Cowboy'",
-        "keywordEn": "Prescott ends speculation about future in Dallas: 'I'm a Cowboy'",
+        "keyword": "Who has made Troy's Premier League team of the week?",
+        "keywordEn": "Who has made Troy's Premier League team of the week?",
         "volume": "256K+",
         "volumeRaw": 256000,
         "category": "sports",
         "temperature": 77,
         "velocity": "rising",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 9,
-        "keyword": "USC reels in another No. 1 women's recruit as Smith opts to stay close to home",
-        "keywordEn": "USC reels in another No. 1 women's recruit as Smith opts to stay close to home",
+        "keyword": "Musetti beats Djokovic for £5.65m Six Kings win",
+        "keywordEn": "Musetti beats Djokovic for £5.65m Six Kings win",
         "volume": "250K+",
         "volumeRaw": 250500,
         "category": "sports",
         "temperature": 76,
         "velocity": "rising",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 10,
-        "keyword": "😈 The real 'U'? Utah trolls Miami following victory",
-        "keywordEn": "😈 The real 'U'? Utah trolls Miami following victory",
+        "keyword": "Who am I? Plus today's other quizzes",
+        "keywordEn": "Who am I? Plus today's other quizzes",
         "volume": "245K+",
         "volumeRaw": 245000,
         "category": "sports",
         "temperature": 75,
         "velocity": "rising",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 11,
-        "keyword": "The 2027 Pro Bowl rosters: Which players made it, and which teams were best represented?",
-        "keywordEn": "The 2027 Pro Bowl rosters: Which players made it, and which teams were best represented?",
+        "keyword": "Liverpool score five as they fight back to beat 10-man Villa",
+        "keywordEn": "Liverpool score five as they fight back to beat 10-man Villa",
         "volume": "239K+",
         "volumeRaw": 239500,
         "category": "sports",
         "temperature": 74,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 12,
-        "keyword": "Did Dak get robbed? Let's pick the 16 biggest Pro Bowl snubs for the AFC and NFC rosters",
-        "keywordEn": "Did Dak get robbed? Let's pick the 16 biggest Pro Bowl snubs for the AFC and NFC rosters",
+        "keyword": "Man Utd beat Sunderland to earn consecutive wins",
+        "keywordEn": "Man Utd beat Sunderland to earn consecutive wins",
         "volume": "234K+",
         "volumeRaw": 234000,
         "category": "sports",
         "temperature": 73,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 13,
-        "keyword": "Latest Week 17 buzz: What we're hearing on the Steelers' issues, coaching carousel, playoff races",
-        "keywordEn": "Latest Week 17 buzz: What we're hearing on the Steelers' issues, coaching carousel, playoff races",
+        "keyword": "Arsenal extend lead at the top after fighting back to beat Fulham",
+        "keywordEn": "Arsenal extend lead at the top after fighting back to beat Fulham",
         "volume": "228K+",
         "volumeRaw": 228500,
         "category": "sports",
         "temperature": 72,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 14,
-        "keyword": "Updated Power Rankings: How all 32 teams stack up with two weeks left in the season",
-        "keywordEn": "Updated Power Rankings: How all 32 teams stack up with two weeks left in the season",
+        "keyword": "Nottingham Forest fight back to snatch draw against Newcastle",
+        "keywordEn": "Nottingham Forest fight back to snatch draw against Newcastle",
         "volume": "223K+",
         "volumeRaw": 223000,
         "category": "sports",
         "temperature": 71,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 15,
-        "keyword": "The Warriors just went all-in for another title: Why they traded for AD",
-        "keywordEn": "The Warriors just went all-in for another title: Why they traded for AD",
+        "keyword": "Rogers scores stunner as Chelsea add to Ipswich's woes",
+        "keywordEn": "Rogers scores stunner as Chelsea add to Ipswich's woes",
         "volume": "217K+",
         "volumeRaw": 217500,
         "category": "sports",
         "temperature": 70,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 16,
-        "keyword": "Grading the Anthony Davis-Draymond Green blockbuster",
-        "keywordEn": "Grading the Anthony Davis-Draymond Green blockbuster",
+        "keyword": "Brentford get back to winning ways after beating Coventry",
+        "keywordEn": "Brentford get back to winning ways after beating Coventry",
         "volume": "212K+",
         "volumeRaw": 212000,
         "category": "sports",
         "temperature": 69,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 17,
-        "keyword": "NBA season reset: Everything you've missed, plus awards, lottery and standings",
-        "keywordEn": "NBA season reset: Everything you've missed, plus awards, lottery and standings",
+        "keyword": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
+        "keywordEn": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
         "volume": "206K+",
         "volumeRaw": 206500,
         "category": "sports",
         "temperature": 68,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 18,
-        "keyword": "NBA Power Rankings: Where all 30 teams stand entering 2027",
-        "keywordEn": "NBA Power Rankings: Where all 30 teams stand entering 2027",
+        "keyword": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+        "keywordEn": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
         "volume": "201K+",
         "volumeRaw": 201000,
         "category": "sports",
         "temperature": 67,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 19,
-        "keyword": "'They ain't you!': Inside Georgia coach Kirby Smart's intense pregame speeches",
-        "keywordEn": "'They ain't you!': Inside Georgia coach Kirby Smart's intense pregame speeches",
+        "keyword": "Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
+        "keywordEn": "Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
         "volume": "195K+",
         "volumeRaw": 195500,
         "category": "sports",
         "temperature": 66,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 20,
-        "keyword": "Connelly’s CFP preview: Breaking down all four quarterfinals",
-        "keywordEn": "Connelly’s CFP preview: Breaking down all four quarterfinals",
+        "keyword": "Cricketer Woakes among New Year Honours recipients",
+        "keywordEn": "Cricketer Woakes among New Year Honours recipients",
         "volume": "190K+",
         "volumeRaw": 190000,
         "category": "sports",
         "temperature": 65,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 21,
-        "keyword": "Ranked: All 35 national teams that can win the 2027 Women's World Cup",
-        "keywordEn": "Ranked: All 35 national teams that can win the 2027 Women's World Cup",
+        "keyword": "Cricket coach honoured after 30 years of service",
+        "keywordEn": "Cricket coach honoured after 30 years of service",
         "volume": "184K+",
         "volumeRaw": 184500,
         "category": "sports",
         "temperature": 64,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 22,
-        "keyword": "After a frustrating year, Man United finally have reason for hope in 2027",
-        "keywordEn": "After a frustrating year, Man United finally have reason for hope in 2027",
+        "keyword": "Cycling coach, 20, recognised in New Year Honours",
+        "keywordEn": "Cycling coach, 20, recognised in New Year Honours",
         "volume": "179K+",
         "volumeRaw": 179000,
         "category": "sports",
         "temperature": 63,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 23,
-        "keyword": "Liverpool's forgotten man Chiesa shows what they've been missing",
-        "keywordEn": "Liverpool's forgotten man Chiesa shows what they've been missing",
+        "keyword": "307 winners in 2026 - Loughnane breaks McCoy's record with day to spare",
+        "keywordEn": "307 winners in 2026 - Loughnane breaks McCoy's record with day to spare",
         "volume": "173K+",
         "volumeRaw": 173500,
         "category": "sports",
         "temperature": 62,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 24,
-        "keyword": "Our favorite baseball games of 2026: From WBC thrillers to MLB playoff drama",
-        "keywordEn": "Our favorite baseball games of 2026: From WBC thrillers to MLB playoff drama",
+        "keyword": "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
+        "keywordEn": "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
         "volume": "168K+",
         "volumeRaw": 168000,
         "category": "sports",
         "temperature": 61,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 25,
-        "keyword": "Breaking down all 16 Big 12 teams by March Madness potential",
-        "keywordEn": "Breaking down all 16 Big 12 teams by March Madness potential",
+        "keyword": "'We'll see if I come back' - Smith's uncertain future",
+        "keywordEn": "'We'll see if I come back' - Smith's uncertain future",
         "volume": "162K+",
         "volumeRaw": 162500,
         "category": "sports",
         "temperature": 60,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 26,
-        "keyword": "Bracketology: Texas and the SEC-sized hurdle standing in its way",
-        "keywordEn": "Bracketology: Texas and the SEC-sized hurdle standing in its way",
+        "keyword": "Santos goalkeeper and baby son die in speedboat accident",
+        "keywordEn": "Santos goalkeeper and baby son die in speedboat accident",
         "volume": "157K+",
         "volumeRaw": 157000,
         "category": "sports",
         "temperature": 59,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 27,
-        "keyword": "'We'll be a different team come March': How UConn looks to bounce back after 10-5 start",
-        "keywordEn": "'We'll be a different team come March': How UConn looks to bounce back after 10-5 start",
+        "keyword": "England to discuss moving Root and Brook up order",
+        "keywordEn": "England to discuss moving Root and Brook up order",
         "volume": "151K+",
         "volumeRaw": 151500,
         "category": "sports",
         "temperature": 58,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 28,
-        "keyword": "Bracketology: How locked in are the No. 1 seeds?",
-        "keywordEn": "Bracketology: How locked in are the No. 1 seeds?",
+        "keyword": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+        "keywordEn": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
         "volume": "146K+",
         "volumeRaw": 146000,
         "category": "sports",
         "temperature": 57,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 29,
-        "keyword": "USC enters the top-25 recruiting class rankings for 2027",
-        "keywordEn": "USC enters the top-25 recruiting class rankings for 2027",
+        "keyword": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
+        "keywordEn": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
         "volume": "140K+",
         "volumeRaw": 140500,
         "category": "sports",
         "temperature": 56,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 30,
-        "keyword": "2027 five-star fits: How USC got its fourth No. 1 in five years",
-        "keywordEn": "2027 five-star fits: How USC got its fourth No. 1 in five years",
+        "keyword": "Man Utd starting to play like a Pochettino team - Hart",
+        "keywordEn": "Man Utd starting to play like a Pochettino team - Hart",
         "volume": "135K+",
         "volumeRaw": 135000,
         "category": "sports",
         "temperature": 55,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 31,
-        "keyword": "Utah, Wake Forest helmets lead College Football Playoff quarterfinal uniforms",
-        "keywordEn": "Utah, Wake Forest helmets lead College Football Playoff quarterfinal uniforms",
+        "keyword": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
+        "keywordEn": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
         "volume": "129K+",
         "volumeRaw": 129500,
         "category": "sports",
         "temperature": 54,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 32,
-        "keyword": "Peach Bowl to feature CougarTails, milk concession options",
-        "keywordEn": "Peach Bowl to feature CougarTails, milk concession options",
+        "keyword": "How Arsenal keep finding different ways to win",
+        "keywordEn": "How Arsenal keep finding different ways to win",
         "volume": "124K+",
         "volumeRaw": 124000,
         "category": "sports",
         "temperature": 53,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 33,
-        "keyword": "Best available in the portal: Kenny Minchey enters as top-five QB",
-        "keywordEn": "Best available in the portal: Kenny Minchey enters as top-five QB",
+        "keyword": "'I was furious' - Jaissle criticises fourth official over throw-in decision",
+        "keywordEn": "'I was furious' - Jaissle criticises fourth official over throw-in decision",
         "volume": "118K+",
         "volumeRaw": 118500,
         "category": "sports",
         "temperature": 52,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 34,
-        "keyword": "How the Protect College Sports Act affects the transfer portal",
-        "keywordEn": "How the Protect College Sports Act affects the transfer portal",
+        "keyword": "How a South African teenager ended up playing with England's 1966 winners",
+        "keywordEn": "How a South African teenager ended up playing with England's 1966 winners",
         "volume": "113K+",
         "volumeRaw": 113000,
         "category": "sports",
         "temperature": 51,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 35,
-        "keyword": "Facts vs. Feelings: Caleb Williams among seven players giving championship vibes",
-        "keywordEn": "Facts vs. Feelings: Caleb Williams among seven players giving championship vibes",
+        "keyword": "'Sky is the limit for Beau' - what next for trailblazer Greaves?",
+        "keywordEn": "'Sky is the limit for Beau' - what next for trailblazer Greaves?",
         "volume": "107K+",
         "volumeRaw": 107500,
         "category": "sports",
         "temperature": 50,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 36,
-        "keyword": "Rankings for Week 17",
-        "keywordEn": "Rankings for Week 17",
+        "keyword": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+        "keywordEn": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
         "volume": "102K+",
         "volumeRaw": 102000,
         "category": "sports",
         "temperature": 49,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 37,
-        "keyword": "Should Packers keep coach Matt LaFleur? Making the case for and against",
-        "keywordEn": "Should Packers keep coach Matt LaFleur? Making the case for and against",
+        "keyword": "McIlroy eyes Masters history in 2027 before home Ryder Cup",
+        "keywordEn": "McIlroy eyes Masters history in 2027 before home Ryder Cup",
         "volume": "96K+",
         "volumeRaw": 96500,
         "category": "sports",
         "temperature": 48,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 38,
-        "keyword": "Christian Horner to Ferrari? What we know, obstacles and the Lewis Hamilton factor",
-        "keywordEn": "Christian Horner to Ferrari? What we know, obstacles and the Lewis Hamilton factor",
+        "keyword": "Bristol City appoint Oxford's Ramsey as head coach",
+        "keywordEn": "Bristol City appoint Oxford's Ramsey as head coach",
         "volume": "91K+",
         "volumeRaw": 91000,
         "category": "sports",
         "temperature": 47,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 39,
-        "keyword": "Wildest bets of 2026: The long shots that hit and the favorites that didn't",
-        "keywordEn": "Wildest bets of 2026: The long shots that hit and the favorites that didn't",
+        "keyword": "Returning Raducanu confident but expects 'hiccups' after seven months out",
+        "keywordEn": "Returning Raducanu confident but expects 'hiccups' after seven months out",
         "volume": "85K+",
         "volumeRaw": 85500,
         "category": "sports",
         "temperature": 46,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 40,
-        "keyword": "Super Bowl odds: Bills inch closer to 49ers, Seahawks move up the board",
-        "keywordEn": "Super Bowl odds: Bills inch closer to 49ers, Seahawks move up the board",
+        "keyword": "Warrington head coach Burgess signs brother Tom",
+        "keywordEn": "Warrington head coach Burgess signs brother Tom",
         "volume": "80K+",
         "volumeRaw": 80000,
         "category": "sports",
         "temperature": 45,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 41,
-        "keyword": "Which fighters will hold the 11 UFC championships at the end of 2027?",
-        "keywordEn": "Which fighters will hold the 11 UFC championships at the end of 2027?",
+        "keyword": "Take on BBC Sport's Christmas crossword",
+        "keywordEn": "Take on BBC Sport's Christmas crossword",
         "volume": "74K+",
         "volumeRaw": 74500,
         "category": "sports",
         "temperature": 44,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 42,
-        "keyword": "Transfer rumors, news: PSG step up interest in Amad Diallo",
-        "keywordEn": "Transfer rumors, news: PSG step up interest in Amad Diallo",
+        "keyword": "BBC Sport's big cricket quiz of the year",
+        "keywordEn": "BBC Sport's big cricket quiz of the year",
         "volume": "69K+",
         "volumeRaw": 69000,
         "category": "sports",
         "temperature": 43,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 43,
-        "keyword": "Which summer free agents should top clubs look to sign in January?",
-        "keywordEn": "Which summer free agents should top clubs look to sign in January?",
+        "keyword": "Weekly sports quiz: When were Man Utd last bottom at Christmas?",
+        "keywordEn": "Weekly sports quiz: When were Man Utd last bottom at Christmas?",
         "volume": "63K+",
         "volumeRaw": 63500,
         "category": "sports",
         "temperature": 42,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 44,
-        "keyword": "Points rankings: Where Anthony Davis lands after the trade",
-        "keywordEn": "Points rankings: Where Anthony Davis lands after the trade",
+        "keyword": "Name every team who has played in the Premier League",
+        "keywordEn": "Name every team who has played in the Premier League",
         "volume": "58K+",
         "volumeRaw": 58000,
         "category": "sports",
         "temperature": 41,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 45,
-        "keyword": "Will Davis' stats improve after trade to Warriors?",
-        "keywordEn": "Will Davis' stats improve after trade to Warriors?",
+        "keyword": "Will you beat our mega football nicknames quiz?",
+        "keywordEn": "Will you beat our mega football nicknames quiz?",
         "volume": "52K+",
         "volumeRaw": 52500,
         "category": "sports",
         "temperature": 40,
         "velocity": "steady",
-        "source": "ESPN"
+        "source": "BBC Sport"
       },
       {
         "rank": 46,
-        "keyword": "Why Man Utd's January agenda hangs on Rashford's future",
-        "keywordEn": "Why Man Utd's January agenda hangs on Rashford's future",
+        "keyword": "Quiz: Name every nation to have played at a World Cup",
+        "keywordEn": "Quiz: Name every nation to have played at a World Cup",
         "volume": "47K+",
         "volumeRaw": 47000,
         "category": "sports",
@@ -14426,8 +14430,8 @@
       },
       {
         "rank": 47,
-        "keyword": "A sliding doors moment - so will the real Liverpool now stand up?",
-        "keywordEn": "A sliding doors moment - so will the real Liverpool now stand up?",
+        "keyword": "Darts legend auctions toe 27 years after amputation",
+        "keywordEn": "Darts legend auctions toe 27 years after amputation",
         "volume": "41K+",
         "volumeRaw": 41500,
         "category": "sports",
@@ -14437,8 +14441,8 @@
       },
       {
         "rank": 48,
-        "keyword": "Tribe could have lost some sight in right eye without Christmas operation",
-        "keywordEn": "Tribe could have lost some sight in right eye without Christmas operation",
+        "keyword": "Why penis injections became a Winter Olympics talking point",
+        "keywordEn": "Why penis injections became a Winter Olympics talking point",
         "volume": "36K+",
         "volumeRaw": 36000,
         "category": "sports",
@@ -14448,8 +14452,8 @@
       },
       {
         "rank": 49,
-        "keyword": "MBEs for Weston, Stoecker and Norris in New Year Honours",
-        "keywordEn": "MBEs for Weston, Stoecker and Norris in New Year Honours",
+        "keyword": "Cricketer causes a scandal by clicking his fingers",
+        "keywordEn": "Cricketer causes a scandal by clicking his fingers",
         "volume": "30K+",
         "volumeRaw": 30500,
         "category": "sports",
@@ -14459,8 +14463,8 @@
       },
       {
         "rank": 50,
-        "keyword": "Humphries powers through and Joyce wins thriller to complete last-eight line-up",
-        "keywordEn": "Humphries powers through and Joyce wins thriller to complete last-eight line-up",
+        "keyword": "'Just pack it in' - manager hounded by imposter",
+        "keywordEn": "'Just pack it in' - manager hounded by imposter",
         "volume": "25K+",
         "volumeRaw": 25000,
         "category": "sports",
@@ -14508,13 +14512,13 @@
         "keyword": "Cryptographic Algorithm Transitions",
         "country": "Hacker News",
         "flag": "💻",
-        "volume": "73K+",
+        "volume": "74K+",
         "temperature": 87
       },
       "sports": {
-        "keyword": "Connelly: Breaking down how Utah won the Fiesta Bowl",
-        "country": "ESPN",
-        "flag": "⚽",
+        "keyword": "Why Man Utd's January agenda hangs on Rashford's future",
+        "country": "BBC Sport",
+        "flag": "🏅",
         "volume": "294K+",
         "temperature": 84
       },
@@ -14528,7 +14532,7 @@
     },
     "totalCountries": 36,
     "totalTrends": 720,
-    "nextUpdate": "2026-12-31T08:02:59.997079+00:00",
+    "nextUpdate": "2026-12-31T08:05:17.046027+00:00",
     "risingFast": [
       {
         "keyword": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
@@ -14559,9 +14563,9 @@
     }
   },
   "pipelineStats": {
-    "startTime": "2026-12-31T07:01:02.493655+00:00",
-    "endTime": "2026-12-31T07:02:59.997262+00:00",
-    "duration": 117,
+    "startTime": "2026-12-31T07:03:33.800433+00:00",
+    "endTime": "2026-12-31T07:05:17.046245+00:00",
+    "duration": 103,
     "successCount": 36,
     "errorCount": 0,
     "blockedKeywords": 0,
